@@ -1,81 +1,44 @@
-"""Record explicit feature evidence from UMD summaries for previously uncoded events."""
+"""Copy UMD's original event type into the curated event sample."""
 
 import csv
-import re
 
-from analyze import DATA, FEATURES, PADDED_RECORD, ROOT, read_csv
+from analyze import DATA, ORIGINAL_EXPORT, original_records
 
-PATTERNS = (
-    r"(?:operations?|services?|production|network|systems?|website|functionality)\b.{0,45}\b(?:disrupt(?:ed|ion)|shut down|suspend(?:ed)?|offline|unavailable|outage)|\b(?:outage|disruption)\b",
-    r"\bransomware (?:attack|incident|activity|infection)\b|\b(?:encrypted|encryption)\b.{0,35}\b(?:systems?|files|servers|applications)\b",
-    r"\b(?:exfiltrat\w*|data theft)\b|\b(?:stole|stolen|leaked|exposed|accessed)\b.{0,55}\b(?:data|records|files|information)\b|\b(?:data|records|files|information)\b.{0,45}\b(?:stolen|leaked|exposed|exfiltrated|accessed by unauthorized)\b",
-)
-NEGATIONS = (
-    r"\b(?:operations?|services?|production)\s+(?:continued|remained unaffected|were not affected|were not disrupted)\b|\b(?:reported|confirmed) no (?:operational |service )?disruption\b",
-    r"\b(?:not a ransomware (?:attack|incident)|did not involve ransomware|no ransomware was (?:used|involved))\b",
-    r"\b(?:no (?:customer |personal |employee )?(?:data|information) (?:was |were )?(?:accessed|stolen|exfiltrated|exposed)|did not (?:access|steal|exfiltrate|expose) (?:any )?(?:data|information))\b",
-)
-UNCERTAIN = re.compile(
-    r"\b(?:claim\w*|alleg\w*|unconfirm\w*|potential\w*|suspect\w*|possibly|may|might|could|"
-    r"no evidence|not known|denied|did not|was not|were not|without|"
-    r"before .{0,35} (?:is|are|would be) leaked|no operational outage|not operational outage|"
-    r"no operational disruption)\b", re.I
+OLD_COLUMNS = (
+    "operational_disruption_disclosed",
+    "ransomware_disclosed",
+    "data_exposure_disclosed",
 )
 
 
-def description(record, source):
-    # The padded export places description immediately before the source URL.
-    source_at = record.rfind(source)
-    if source_at < 0:
-        return ""
-    before = record[:source_at]
-    split = re.search(r",\s*\"?\s*$", before)
-    ends = [match.start() for match in re.finditer(",", before[3290:3318])]
-    if not split or not ends:
-        return ""
-    start = 3290 + min(ends, key=lambda index: abs(index - 11))
-    return before[start + 1:split.start()].strip().strip('"').replace('""', '"')
+def update_event_types(path, fieldnames, events):
+    if "event_type" not in fieldnames:
+        insert_at = fieldnames.index(OLD_COLUMNS[0]) if OLD_COLUMNS[0] in fieldnames else fieldnames.index("t0") + 1
+        fieldnames.insert(insert_at, "event_type")
+    fieldnames = [key for key in fieldnames if key not in OLD_COLUMNS]
+    originals = original_records(ORIGINAL_EXPORT)
+    for row in events:
+        row["event_type"] = originals[row["source_slug"]].event_type
 
-
-def classify(text, positive, negative):
-    hits = {}
-    for sentence in re.split(r"(?<=[.!?])\s+", text):
-        if re.search(negative, sentence, re.I):
-            hits.setdefault("0", sentence.strip())
-        elif re.search(positive, sentence, re.I) and not UNCERTAIN.search(sentence):
-            hits.setdefault("1", sentence.strip())
-    if "1" in hits:
-        return "1", hits["1"]
-    return "0", hits.get("0", "")
+    staged = path.with_suffix(".csv.tmp")
+    with staged.open("w", encoding="utf-8-sig", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fieldnames, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(events)
+    staged.replace(path)
 
 
 def main():
     path = DATA / "events.csv"
-    events = read_csv(path)
-    raw = (ROOT / "cyber_events_2026-11-13.csv").read_text(encoding="utf-8-sig")
-    start_pattern = re.compile(PADDED_RECORD.pattern, re.M)
-    starts = list(start_pattern.finditer(raw))
-    records = {match[1]: raw[match.start():starts[i + 1].start() if i + 1 < len(starts) else len(raw)]
-               for i, match in enumerate(starts)}
-    for row in events:
-        row.setdefault("feature_basis", "legacy_selected_source")
-        for key, _ in FEATURES:
-            row.setdefault(key + "_evidence", "")
-        if row["feature_basis"] == "legacy_selected_source" and any(row[key] for key, _ in FEATURES):
-            for key, _ in FEATURES:
-                row[key] = row[key] or "0"
-            continue
-        text = description(records.get(row["source_slug"], ""), row["source_url"])
-        row["feature_basis"] = "umd_summary_explicit_rules"
-        row["feature_source"] = row["source_url"]
-        for (key, _), positive, negative in zip(FEATURES, PATTERNS, NEGATIONS, strict=True):
-            row[key], row[key + "_evidence"] = classify(text, positive, negative)
-    staged = path.with_suffix(".csv.tmp")
-    with staged.open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(events[0]))
-        writer.writeheader()
-        writer.writerows(events)
-    staged.replace(path)
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle, strict=True)
+        if not reader.fieldnames or "source_slug" not in reader.fieldnames:
+            raise ValueError("The curated sample must have a source_slug column")
+        fieldnames = reader.fieldnames
+        events = list(reader)
+    if any(None in row or None in row.values() for row in events):
+        raise ValueError("The curated sample has malformed CSV rows")
+    update_event_types(path, fieldnames, events)
 
 
 if __name__ == "__main__":

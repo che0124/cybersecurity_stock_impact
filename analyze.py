@@ -5,26 +5,47 @@ import csv
 import math
 import re
 from pathlib import Path
+from typing import NamedTuple
 
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
-FEATURES = (
-    ("operational_disruption_disclosed", "營運中斷披露"),
-    ("ransomware_disclosed", "勒索披露"),
-    ("data_exposure_disclosed", "資料外洩披露"),
-)
+ORIGINAL_EXPORT = ROOT / "cyber_events_2026-11-13.csv"
+REFERENCE_EVENT_TYPE = "Exploitive"
+MODELED_EVENT_TYPES = (REFERENCE_EVENT_TYPE, "Disruptive", "Mixed")
 FINANCIAL = (("ln_market_cap_proxy", "估算市值（自然對數）"), ("pb_proxy", "估算股價淨值比"))
 PADDED_RECORD = re.compile(
     r"^([a-zA-Z0-9]{16}),\s*[01],\s*[^,]*,\s*([^,]*),"
 )
+PADDED_EVENT_TYPE = re.compile(
+    r",\s*(" + "|".join((*MODELED_EVENT_TYPES, "Undetermined")) + r")\s*(?=,)"
+)
 QUADRATURE_NODES, QUADRATURE_WEIGHTS = np.polynomial.legendre.leggauss(96)
+
+
+class OriginalEvent(NamedTuple):
+    reported_date: str
+    source: str
+    event_type: str
 
 
 def read_csv(path):
     with path.open(encoding="utf-8-sig", newline="") as handle:
-        return list(csv.DictReader(handle))
+        header = next(csv.reader(handle), [])
+        handle.seek(0)
+        if header == [key.strip() for key in header]:
+            return list(csv.DictReader(handle))
+
+        # Curated tables can also be saved as padded CSV with quoted cells.
+        reader = csv.reader(handle, skipinitialspace=True)
+        fields = [field.strip() for field in next(reader)]
+        rows = []
+        for row in reader:
+            if len(row) != len(fields):
+                raise ValueError(f"Malformed CSV row in {path} at line {reader.line_num}")
+            rows.append(dict(zip(fields, (value.strip() for value in row), strict=True)))
+        return rows
 
 
 def original_records(path):
@@ -32,18 +53,29 @@ def original_records(path):
         header = handle.readline()
         if header.startswith("slug,"):
             handle.seek(0)
-            return {row["slug"]: (row["reported_date"], row["source_url"]) for row in csv.DictReader(handle)}
+            return {
+                row["slug"]: OriginalEvent(row["reported_date"], row["source_url"], row["event_type"])
+                for row in csv.DictReader(handle)
+            }
 
         # The supplied export pads fields to fixed widths and leaves text
-        # commas unquoted. Read only the stable record prefix and match by slug.
+        # commas unquoted. Locate the type near its header offset to account
+        # for a few lines with longer preceding fields.
         if header.split(",", 1)[0].strip() != "slug":
             raise ValueError("Unrecognized event export header")
+        type_offset = next(
+            field.start() for field in re.finditer(r"[^,]+", header)
+            if field[0].strip() == "event_type"
+        )
         records = {}
         for line in handle:
             match = PADDED_RECORD.match(line)
             if match:
                 slug, reported_date = match.groups()
-                records[slug] = (reported_date.strip(), line)
+                types = PADDED_EVENT_TYPE.findall(line, type_offset - 21, type_offset + 49)
+                if len(types) != 1:
+                    raise ValueError(f"Could not identify the original event type for {slug}")
+                records[slug] = OriginalEvent(reported_date.strip(), line, types[0])
         return records
 
 
@@ -80,15 +112,13 @@ def two_sided_t_p(t_stat, dof):
     return min(1.0, 2 * scale * half_width * np.dot(QUADRATURE_WEIGHTS, np.cos(theta) ** (dof - 1)))
 
 
-def regression(events, terms):
-    if len(events) <= len(terms) + 1:
-        return {}
-    design = np.array([[1] + [float(row[key]) for key, _ in terms] for row in events])
-    car = np.array([row["car_m1_p1_pp"] for row in events])
+def fit_hc1(design, car):
     n, k = design.shape
+    if n <= k:
+        return None
     coefficients, _, rank, _ = np.linalg.lstsq(design, car, rcond=None)
     if rank != k:
-        return {}
+        return None
     residuals = car - design @ coefficients
     inverse = np.linalg.inv(design.T @ design)
     weighted = design * residuals[:, None]
@@ -96,10 +126,54 @@ def regression(events, terms):
     correction = n / dof
     covariance = correction * (inverse @ weighted.T @ weighted @ inverse)
     errors = np.sqrt(np.diag(covariance))
+    return [
+        (coefficient, two_sided_t_p(coefficient / error, dof) if error else None)
+        for coefficient, error in zip(coefficients, errors, strict=True)
+    ]
+
+
+def event_type_regression(events):
+    counts = {key: sum(row["event_type"] == key for row in events) for key in MODELED_EVENT_TYPES}
+    terms = [key for key, count in counts.items() if count]
+    if not terms:
+        return {}, counts
+    design = np.array([[int(row["event_type"] == key) for key in terms] for row in events])
+    car = np.array([row["car_m1_p1_pp"] for row in events])
+    estimates = fit_hc1(design, car)
+    if estimates is None:
+        return {}, counts
     return {
-        key: (coefficient, two_sided_t_p(coefficient / error, dof) if error else None)
-        for (key, _), coefficient, error in zip(terms, coefficients[1:], errors[1:], strict=True)
+        key: (coefficient, p if counts[key] > 1 else None)
+        for key, (coefficient, p) in zip(terms, estimates, strict=True)
+    }, counts
+
+
+def regression(events, controls=()):
+    observed_types = {row["event_type"] for row in events}
+    type_terms = [key for key in MODELED_EVENT_TYPES[1:] if key in observed_types]
+    terms = type_terms + [key for key, _ in controls]
+    if REFERENCE_EVENT_TYPE not in observed_types or not type_terms:
+        return {}
+    design = np.array([
+        [1] + [int(row["event_type"] == key) for key in type_terms]
+        + [float(row[key]) for key, _ in controls]
+        for row in events
+    ])
+    car = np.array([row["car_m1_p1_pp"] for row in events])
+    estimates = fit_hc1(design, car)
+    if estimates is None:
+        return {}
+    return {
+        key: estimate for key, estimate in zip(terms, estimates[1:], strict=True)
     }
+
+
+def estimate_cells(estimate):
+    if estimate is None:
+        return "— | —"
+    coefficient, p = estimate
+    p_text = f"{p:.4f}" if p is not None else "—"
+    return f"{coefficient:.4f} | {p_text}"
 
 
 def mean_test(values):
@@ -142,7 +216,7 @@ def overlap_mean_p(events, day_index):
 
 
 def main(export_event_results=False):
-    originals = original_records(ROOT / "cyber_events_2026-11-13.csv")
+    originals = original_records(ORIGINAL_EXPORT)
     events = read_csv(DATA / "events.csv")
     if not events:
         raise ValueError("The event sample is empty")
@@ -164,13 +238,15 @@ def main(export_event_results=False):
     day_index = {day: index for index, day in enumerate(days)}
     for row in events:
         slug = row["source_slug"]
-        original_date, source = originals[slug]
-        if not row["source_url"] or row["source_url"] not in source:
+        original = originals[slug]
+        if not row["source_url"] or row["source_url"] not in original.source:
             raise ValueError(f"Original event source differs for {slug}")
+        if row["event_type"] != original.event_type:
+            raise ValueError(f"Original event type differs for {slug}")
         if any(row[key] != review_by_slug[slug][key]
                for key in ("source_url", "announcement_date", "t0")):
             raise ValueError(f"Listing review evidence differs for {slug}")
-        row["original_reported_date"] = original_date
+        row["original_reported_date"] = original.reported_date
         row["estimation_n"], row["car_m1_p1_pp"] = market_car(
             row["symbol"], row["t0"], prices, days, day_index
         )
@@ -186,8 +262,8 @@ def main(export_event_results=False):
 
     n = len(events)
     symbols = len({row["symbol"] for row in events})
-    complete = [row for row in events if all(row[key] in ("0", "1") for key, _ in FEATURES)]
-    financial = [row for row in complete if all(row.get(key) for key, _ in FINANCIAL)]
+    typed_events = [row for row in events if row["event_type"] in MODELED_EVENT_TYPES]
+    financial_events = [row for row in typed_events if all(row.get(key) for key, _ in FINANCIAL)]
     unresolved = sum(row["analysis_status"] == "issuer_mapping_unresolved" for row in review)
     unmatched = sum(row["analysis_status"] == "no_direct_match" for row in review)
     checked = [row for row in events if row.get("confound_status") in
@@ -232,61 +308,78 @@ def main(export_event_results=False):
         "找到含 1.01、2.01、2.02、2.05 或 5.02 項的 8-K 或 8-K/A。"
         "財報、6-K、新聞稿及其他同期消息仍可能影響股價。",
         "",
-        "## RQ2｜資安事件的披露特徵與三日異常報酬有何關聯？",
+        "## RQ2｜三種資安事件的平均三日 CAR 是否偏離零？",
         "",
-        "這是探索性分析。以三日 CAR 為依變數，同時納入營運中斷、勒索和資料外洩三項披露。"
-        "來源明確披露有發生時編為 1，明確否認或未提及時編為 0。"
-        "M1 只納入披露變數。M2 加入事件前估算的對數市值及股價淨值比（P/B）。",
+        f"以三日 CAR 為依變數，納入主樣本中具備三種 UMD 原始 `event_type` 之一的 {len(typed_events)} 筆事件。"
+        "使用無截距的橫斷面 OLS 迴歸，為 Exploitive、Disruptive 和 Mixed 各設一個指標。"
+        "每個係數就是該組的平均三日 CAR。",
         "",
+        "| 事件類型 | 筆數 | 平均 CAR（百分點） | 與零比較的雙尾 p 值 |",
+        "|---|---:|---:|---:|",
     ])
-    m1 = regression(complete, FEATURES)
-    models = [(f"M1 全部已編碼（N={len(complete)}）", m1)]
-    if len(complete) != len(financial):
-        models.append((f"M1 共同樣本（N={len(financial)}）", regression(financial, FEATURES)))
-    m2 = regression(financial, FEATURES + FINANCIAL)
-    models.append((f"M2 加入財務控制（N={len(financial)}）", m2))
-
-    report.append("| 變數 | " + " | ".join(title for title, _ in models) + " |")
-    report.append("|---|" + "---:|" * len(models))
-    for key, label in FEATURES + FINANCIAL:
-        cells = []
-        for _, estimates in models:
-            estimate = estimates.get(key)
-            if estimate is None:
-                cells.append("—")
-            else:
-                coefficient, p = estimate
-                cells.append(f"{coefficient:.4f}（{p:.4f}）" if p is not None else f"{coefficient:.4f}（—）")
-        report.append(f"| {label} | " + " | ".join(cells) + " |")
+    type_estimates, type_counts = event_type_regression(typed_events)
+    for event_type in MODELED_EVENT_TYPES:
+        estimate = estimate_cells(type_estimates.get(event_type))
+        report.append(f"| {event_type} | {type_counts[event_type]} | {estimate} |")
     report.extend([
         "",
-        "各格顯示迴歸係數（以 HC1 標準誤計算的雙尾 p 值）。"
-        "披露係數表示其他變數固定時，披露編碼從 0 到 1 對應的 CAR 差異，單位為百分點。",
+        "雙尾 p 值以 HC1 異質變異穩健標準誤計算，檢定各組的平均 CAR 是否等於零。"
+        "以下按個別檢定的 5% 門檻解讀，p 值未做多重比較校正。",
+        "",
     ])
-    if not all(estimates for _, estimates in models):
+    tested = [(key, coefficient, p) for key, (coefficient, p) in type_estimates.items() if p is not None]
+    if tested:
+        interpretation = []
+        nonsignificant = []
+        for key, coefficient, p in tested:
+            if p < 0.05:
+                direction = "低於" if coefficient < 0 else "高於"
+                interpretation.append(f"{key} 組的平均 CAR 顯著{direction}零（N={type_counts[key]}，p={p:.4f}）。")
+            else:
+                nonsignificant.append(key)
+        if nonsignificant:
+            interpretation.append(f"{'、'.join(nonsignificant)} 組的平均 CAR 與零的差異未達 5% 顯著水準。")
+        report.extend([
+            "".join(interpretation) + "解讀分組結果時須考量各組的樣本數。",
+            "",
+        ])
+    if len(typed_events) != n:
+        report.extend([f"另有 {n - len(typed_events)} 筆事件類型未定或缺值。", ""])
+
+    report.extend([
+        "## RQ3｜事件前財務特徵與三日異常報酬有何關聯？",
+        "",
+        f"以事件類型、事件前估算市值與股價淨值比（P/B）皆有資料的 {len(financial_events)} 筆事件估計。"
+        "迴歸同時納入對數市值及 P/B，並控制事件類型。",
+        "",
+        "| 財務變數 | 係數（百分點） | 雙尾 p 值 |",
+        "|---|---:|---:|",
+    ])
+    financial_estimates = regression(financial_events, FINANCIAL)
+    for key, label in FINANCIAL:
+        report.append(f"| {label} | {estimate_cells(financial_estimates.get(key))} |")
+    report.extend([
+        "",
+        "係數表示其他變數固定時，該財務變數增加一單位所對應的三日 CAR 差異。"
+        "p 值以 HC1 異質變異穩健標準誤計算。",
+    ])
+    if not type_estimates or not financial_estimates:
         report.extend(["", "樣本不足或解釋變數無法獨立估計的模型以「—」表示。"])
-    if m2:
-        disclosure_p = [m2[key][1] for key, _ in FEATURES]
-        if all(p is not None and p >= .05 for p in disclosure_p):
-            report.extend(["", "加入財務控制後，三項披露的個別檢定均未達 5% 顯著水準。"])
-        highest_pb = max(financial, key=lambda row: float(row["pb_proxy"]))
-        sensitivity = regression([row for row in financial if row is not highest_pb], FEATURES + FINANCIAL)
+    if financial_estimates:
+        highest_pb = max(financial_events, key=lambda row: float(row["pb_proxy"]))
+        sensitivity = regression([row for row in financial_events if row is not highest_pb], FINANCIAL)
         if sensitivity and sensitivity["pb_proxy"][1] is not None:
             report.extend([
                 "",
                 f"暫不計入 P/B 最高的事件（{highest_pb['symbol']}，P/B 為 {float(highest_pb['pb_proxy']):.2f}）後，"
                 f"P/B 係數的雙尾 p 值為 {sensitivity['pb_proxy'][1]:.4f}。",
             ])
-    legacy = sum(row.get("feature_basis") == "legacy_selected_source" for row in complete)
-    umd = sum(row.get("feature_basis") == "umd_summary_explicit_rules" for row in complete)
-    counts = "、".join(f"{label} {sum(row[key] == '1' for row in complete)} 筆" for key, label in FEATURES)
     report.extend([
         "",
         "## 解讀限制",
         "",
-        f"- 披露為初步編碼，其中 {legacy} 筆沿用個別選定來源，{umd} 筆依 UMD 摘要判讀。"
-        f"編為 1 的事件分別為{counts}。UMD 摘要可能納入後續資訊，首次公開內容與盤後發布時點仍待逐筆覆核。",
-        f"- 財務欄位齊備的披露樣本為 {len(financial)} 筆，另有 {len(complete) - len(financial)} 筆只納入披露模型。"
+        "- 首次公開日期與盤後發布時點仍待逐筆覆核。",
+        f"- RQ2 樣本中有 {len(typed_events) - len(financial_events)} 筆缺少至少一項財務欄位。"
         "市值由事件前一交易日的未調整收盤價乘以當時已公開的普通股股數估算，P/B 另使用當時已公開的正股東權益。",
         "- 研究結果適用於目前可比對且有足夠行情的事件。事件時點、樣本篩選及同期公司消息限制因果推論。",
         "",
