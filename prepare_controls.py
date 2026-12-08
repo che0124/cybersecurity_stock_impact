@@ -8,11 +8,12 @@ from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
-from analyze import DATA, ROOT, read_csv
+from analyze import CAR_SAMPLE_ESTIMATION_MINIMUMS, DATA, INCLUDED_CAR_SAMPLE, ROOT, read_csv
 
-FIELDS = ("ln_market_cap_proxy", "pb_proxy", "finance_price_date", "finance_close",
-          "finance_shares", "finance_shares_asof", "finance_shares_filed",
-          "finance_equity", "finance_equity_asof", "finance_equity_filed",
+OBSERVED_FINANCE_FIELDS = ("finance_price_date", "finance_close", "finance_shares",
+                           "finance_shares_asof", "finance_shares_filed", "finance_equity",
+                           "finance_equity_asof", "finance_equity_filed")
+FIELDS = ("ln_market_cap_proxy", "pb_proxy", *OBSERVED_FINANCE_FIELDS,
           "finance_sec_url", "finance_price_url", "finance_status")
 NEWS_FIELDS = ("confound_status", "confound_dates", "confound_evidence")
 CACHE = ROOT / ".cache" / "financial_controls"
@@ -134,13 +135,15 @@ def main():
     day_index = {day: index for index, day in enumerate(days)}
 
     def prepare(row):
-        if row.get("finance_status") == "estimated_proxy":
-            controls = {field: row[field] for field in FIELDS}
+        if all(row.get(field) for field in OBSERVED_FINANCE_FIELDS):
+            controls = {}
         else:
             index = bisect_left(days, row["announcement_date"])
             controls = finance(row, days[index - 1], agent) if index else {
                 **dict.fromkeys(FIELDS, ""), "finance_status": "previous_session_missing"
             }
+        if row.get("analysis_status", INCLUDED_CAR_SAMPLE) not in CAR_SAMPLE_ESTIMATION_MINIMUMS:
+            return controls
         center = day_index[row["t0"]]
         window = days[max(0, center - 1):center + 2]
         return {**controls, **filing_check(row, window, agent)}
@@ -154,7 +157,8 @@ def main():
         writer.writeheader()
         writer.writerows(events)
     staged.replace(path)
-    print(dict(Counter(row["finance_status"] for row in events)))
+    print(dict(Counter(row["finance_status"] for row in events
+                       if row.get("analysis_status", INCLUDED_CAR_SAMPLE) in CAR_SAMPLE_ESTIMATION_MINIMUMS)))
 
 
 if __name__ == "__main__":
