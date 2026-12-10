@@ -41,6 +41,10 @@ $sample_flow
 
 分析交易日涵蓋 **$event_dates**，按年為 $events_by_year。原始匯出與分析事件日依不同欄位統計。未能直接比對名稱的紀錄仍可能透過受控子公司關係找到發行人。
 
+依同一套規則覆核原先 CAR 為正及為負的事件日期。逐筆比對有日期的公開公司公告、政府申報與第三方報導，採可核對的同一事件最早公開來源。內部發現、重大性判定及私下寄送通知日期另行辨識。監管機關公開清冊只列通報日的個案，以該日為公開日期代理。第三方報導先於公司證實時，保留報導當時的證據強度。缺少發布時分的個案在上市比對表保留判定依據，並依交易日曆暫定分析交易日。日期、交易日與修正理由見上市比對表。 [SEC 公布規則](https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/determine-status-my-filing)
+
+Hewlett Packard Enterprise 有一筆 2025 年 2 月的後續通知，對應首次於 2024 年 1 月 24 日申報的事件。該筆首次公開日早於本研究涵蓋期間，查核紀錄保留在資料表，並自 CAR 分析樣本排除。 [HPE 首次申報](https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/0001645590-24-000009-index.htm)
+
 ### 3.2 變項操作化
 
 | 變項 | 定義與用途 |
@@ -87,7 +91,7 @@ $control_results
 
 **事件異質性。** $discussion_types 樣本集中在 Exploitive，另外兩組筆數較少，平均值容易受個別事件影響。同期申報分組也受事件組成與個案差異影響。
 
-**公開時點與同期公司消息。** 有些公開報導缺乏精確發布時間，資料也可能漏掉先前曝光或只向部分對象發布的資訊。以 ServiceTitan（TTAN）為例，事件窗內另有財報申報。指定 8-K 項目只能覆蓋部分公司消息，6-K、其他申報及新聞稿也可能與股價反應重疊。 [ServiceTitan 8-K](https://www.sec.gov/Archives/edgar/data/1638826/000163882626000093/ttan-20260908.htm)
+**公開時點與同期公司消息。** 有些公開報導缺乏精確發布時間，資料也可能漏掉先前曝光或只向部分對象發布的資訊。以 ServiceTitan（TTAN）為例，較早的技術報導已具名指出其軟體套件受影響。本研究據此將事件日從 9 月 8 日的財報日更正為 8 月 4 日。指定 8-K 項目只能覆蓋部分公司消息，6-K、其他申報及新聞稿也可能與股價反應重疊。 [8 月 4 日公開報導](https://semgrep.dev/blog/2026/its-not-npm-ver-yet-npm-worm-chaindrop-hits-400-packages-including-jaredwray-servicetitan-ornikar-qlik-and-nebulajs/) · [ServiceTitan 9 月 8 日財報申報](https://www.sec.gov/Archives/edgar/data/1638826/000163882626000093/ttan-20260908.htm)
 
 **樣本代表性與財務缺漏。** 事件必須進入公開來源，並可核對美股發行人、時間與價格才會納入，因此結果適用於本研究的可比對樣本。$financial_missing 筆有類型的事件缺少至少一項財務變項，完整資料迴歸的推論範圍限於該子樣本。視窗重疊群聚也僅用於整體平均反應。若同一公司重複出現，或同一事件波及多家公司，分組比較的實際不確定性可能更大。
 

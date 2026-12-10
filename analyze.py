@@ -39,6 +39,7 @@ REVIEW_LABELS = {
     "listed_insufficient_estimation_history": "估計窗行情不足",
     "listed_missing_supplier_prices": "已比對發行人，行情缺漏",
     "issuer_session_already_in_sample": "同一股票及分析交易日已納入",
+    "first_disclosure_outside_study_period": "首次公開日在研究涵蓋期間之前",
     "nonvictim_role": "紀錄中的公司為服務供應商，缺乏自身受影響佐證",
     "nonvictim_reporter": "報導發布者缺乏自身受影響佐證",
     "name_collision": "名稱相符，發行人不符",
