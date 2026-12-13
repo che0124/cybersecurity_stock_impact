@@ -1,0 +1,48 @@
+{
+  "strict_all": {
+    "k": 2,
+    "n": 100,
+    "rate": 0.02,
+    "wilson95": [
+      0.0055,
+      0.07
+    ],
+    "pool": 1779,
+    "projected": 36,
+    "projected95": [
+      10,
+      125
+    ]
+  },
+  "lenient_all": {
+    "k": 4,
+    "n": 100,
+    "rate": 0.04,
+    "wilson95": [
+      0.0157,
+      0.0984
+    ],
+    "pool": 1779,
+    "projected": 71,
+    "projected95": [
+      28,
+      175
+    ]
+  },
+  "lenient_opimpact": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.0918
+    ],
+    "pool": 789,
+    "projected": 0,
+    "projected95": [
+      0,
+      72
+    ]
+  },
+  "undetermined_victim": 17
+}

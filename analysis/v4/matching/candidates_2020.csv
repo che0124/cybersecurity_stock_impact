@@ -1,0 +1,293 @@
+﻿slug,event_date,organization,country,event_type,frame_group,basis,match_key,symbol,issuer_name,exchange,via,alias_source
+00a7d908c879fd82,2020-09-23,Sandhills Medical Foundation,United States of America,Mixed,opimpact_all,desc,data storage,DTST,Data Storage Corporation,Nasdaq,,listing
+011b4478e3892af8,2020-07-01,Trinity Metro,United States of America,Mixed,opimpact_all,org,trinity,TRN,"Trinity Industries, Inc.",NYSE,,listing
+038af1ca0470f7d4,2020-12-13,Habana Labs,Israel,Mixed,opimpact_all,alias_exact,habana labs,INTC,Intel,Nasdaq,Habana Labs,wikidata
+0444c727b504eee4,2020-12-16,Taylor Made Diagnostics,United States of America,Mixed,opimpact_all,org,diagnostics,CODX,"Co-Diagnostics, Inc.",Nasdaq,,listing
+06184edd3aa936ce,2020-05-06,Fresenius,Germany,Mixed,opimpact_all,prefix,fresenius medical care,FMS,Fresenius Medical Care AG,NYSE,,listing
+08f5670d31edc2fa,2020-08-13,U.S. Financial Industry Regulatory Authority (FINRA) members,United States of America,Mixed,opimpact_all,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+09298b001dda197a,2020-10-22,Steelcase,United States of America,Disruptive,opimpact_all,alias_exact,steelcase,HNI,HNI Corporation,NYSE,Steelcase,wikidata
+09298b001dda197a,2020-10-22,Steelcase,United States of America,Disruptive,opimpact_all,alias_exact,steelcase,SCS,Steelcase,NYSE,hist ~,wikidata_hist
+0bd687af5d17563e,2020-08-20,SK hynix,Korea (the Republic of),Mixed,opimpact_all,exact,sk hynix,SKHY,SK hynix Inc.,Nasdaq,,listing
+0d75dcc9fb7ff341,2020-09-08,"Hartford, CT",United States of America,Disruptive,opimpact_all,prefix,hartford insurance,HIG,"The Hartford Insurance Group, Inc.",NYSE,,listing
+0e1ce57217b63cf5,2020-09-27,Universal Health Services,United States of America,Disruptive,opimpact_all,exact,universal health,UHS,"Universal Health Services, Inc.",NYSE,,listing
+0e1ce57217b63cf5,2020-09-27,Universal Health Services,United States of America,Disruptive,opimpact_all,org,universal,UVV,Universal Corporation,NYSE,,listing
+0e1ce57217b63cf5,2020-09-27,Universal Health Services,United States of America,Disruptive,opimpact_all,prefix,universal health realty income trust,UHT,Universal Health Realty Income Trust,NYSE,,listing
+0ee60ae1ef68d202,2020-01-24,Official website of the Greek Fire Service,Greece,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+17143b7e0528ff1f,2020-02-15,EMCOR Group,United States of America,Disruptive,opimpact_all,exact,emcor,EME,"EMCOR Group, Inc.",NYSE,,listing
+17a24931bb21146b,2020-09-17,New York Foundation for Senior Citizens,United States of America,Mixed,opimpact_all,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+17a24931bb21146b,2020-09-17,New York Foundation for Senior Citizens,United States of America,Mixed,opimpact_all,org,citizens,CIA,"Citizens, Inc.",NYSE,,listing
+17e45ee9737a874b,2020-05-08,Nipissing First Nation,Canada,Mixed,opimpact_all,org,first,FUNC,First,Nasdaq,,listing
+1a1c575555ca32cd,2020-07-15,Twitter,United States of America,Mixed,opimpact_all,alias_exact,twitter,TWTR,"Twitter, Inc.",NYSE,hist 2013-11-07~2022-10-27,wikidata_hist
+1b8525e2db3d5c41,2020-06-25,Xerox Corporation,United States of America,Mixed,opimpact_all,exact,xerox,XRX,Xerox Holdings Corporation,Nasdaq,,listing
+205b5fe917449443,2020-08-27,MoneyGram,United States of America,Disruptive,opimpact_all,alias_exact,moneygram,MGI,MoneyGram,Nasdaq,hist 2004-07-01~,wikidata_hist
+24dcbe3a946e04ec,2020-12-28,Whirlpool,United States of America,Mixed,opimpact_all,exact,whirlpool,WHR,Whirlpool Corporation,NYSE,,listing
+25768ea964b708dd,2020-06-14,Sapiens International,Israel,Disruptive,opimpact_all,alias_exact,sapiens,FORTY,Formula Systems (1985) Ltd.,Nasdaq,Sapiens International Corporation N.v,wikidata
+263646b3a5b7735e,2020-08-10,Virtu Financial,United States of America,Mixed,opimpact_all,exact,virtu financial,VIRT,"Virtu Financial, Inc.",NYSE,,listing
+263646b3a5b7735e,2020-08-10,Virtu Financial,United States of America,Mixed,opimpact_all,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+27ea22023f2781e6,2020-08-06,Community School Corporation of Southern Hancock County district,United States of America,Disruptive,opimpact_all,org,southern,SO,Southern Company (The),NYSE,,listing
+2813534ddfcf85ac,2020-11-16,Americold,United States of America,Disruptive,opimpact_all,prefix,americold realty trust,COLD,"Americold Realty Trust, Inc.",NYSE,,listing
+2856b78905681aa2,2020-06-30,Roblox,United States of America,Disruptive,opimpact_all,exact,roblox,RBLX,Roblox Corporation,NYSE,,listing
+2c6de5ba475a902b,2020-08-07,Reddit,United States of America,Disruptive,opimpact_all,exact,reddit,RDDT,"Reddit, Inc.",NYSE,,listing
+3025d31c89e09ead,2020-03-23,LTI Power System,United States of America,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+313b43331d1804ba,2020-12-23,Innovative Solution for Healthcare,Viet Nam,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+323045c68f23ec2b,2020-01-27,Los Angeles Chargers,United States of America,Disruptive,opimpact_all,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+33d158f683731cb5,2020-12-02,Spotify,Sweden,Disruptive,opimpact_all,exact,spotify,SPOT,Spotify Technology S.A.,NYSE,,listing
+37c0aa3815265f9a,2020-09-21,Commonwealth Scientific and Industrial Research Organisation,Australia,Disruptive,opimpact_all,org,industrial,GIC,Global Industrial Company,NYSE,,listing
+37c0aa3815265f9a,2020-09-21,Commonwealth Scientific and Industrial Research Organisation,Australia,Disruptive,opimpact_all,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+391b85e7734f8daa,2020-08-06,Hudson Independent School District,United States of America,Disruptive,opimpact_all,org,hudson,HDSN,"Hudson Technologies, Inc.",Nasdaq,,listing
+3920595440b08e75,2020-08-28,Delta,Netherlands,Disruptive,opimpact_all,alias_exact,delta,DAL,Delta Air Lines,NYSE,Delta (Denmark),wikidata
+3d9208bc91210940,2020-12-01,Warren-Washington-Albany ARC,United States of America,Mixed,opimpact_all,org,albany,AIN,Albany International Corporation,NYSE,,listing
+4055a5f050d4e7c0,2020-05-29,Conduent,United States of America,Mixed,opimpact_all,exact,conduent,CNDT,Conduent Incorporated,Nasdaq,,listing
+40801a01c7feefa7,2020-09-26,Arthur J. Gallagher & Co.,United States of America,Disruptive,opimpact_all,exact,arthur j gallagher,AJG,Arthur J. Gallagher & Co.,NYSE,,listing
+411253485c86e09e,2020-12-06,Miller County,United States of America,Disruptive,opimpact_all,org,miller,MLR,"Miller Industries, Inc.",NYSE,,listing
+43e745829cd81465,2020-06-18,Lion,Australia,Disruptive,opimpact_all,alias_exact,lion,ORAN,Orange,NYSE,LION,wikidata
+43e745829cd81465,2020-06-18,Lion,Australia,Disruptive,opimpact_all,exact,lion,LGHL,Lion Group Holding Ltd.,Nasdaq,,listing
+45421bad3fc610df,2020-09-21,IPG Photonics,United States of America,Mixed,opimpact_all,exact,ipg photonics,IPGP,IPG Photonics Corporation,Nasdaq,,listing
+4858180fd9096e21,2020-04-23,SeaChange International,United States of America,Mixed,opimpact_all,alias_exact,seachange,SEAC,SeaChange International,Nasdaq,hist 1996-11-05~,wikidata_hist
+4bdb71da1aa6cedd,2020-08-06,Forsee Power,France,Mixed,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+4c06a188015d3751,2020-07-21,Amphastar Pharmaceuticals,United States of America,Mixed,opimpact_all,exact,amphastar pharmaceuticals,AMPH,"Amphastar Pharmaceuticals, Inc.",Nasdaq,,listing
+4d66d78e227a74c3,2020-09-02,Meteorological Service of New Zealand (Metservice),New Zealand,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+584368c41f597650,2020-12-03,Kmart,United States of America,Disruptive,opimpact_all,alias_exact,kmart,SHLD,Sears Holdings Corporation,Nasdaq,Kmart,wikidata
+5d6df93dc0b3d8d6,2020-04-14,Canadian medical research facility,Canada,Disruptive,opimpact_all,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+5e06e109aa0ed976,2020-01-27,New York Giants,United States of America,Disruptive,opimpact_all,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+5fb7628d5686da27,2020-08-06,Canon,Japan,Mixed,opimpact_all,alias_exact,canon,CAJ,Canon Inc.,NYSE,hist 1994-01-03~2023-03-06,wikidata_hist
+60abb8813f331b03,2020-02-21,Reading Municipal Light Department (RMLD),United States of America,Disruptive,opimpact_all,org,reading,RDI,Reading International Inc,Nasdaq,,listing
+60abb8813f331b03,2020-02-21,Reading Municipal Light Department (RMLD),United States of America,Disruptive,opimpact_all,org,reading,RDIB,Reading International Inc,Nasdaq,,listing
+61646a7a8e2ceded,2020-04-14,Canadian government healthcare organization,Canada,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+61bb100cfa3059a5,2020-07-09,Cloudflare,United States of America,Disruptive,opimpact_all,exact,cloudflare,NET,"Cloudflare, Inc.",NYSE,,listing
+62c994af85b89543,2020-05-31,Coincheck,Japan,Mixed,opimpact_all,exact,coincheck,CNCK,Coincheck Group N.V.,Nasdaq,,listing
+637732ede666486d,2020-05-11,Pitney Bowes,United States of America,Mixed,opimpact_all,exact,pitney bowes,PBI,Pitney Bowes Inc.,NYSE,,listing
+63a2de4033c32ee4,2020-07-04,"Sheriff's Office for Cooke County, Texas",United States of America,Mixed,opimpact_all,prefix,texas community bancshares,TCBS,"Texas Community Bancshares, Inc.",Nasdaq,,listing
+63a2de4033c32ee4,2020-07-04,"Sheriff's Office for Cooke County, Texas",United States of America,Mixed,opimpact_all,prefix,texas pacific land,TPL,Texas Pacific Land Corporation,NYSE,,listing
+63a2de4033c32ee4,2020-07-04,"Sheriff's Office for Cooke County, Texas",United States of America,Mixed,opimpact_all,prefix,texas ventures acquisition iii,TVA,Texas Ventures Acquisition III Corp,Nasdaq,,listing
+63a2de4033c32ee4,2020-07-04,"Sheriff's Office for Cooke County, Texas",United States of America,Mixed,opimpact_all,prefix,texas ventures acquisition iv,TVIV,Texas Ventures Acquisition IV Corp,Nasdaq,,listing
+63a2de4033c32ee4,2020-07-04,"Sheriff's Office for Cooke County, Texas",United States of America,Mixed,opimpact_all,prefix,texas instruments,TXN,Texas Instruments Incorporated,Nasdaq,,listing
+63a2de4033c32ee4,2020-07-04,"Sheriff's Office for Cooke County, Texas",United States of America,Mixed,opimpact_all,prefix,texas roadhouse,TXRH,"Texas Roadhouse, Inc.",Nasdaq,,listing
+64306c33e5670568,2020-10-22,"Minerals Technologies, Inc.",United States of America,Mixed,opimpact_all,exact,minerals,MTX,Minerals Technologies Inc.,NYSE,,listing
+64cb8e25938ee89d,2020-12-12,Ambulance service in Warsaw,Poland,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+6604610efb22d04c,2020-08-19,GEO Group,United States of America,Mixed,opimpact_all,alias_exact,geo,GM,General Motors,NYSE,Geo,wikidata
+660595497f9e2763,2020-03-30,GoDaddy,United States of America,Mixed,opimpact_all,exact,godaddy,GDDY,GoDaddy Inc.,NYSE,,listing
+67cf084316be3c65,2020-07-21,Coinbase,United States of America,Mixed,opimpact_all,exact,coinbase,COIN,"Coinbase Global, Inc.",Nasdaq,,listing
+684c602243953d04,2020-06-09,South Africa's Life Healthcare,South Africa,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+6bbb203ba740b756,2020-11-03,Brazilian Superior Court of Justice,Brazil,Disruptive,opimpact_all,org,superior,SGC,"Superior Group of Companies, Inc.",Nasdaq,,listing
+6f4510b8d1162922,2020-03-31,Cosan,Brazil,Mixed,opimpact_all,alias_exact,cosan,CZZ,Cosan,NYSE,hist 2007-08-16~,wikidata_hist
+6f929c37777c4eef,2020-12-24,Citrix,United States of America,Disruptive,opimpact_all,alias_exact,citrix,CTXS,Citrix Systems,Nasdaq,Citrix (Switzerland),wikidata
+73b9b88d42a20752,2020-11-20,Manchester United F.C.,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,alias_exact,manchester united fc,MANU,Manchester United plc,NYSE,Manchester United F.C.,wikidata
+7a04886dd28ee0cc,2020-10-07,AAA Ambulance Service,United States of America,Mixed,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+7e4f3a662f85bde1,2020-02-25,NRC Health,United States of America,Disruptive,opimpact_all,exact,nrc health,NRC,NRC Health,Nasdaq,,listing
+8043874177cc8b75,2020-10-10,Barnes & Noble,United States of America,Mixed,opimpact_all,alias_exact,barnes noble,BKS,Barnes & Noble,NYSE,hist ~,wikidata_hist
+8043874177cc8b75,2020-10-10,Barnes & Noble,United States of America,Mixed,opimpact_all,prefix,barnes noble education,BNED,"Barnes & Noble Education, Inc",NYSE,,listing
+836979c797110170,2020-05-11,Diebold Nixdorf,United States of America,Disruptive,opimpact_all,exact,diebold nixdorf,DBD,Diebold Nixdorf Incorporated,NYSE,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,alias_exact,national,RILY,"BRC Group Holdings, Inc",Nasdaq,National Holdings,wikidata
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national vision,EYE,"National Vision Holdings, Inc.",Nasdaq,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national beverage,FIZZ,National Beverage Corp.,Nasdaq,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national capital bancorp,NACB,"National Capital Bancorp, Inc.",Nasdaq,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national bank,NBHC,National Bank Holdings Corporation,NYSE,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national cinemedia,NCMI,"National CineMedia, Inc.",Nasdaq,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national energy reunited,NESR,National Energy Services Reunited Corp,Nasdaq,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national fuel gas,NFG,National Fuel Gas Company,NYSE,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national grid transco national grid,NGG,"National Grid Transco, PLC National Grid PLC (NEW)",NYSE,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national healthcare,NHC,National HealthCare Corporation,NYSE American,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national health investors,NHI,"National Health Investors, Inc.",NYSE,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national healthcare properties,NHP,"National Healthcare Properties, Inc.",Nasdaq,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national bankshares,NKSH,"National Bankshares, Inc.",Nasdaq,,listing
+83d27cfc91488459,2020-03-13,The National,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,prefix,national presto,NPK,"National Presto Industries, Inc.",NYSE,,listing
+84813bafe92224c7,2020-08-31,Miami-Dade County Public Schools,United States of America,Disruptive,opimpact_all,org,miami,MIAX,"Miami International Holdings, Inc.",NYSE,,listing
+852e90111f49b295,2020-07-04,Orange,France,Mixed,opimpact_all,alias_exact,orange,ORAN,Orange,NYSE,hist ~,wikidata_hist
+852e90111f49b295,2020-07-04,Orange,France,Mixed,opimpact_all,prefix,orange county bancorp,OBT,"Orange County Bancorp, Inc.",Nasdaq,,listing
+89243f6e385cbeb8,2020-04-15,EA Sports,United States of America,Disruptive,opimpact_all,alias_exact,ea sports,EA,Electronic Arts,Nasdaq,EA Sports,wikidata
+8ca753ba1f417a7c,2020-09-24,OTP Bank,Hungary,Disruptive,opimpact_all,alias_exact,otp bank,TROW,T. Rowe Price,Nasdaq,OTP Bank,wikidata
+8d551993c484abae,2020-03-18,Blizzard Entertainment,United States of America,Disruptive,opimpact_all,alias_exact,blizzard entertainment,MSFT,,,Blizzard Entertainment,main_review
+8d61cb7cd910e836,2020-07-28,Mattel,United States of America,Disruptive,opimpact_all,alias_exact,mattel,TROW,T. Rowe Price,Nasdaq,Mattel,wikidata
+8d61cb7cd910e836,2020-07-28,Mattel,United States of America,Disruptive,opimpact_all,exact,mattel,MAT,"Mattel, Inc.",Nasdaq,,listing
+8ed55ffa09379235,2020-04-18,Cognizant,United States of America,Disruptive,opimpact_all,exact,cognizant,CTSH,Cognizant Technology Solutions Corporation,Nasdaq,,listing
+8fa895be24ef9b29,2020-06-11,Infinity Diagnostics Center,United States of America,Disruptive,opimpact_all,org,diagnostics,CODX,"Co-Diagnostics, Inc.",Nasdaq,,listing
+928149e3a8248ae8,2020-05-12,W&T Offshore,United States of America,Mixed,opimpact_all,exact,w t offshore,WTI,"W&T Offshore, Inc.",NYSE,,listing
+95f01e47ac4f6e17,2020-07-01,Stradis Healthcare,United States of America,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+965fb9924a5c2002,2020-10-16,Undisclosed company developing power control solutions,Undetermined,Mixed,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+96b6d5c32d066d7f,2020-08-27,PayPal,United States of America,Disruptive,opimpact_all,alias_exact,paypal,EBAY,eBay,Nasdaq,PayPal,wikidata
+96b6d5c32d066d7f,2020-08-27,PayPal,United States of America,Disruptive,opimpact_all,exact,paypal,PYPL,"PayPal Holdings, Inc.",Nasdaq,,listing
+994453a27d5c8acd,2020-06-17,Light S.A.,Brazil,Disruptive,opimpact_all,alias_exact,light,CIG,Companhia Energética de Minas Gerais,NYSE,Light S.A.,wikidata
+99f56ec761d3c44b,2020-10-02,Jonah Williams Twitter account,United States of America,Disruptive,opimpact_all,org,williams,WMB,"Williams Companies, Inc. (The)",NYSE,,listing
+9a69212ff7ef79d3,2020-08-30,Undisclosed American video delivery solutions provider,United States of America,Mixed,opimpact_all,alias_org,video delivery,CMCSA,Comcast,Nasdaq,Video delivery,wikidata
+9e18cebb857315b2,2020-06-15,MaxLinear,United States of America,Mixed,opimpact_all,exact,maxlinear,MXL,"MaxLinear, Inc",Nasdaq,,listing
+9f5d0730f219b650,2020-07-18,Telecom Argentina,Argentina,Disruptive,opimpact_all,exact,telecom argentina,TEO,Telecom Argentina SA,NYSE,,listing
+a276e7c822d2cb35,2020-08-27,Venmo,United States of America,Disruptive,opimpact_all,alias_exact,venmo,PYPL,PayPal Holdings,Nasdaq,Venmo,wikidata
+a50e9b4eb4f128ae,2020-09-10,Equinix,United States of America,Mixed,opimpact_all,exact,equinix,EQIX,"Equinix, Inc.",Nasdaq,,listing
+a6c7496f8aee3904,2020-08-14,R1 RCM,United States of America,Disruptive,opimpact_all,alias_exact,r1 rcm,RCM,R1 RCM,NYSE,hist ~,wikidata_hist
+a8574193c3fedfe6,2020-04-11,Magellan Health,United States of America,Mixed,opimpact_all,alias_exact,magellan health,CNC,Centene Corporation,NYSE,Magellan Health,wikidata
+a8574193c3fedfe6,2020-04-11,Magellan Health,United States of America,Mixed,opimpact_all,alias_exact,magellan health,MGLN,Magellan Health,Nasdaq,hist ~,wikidata_hist
+a8fc02f9e0ab9a92,2020-08-15,Carnival Corporation,United States of America,Mixed,opimpact_all,alias_exact,carnival,CCL,,,Carnival Corporation,main_review
+a98b7e5f4cf15676,2020-12-28,AIDA Cruises,Germany,Mixed,opimpact_all,alias_exact,aida cruises,CCL,Carnival Corporation,NYSE,AIDA Cruises,wikidata
+b1d4f803e4d16340,2020-06-11,eHealth Saskatchewan,Canada,Mixed,opimpact_all,org,ehealth,EHTH,"eHealth, Inc.",Nasdaq,,listing
+b307f101ed71ea9c,2020-02-04,Undisclosed state-level voter registration and information site,United States of America,Disruptive,opimpact_all,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing
+b33d04f2830ffa92,2020-07-28,New York state's Metropolitan Transport Authority,United States of America,Disruptive,opimpact_all,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+b3a37e4128b17b43,2020-09-23,Tyler Technologies,United States of America,Disruptive,opimpact_all,exact,tyler,TYL,"Tyler Technologies, Inc.",NYSE,,listing
+b769bb8fceeaf629,2020-10-29,Dickinson County Healthcare System,United States of America,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+b7961fd01b5d77ef,2020-07-15,Blackbaud,United States of America,Mixed,opimpact_all,exact,blackbaud,BLKB,"Blackbaud, Inc.",Nasdaq,,listing
+b94ce6d71e5292d7,2020-12-15,Forward Air,United States of America,Mixed,opimpact_all,exact,forward air,FWRD,Forward Air Corporation,Nasdaq,,listing
+b94ce6d71e5292d7,2020-12-15,Forward Air,United States of America,Mixed,opimpact_all,org,forward,FWDI,"Forward Industries, Inc.",Nasdaq,,listing
+ba07a216101766dd,2020-06-08,Honda,Japan,Disruptive,opimpact_all,alias_exact,honda,HMC,Honda,NYSE,Honda,wikidata
+ba40a39b9ef73cc5,2020-09-09,Trinity West Elementary School,United States of America,Disruptive,opimpact_all,org,trinity,TRN,"Trinity Industries, Inc.",NYSE,,listing
+bbcc56cdff0ff4a8,2020-09-12,Artech Information Systems,United States of America,Mixed,opimpact_all,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing
+bccdc624c47d0cea,2020-04-01,10x Genomics,United States of America,Mixed,opimpact_all,exact,10x genomics,TXG,"10x Genomics, Inc.",Nasdaq,,listing
+bce7a195cfb94628,2020-09-19,National Highway Authority of India,India,Mixed,opimpact_all,org,highway,HIHO,Highway Holdings Limited,Nasdaq,,listing
+bf7c2e8b453c7bfa,2020-02-18,Undisclosed natural gas compression facility,United States of America,Disruptive,opimpact_all,org,natural gas,NGS,"Natural Gas Services Group, Inc.",NYSE,,listing
+c5ee3be1a7300a55,2020-08-27,Braintree,United States of America,Disruptive,opimpact_all,alias_exact,braintree,PYPL,PayPal Holdings,Nasdaq,Braintree,wikidata
+c92e360da2d0f360,2020-07-23,Garmin,United States of America,Disruptive,opimpact_all,exact,garmin,GRMN,Garmin Ltd.,NYSE,,listing
+ceea2d8bf697eca6,2020-08-28,Signet,Netherlands,Disruptive,opimpact_all,prefix,signet jewelers common shares,SIG,Signet Jewelers Limited Common Shares,NYSE,,listing
+d191dc508cd5c23c,2020-08-28,Cisco WebEx,United States of America,Disruptive,opimpact_all,org,cisco,CSCO,"Cisco Systems, Inc.",Nasdaq,,listing
+d2e95b3bd62239f6,2020-05-01,Dakota Carrier Network,United States of America,Mixed,opimpact_all,org,carrier,CARR,Carrier Global Corporation,NYSE,,listing
+d396cba7077c3491,2020-11-30,Embraer,Brazil,Mixed,opimpact_all,alias_exact,embraer,ERJ,Embraer,NYSE,hist ~,wikidata_hist
+d396cba7077c3491,2020-11-30,Embraer,Brazil,Mixed,opimpact_all,exact,embraer,EMBJ,Embraer S.A.,NYSE,,listing
+d690bb1aad691edc,2020-03-05,Communications & Power Industries (CPI),United States of America,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+d7f5a1e0f33cccf0,2020-12-25,Practice First Medical Management Solutions,United States of America,Mixed,opimpact_all,org,first,FUNC,First,Nasdaq,,listing
+d8b06d0421c37b4f,2020-04-30,NWT Power Corporation,Canada,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+dc5dc6b60ba20c52,2020-03-26,Chubb,United States of America,Mixed,opimpact_all,exact,chubb,CB,Chubb Limited,NYSE,,listing
+dc9d747434f2d910,2020-07-28,The Bank of Ireland,Ireland,Mixed,opimpact_all,alias_exact,bank ireland,BIRG,Bank of Ireland,NYSE,hist ~,wikidata_hist
+de3beec0ac602e80,2020-12-24,Sangoma Technologies,Canada,Mixed,opimpact_all,exact,sangoma,SANG,Sangoma Technologies Corporation,Nasdaq,,listing
+e0633e08ce66a68d,2020-08-25,Brookfield Residential,United States of America,Mixed,opimpact_all,alias_exact,brookfield residential,BAM,Brookfield Corporation,NYSE,Brookfield Residential,wikidata
+e0633e08ce66a68d,2020-08-25,Brookfield Residential,United States of America,Mixed,opimpact_all,org,brookfield,BN,Brookfield Corporation Ltd.,NYSE,,listing
+e8e13f106bb60ce5,2020-09-18,Indian Ministry of Electronics and Information Technology,India,Mixed,opimpact_all,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing
+ed7c0be8725bb401,2020-12-12,Staircase Financial Management,New Zealand,Mixed,opimpact_all,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+f36d552be7cc4964,2020-07-07,VOXX International,United States of America,Mixed,opimpact_all,alias_exact,voxx,VOXX,Voxx International,Nasdaq,hist ~,wikidata_hist
+f5f92321ff3a0242,2020-12-06,GBMC HealthCare,United States of America,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+fa29fd9c9d440cf2,2020-02-04,North Miami Beach Police Department,United States of America,Disruptive,opimpact_all,org,miami,MIAX,"Miami International Holdings, Inc.",NYSE,,listing
+fc4c3dffc3dd7c08,2020-06-14,Sapiens International,Israel,Disruptive,opimpact_all,alias_exact,sapiens,FORTY,Formula Systems (1985) Ltd.,Nasdaq,Sapiens International Corporation N.v,wikidata
+06a4ce19cd792060,2020-11-13,New York Bar Association,United States of America,Exploitive,exploitive_sample,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+084a7dc7fc9cde87,2020-09-25,Oxford Brookes University,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,oxford,OXM,"Oxford Industries, Inc.",NYSE,,listing
+0914aef2d4b15cd8,2020-11-04,Mashable,United States of America,Exploitive,exploitive_sample,alias_exact,mashable,JCOM,J2 Global,Nasdaq,Mashable,wikidata
+098f36b218db8cdd,2020-01-30,NEC,Japan,Exploitive,exploitive_sample,alias_exact,nec,LYG,Lloyds Banking Group,NYSE,NEC Group,wikidata
+1039613e8b084740,2020-08-05,Einstein Healthcare Network,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+10664b04a51b8236,2020-12-03,Maxim Healthcare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+10bd840136d62883,2020-07-08,Roper St. Francis Hospital,United States of America,Exploitive,exploitive_sample,org,roper,ROP,"Roper Technologies, Inc.",Nasdaq,,listing
+1411baaf585293fb,2020-04-22,Service NSW,Australia,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+14c790e62cf37662,2020-06-18,Wells Fargo customers,United States of America,Exploitive,exploitive_sample,org,wells fargo,WFC,Wells Fargo & Company,NYSE,,listing
+1549801f9989943d,2020-09-22,Shopify,Canada,Exploitive,exploitive_sample,exact,shopify,SHOP,Shopify Inc.,Nasdaq,,listing
+1d47ab70804ecb59,2020-11-25,Belden,United States of America,Exploitive,exploitive_sample,exact,belden,BDC,Belden Inc,NYSE,,listing
+2390de8ee1ad0886,2020-12-21,VMware,United States of America,Exploitive,exploitive_sample,alias_exact,vmware,AVGO,Broadcom,Nasdaq,VMware,wikidata
+2390de8ee1ad0886,2020-12-21,VMware,United States of America,Exploitive,exploitive_sample,alias_exact,vmware,VMW,VMware,NYSE,hist ~,wikidata_hist
+248cac72eaad6ac6,2020-07-28,Legacy Community Health,United States of America,Exploitive,exploitive_sample,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+272f6404ad0a0131,2020-10-20,OSF HealthCare System,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+29cc9eb00b85ba5b,2020-06-03,Duluth School District,United States of America,Exploitive,exploitive_sample,org,duluth,DLTH,Duluth Holdings Inc.,Nasdaq,,listing
+2d9bf888130ca451,2020-12-13,SolarWinds,United States of America,Exploitive,exploitive_sample,alias_exact,solarwinds,SWI,SolarWinds,NYSE,hist ~,wikidata_hist
+34fd9908187e06b3,2020-08-26,PayPal,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,alias_exact,paypal,EBAY,eBay,Nasdaq,PayPal,wikidata
+34fd9908187e06b3,2020-08-26,PayPal,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,exact,paypal,PYPL,"PayPal Holdings, Inc.",Nasdaq,,listing
+35d36d36b640b239,2020-03-05,Carnival Corporation,United States of America,Exploitive,exploitive_sample,alias_exact,carnival,CCL,,,Carnival Corporation,main_review
+395f251d64ed378d,2020-02-04,Eastern Virginia Medical School,United States of America,Exploitive,exploitive_sample,org,eastern,ELOG,Eastern International Ltd.,Nasdaq,,listing
+395f251d64ed378d,2020-02-04,Eastern Virginia Medical School,United States of America,Exploitive,exploitive_sample,org,eastern,EML,Eastern Company (The),Nasdaq,,listing
+39988e16077f16d5,2020-12-30,T-Mobile,United States of America,Exploitive,exploitive_sample,prefix,t mobile us,TMUS,"T-Mobile US, Inc.",Nasdaq,,listing
+3c03e379c32d1a02,2020-11-16,AstraZeneca,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,exact,astrazeneca,AZN,AstraZeneca PLC,NYSE,,listing
+3c05fe5b5d34cfa1,2020-04-29,Chegg,United States of America,Exploitive,exploitive_sample,exact,chegg,CHGG,"Chegg, Inc.",NYSE,,listing
+3d26ecb4895c6d91,2020-10-28,Amazon,United States of America,Exploitive,exploitive_sample,alias_exact,amazon,AMZN,Amazon,Nasdaq,Amazon Technologies,wikidata
+3fdf071bc37ab0dd,2020-06-18,Bank of America customers,United States of America,Exploitive,exploitive_sample,org,bank america,BAC,Bank of America Corporation,NYSE,,listing
+44e1e5a1843b7e56,2020-02-26,Southern Water,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,southern,SO,Southern Company (The),NYSE,,listing
+46922334ead66761,2020-02-24,German PayPal users,Germany,Exploitive,exploitive_sample,org,paypal,PYPL,"PayPal Holdings, Inc.",Nasdaq,,listing
+4794a910f4be02d6,2020-02-19,MGM Resorts,United States of America,Exploitive,exploitive_sample,exact,mgm resorts,MGM,MGM Resorts International,NYSE,,listing
+492d7f0b2bcdced3,2020-10-29,University of Oxford,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,oxford,OXM,"Oxford Industries, Inc.",NYSE,,listing
+49dfac6af450b287,2020-07-22,Twilio,United States of America,Exploitive,exploitive_sample,exact,twilio,TWLO,Twilio Inc.,NYSE,,listing
+4b266addde0202c7,2020-12-21,SolarWinds,United States of America,Exploitive,exploitive_sample,alias_exact,solarwinds,SWI,SolarWinds,NYSE,hist ~,wikidata_hist
+4c9387d40f9cc830,2020-06-18,Wells Fargo customers,United States of America,Exploitive,exploitive_sample,org,wells fargo,WFC,Wells Fargo & Company,NYSE,,listing
+4ceba284a85850e9,2020-10-27,Absa,South Africa,Exploitive,exploitive_sample,alias_exact,absa,BCS,Barclays,NYSE,ABSA Group Limited,wikidata
+4e776c3bf6aee707,2020-12-31,IndiGo,India,Exploitive,exploitive_sample,prefix,indigo acquisition,INAC,Indigo Acquisition Corp.,Nasdaq,,listing
+4f7ba592ad9efd8c,2020-05-06,Microsoft,United States of America,Exploitive,exploitive_sample,exact,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+50abd88554238b04,2020-09-25,"University College, Oxford",United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,exact,oxford,OXM,"Oxford Industries, Inc.",NYSE,,listing
+50abd88554238b04,2020-09-25,"University College, Oxford",United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,prefix,oxford lane capital,OXLC,Oxford Lane Capital Corp.,Nasdaq,,listing
+50abd88554238b04,2020-09-25,"University College, Oxford",United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,prefix,oxford square capital,OXSQ,Oxford Square Capital Corp.,Nasdaq,,listing
+519cebddb3cd7580,2020-11-09,Jefferson Healthcare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+54787e2c8b9d6d0e,2020-04-16,Companies conducting research into treatments for COVID-19,United States of America,Exploitive,exploitive_sample,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+54afb123aa322a22,2020-07-03,Swvl,Egypt,Exploitive,exploitive_sample,exact,swvl,SWVL,Swvl Holdings Corp,Nasdaq,,listing
+557c112892276d22,2020-10-08,The North Face,United States of America,Exploitive,exploitive_sample,alias_exact,north face,VFC,VF Corporation,NYSE,"The North Face, Inc.",wikidata
+5b344b2d91620baa,2020-08-21,Food Bank of Central & Eastern North Carolina,United States of America,Exploitive,exploitive_sample,org,eastern,ELOG,Eastern International Ltd.,Nasdaq,,listing
+5b344b2d91620baa,2020-08-21,Food Bank of Central & Eastern North Carolina,United States of America,Exploitive,exploitive_sample,org,eastern,EML,Eastern Company (The),Nasdaq,,listing
+5cdd448bc30a478d,2020-12-08,FireEye,United States of America,Exploitive,exploitive_sample,alias_exact,fireeye,FEYE,FireEye,Nasdaq,hist 2013-09-20~2021-10-04,wikidata_hist
+5ce8892277d128a2,2020-10-22,Dr Reddy's Laboratories Ltd,India,Exploitive,exploitive_sample,exact,dr reddys laboratories,RDY,Dr. Reddy's Laboratories Ltd,NYSE,,listing
+5f855d06883bd31e,2020-08-06,Interactive Data,United States of America,Exploitive,exploitive_sample,org,interactive,GITS,"Global Interactive Technologies, Inc.",Nasdaq,,listing
+60cae2e74a37515f,2020-09-21,Northern Light Health A.R. Gould Hospital,United States of America,Exploitive,exploitive_sample,org,northern,NTIC,Northern Technologies International Corporation,Nasdaq,,listing
+6168c156d950d343,2020-04-05,Puget Sound Educational Service District,United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+6168c156d950d343,2020-04-05,Puget Sound Educational Service District,United States of America,Exploitive,exploitive_sample,org,sound,SOGP,Sound Group Inc.,Nasdaq,,listing
+63d4e58cb9caa8e1,2020-08-06,Intel,United States of America,Exploitive,exploitive_sample,exact,intel,INTC,Intel Corporation,Nasdaq,,listing
+682031a4f33b0bc4,2020-12-25,Aurora Cannabis,Canada,Exploitive,exploitive_sample,exact,aurora cannabis,ACB,Aurora Cannabis Inc.,Nasdaq,,listing
+6e846d9f99cb3385,2020-02-20,Defence Information Systems Agency (DISA),United States of America,Exploitive,exploitive_sample,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing
+7324cdca5b9b2334,2020-09-29,River City Bank,United States of America,Exploitive,exploitive_sample,exact,river city bank,RCBC,River City Bank,Nasdaq,,listing
+76dbbe91121bad8c,2020-12-17,Microsoft,United States of America,Exploitive,exploitive_sample,exact,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+7b62d83d72a20153,2020-08-03,Regis,Australia,Exploitive,exploitive_sample,exact,regis,RGS,Regis Corporation,Nasdaq,,listing
+7c5adb0a440994c7,2020-02-28,Munson Healthcare Group,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+7d5b7fc4fbbff387,2020-01-29,LiveRamp,United States of America,Exploitive,exploitive_sample,alias_exact,liveramp,RAMP,LiveRamp,NYSE,hist ~,wikidata_hist
+7d810b1e4039672d,2020-08-30,PayTM Group,India,Exploitive,exploitive_sample,alias_exact,paytm,BABA,Alibaba Group,NYSE,Paytm,wikidata
+7effea4696557ecc,2020-12-11,Nintendo,Japan,Exploitive,exploitive_sample,alias_exact,nintendo,NTDOY,Nintendo,Nasdaq,hist ~,wikidata_hist
+844c4ca41b16de7b,2020-05-08,U.S. Marshals Service,United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+85cb305bdbe52c2a,2020-09-12,Roper St. Francis Healthcare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+85cb305bdbe52c2a,2020-09-12,Roper St. Francis Healthcare,United States of America,Exploitive,exploitive_sample,org,roper,ROP,"Roper Technologies, Inc.",Nasdaq,,listing
+8664864dc84fb0ee,2020-10-27,Santander,Spain,Exploitive,exploitive_sample,alias_exact,santander,SAN,Santander Group,NYSE,Santander,wikidata
+8797bb794f5d872b,2020-12-17,Cisco,United States of America,Exploitive,exploitive_sample,exact,cisco,CSCO,"Cisco Systems, Inc.",Nasdaq,,listing
+89642a51ed2c7756,2020-01-21,100 UPS Store Locations,United States of America,Exploitive,exploitive_sample,alias_org,ups store,UPS,United Parcel Service,NYSE,The UPS Store,wikidata
+89fef9a13084452e,2020-04-22,Valve,United States of America,Exploitive,exploitive_sample,alias_exact,valve,ITW,Illinois Tool Works,NYSE,Valve,wikidata
+89fef9a13084452e,2020-04-22,Valve,United States of America,Exploitive,exploitive_sample,alias_exact,valve,PH,Parker Hannifin,NYSE,Valve,wikidata
+8b65c0fcca88933c,2020-05-01,Methodist Hospital of Southern California,United States of America,Exploitive,exploitive_sample,org,southern,SO,Southern Company (The),NYSE,,listing
+8d8beff6916141fc,2020-09-02,Staples,United States of America,Exploitive,exploitive_sample,alias_exact,staples,SPLS,Staples Inc.,Nasdaq,hist ~2017-01-01,wikidata_hist
+8f798284d451471b,2020-09-23,People of Praise,United States of America,Exploitive,exploitive_sample,org,people,PPLI,People Incorporated,Nasdaq,,listing
+93e1287344a01442,2020-06-17,Far Eastern University (FEU),Philippines,Exploitive,exploitive_sample,org,eastern,ELOG,Eastern International Ltd.,Nasdaq,,listing
+93e1287344a01442,2020-06-17,Far Eastern University (FEU),Philippines,Exploitive,exploitive_sample,org,eastern,EML,Eastern Company (The),Nasdaq,,listing
+94011cd00df09bfa,2020-02-04,Golden Entertainment,United States of America,Exploitive,exploitive_sample,alias_exact,golden entertainment,GDEN,Golden Entertainment,Nasdaq,hist 2015-08-04~,wikidata_hist
+9513cb7ed2857fd4,2020-04-23,GoDaddy,United States of America,Exploitive,exploitive_sample,exact,godaddy,GDDY,GoDaddy Inc.,NYSE,,listing
+96304048e3ccfdd1,2020-05-30,Neiman Marcus,United States of America,Exploitive,exploitive_sample,org,marcus,MCS,Marcus Corporation (The),NYSE,,listing
+9a84b0196c659c29,2020-12-28,Voyager,United States of America,Exploitive,exploitive_sample,exact,voyager,VOYG,"Voyager Technologies, Inc.",NYSE,,listing
+9a84b0196c659c29,2020-12-28,Voyager,United States of America,Exploitive,exploitive_sample,prefix,voyager therapeutics,VYGR,"Voyager Therapeutics, Inc.",Nasdaq,,listing
+9a8ea7e76a27d96a,2020-09-05,Perez Art Museum of Miami (PAMM),United States of America,Exploitive,exploitive_sample,org,miami,MIAX,"Miami International Holdings, Inc.",NYSE,,listing
+9aeefd1aa38f42f1,2020-09-24,Sam's Club,United States of America,Exploitive,exploitive_sample,alias_exact,sams club,WMT,Q483551,Nasdaq,Sam's Club,wikidata
+9b5759475b957d99,2020-05-07,NTT,Japan,Exploitive,exploitive_sample,alias_exact,ntt,NTT,"NTT, Inc.",NYSE,hist 1994-09-27~2017-04-01,wikidata_hist
+9d83cb79820a88fd,2020-06-18,Bank of America customers,United States of America,Exploitive,exploitive_sample,org,bank america,BAC,Bank of America Corporation,NYSE,,listing
+9d8d8c61b08642b4,2020-11-15,Pluto TV,United States of America,Exploitive,exploitive_sample,alias_exact,pluto tv,SKYD,Skydance,NYSE,Pluto TV,wikidata
+9e1b425af686d835,2020-08-28,Sendgrid,United States of America,Exploitive,exploitive_sample,alias_exact,sendgrid,TWLO,Twilio,NYSE,SendGrid,wikidata
+9f3f211589a2afa0,2020-03-02,Tesco,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,alias_exact,tesco,DB,Deutsche Bank,NYSE,Tesco,wikidata
+9f3f211589a2afa0,2020-03-02,Tesco,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,alias_exact,tesco,TESO,Tesco Corporation,Nasdaq,hist ~,wikidata_hist
+a223386934e047a6,2020-09-22,US Financial Crimes Enforcement Network,United States of America,Exploitive,exploitive_sample,desc,financial institutions,FISI,"Financial Institutions, Inc.",Nasdaq,,listing
+a223386934e047a6,2020-09-22,US Financial Crimes Enforcement Network,United States of America,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+a2337da62a794a15,2020-01-24,U.S. government agency,United States of America,Exploitive,exploitive_sample,desc,palo alto networks,PANW,"Palo Alto Networks, Inc.",Nasdaq,,listing
+a2599a24fd39e2bf,2020-07-28,Mattapan Community Health Center (MCHC),United States of America,Exploitive,exploitive_sample,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+a305757ee7cbb20f,2020-03-16,Avalon Health Care Management,United States of America,Exploitive,exploitive_sample,org,avalon,AWX,Avalon Holdings Corporation,NYSE American,,listing
+a6a3bacc95064650,2020-09-25,University of Reading,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,reading,RDI,Reading International Inc,Nasdaq,,listing
+a6a3bacc95064650,2020-09-25,University of Reading,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,reading,RDIB,Reading International Inc,Nasdaq,,listing
+a81d9faf36ef7b8c,2020-09-23,Trinity Health,United States of America,Exploitive,exploitive_sample,org,trinity,TRN,"Trinity Industries, Inc.",NYSE,,listing
+a9bef085658a576f,2020-04-13,Hartford HealthCare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+b4d992004d7340e4,2020-05-14,9 million customers of the CDEK Express transportation service,Russian Federation,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+b52699437f7ce8cd,2020-06-10,Microsoft,United States of America,Exploitive,exploitive_sample,exact,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+bb58ed7d8424dcf5,2020-09-03,Warner Music Group,United States of America,Exploitive,exploitive_sample,exact,warner music,WMG,Warner Music Group Corp.,Nasdaq,,listing
+bc752e5f7ca3ecb3,2020-03-06,Koodo Mobile,Canada,Exploitive,exploitive_sample,alias_exact,koodo mobile,TU,Telus Communications,NYSE,Koodo Mobile,wikidata
+be777220e317494b,2020-10-29,Micron Technology Inc.,United States of America,Exploitive,exploitive_sample,desc,united microelectronics,UMC,United Microelectronics Corporation (NEW),NYSE,,listing
+be777220e317494b,2020-10-29,Micron Technology Inc.,United States of America,Exploitive,exploitive_sample,exact,micron,MU,"Micron Technology, Inc.",Nasdaq,,listing
+c069531887445234,2020-05-08,Gilead Sciences,United States of America,Exploitive,exploitive_sample,exact,gilead sciences,GILD,"Gilead Sciences, Inc.",Nasdaq,,listing
+c1da1a4571e778f6,2020-08-20,Yunrun Big Data Service,China,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+c27525a7d3c5d82b,2020-11-21,Lazada,Thailand,Exploitive,exploitive_sample,alias_exact,lazada,BABA,Alibaba Group,NYSE,Lazada Group,wikidata
+c309968e31b24e93,2020-03-14,Hammersmith Medicines Research (HMR),United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+c55c146d3c96bb33,2020-10-13,Hennepin HealthCare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+c97dc77d9a311f57,2020-11-10,Microsoft,United States of America,Exploitive,exploitive_sample,exact,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+c984173dea310204,2020-03-12,Ministry of Nature Protection and Natural Resources of the Republic of Artsakh (mnp.nkr.am),Armenia,Exploitive,exploitive_sample,org,republic,RSG,"Republic Services, Inc.",NYSE,,listing
+ca8044ab2ce0eaa2,2020-03-04,Boots,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,alias_exact,boots,WBA,Walgreens Boots Alliance,Nasdaq,Boots,wikidata
+cc65761f8ee6ef4a,2020-10-14,University of Lincoln,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,lincoln,LCLN,"Lincoln International, Inc.",NYSE,,listing
+ce6652af2696f682,2020-09-02,PupBox,United States of America,Exploitive,exploitive_sample,desc,petco health wellness,WOOF,"Petco Health and Wellness Company, Inc.",Nasdaq,,listing
+cf230441c2492328,2020-09-18,Gillette Children's Specialty Healthcare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+d22ce03ed0548f10,2020-07-22,A telecom company in the Middle East,Undetermined,Exploitive,exploitive_sample,desc,palo alto networks,PANW,"Palo Alto Networks, Inc.",Nasdaq,,listing
+d3304a108c3bbacd,2020-04-20,Genworth Financial,United States of America,Exploitive,exploitive_sample,exact,genworth financial,GNW,Genworth Financial Inc,NYSE,,listing
+d3304a108c3bbacd,2020-04-20,Genworth Financial,United States of America,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+d7754aaca192eac0,2020-12-19,Florida Agency for Healthcare Administration,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+d94e5f2814a2e394,2020-04-12,New York State,United States of America,Exploitive,exploitive_sample,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+db843c11db2b7799,2020-08-25,Treasure Valley Community College,United States of America,Exploitive,exploitive_sample,org,treasure,TSGB,Treasure Global Inc.,Nasdaq,,listing
+df096e6fbcfadc73,2020-12-24,Freedom Finance,Russian Federation,Exploitive,exploitive_sample,org,freedom,FRHC,Freedom Holding Corp.,Nasdaq,,listing
+e0ff83376fc20738,2020-11-12,Home Chef,United States of America,Exploitive,exploitive_sample,alias_exact,home chef,KR,Kroger,NYSE,Home Chef,wikidata
+e3172010d99ee2b0,2020-12-05,Leonardo S.p.A.,Italy,Exploitive,exploitive_sample,prefix,leonardo drs,DRS,"Leonardo DRS, Inc.",Nasdaq,,listing
+e7622d9f2bac1eff,2020-09-29,Wind River Systems,United States of America,Exploitive,exploitive_sample,alias_exact,wind river,APTV,Aptiv,NYSE,Wind River Systems,wikidata
+e7622d9f2bac1eff,2020-09-29,Wind River Systems,United States of America,Exploitive,exploitive_sample,alias_exact,wind river,INTC,Intel,Nasdaq,Wind River Systems,wikidata
+eb0d73f07f0cf077,2020-08-19,Santander,United States of America,Exploitive,exploitive_sample,alias_exact,santander,SAN,Santander Group,NYSE,Santander,wikidata
+f121fdbaab588b11,2020-10-29,"University of Califronia, Los Angeles",United States of America,Exploitive,exploitive_sample,alias_exact,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+f24ee8c1b08dc39f,2020-08-14,Brown-Forman Corp.,United States of America,Exploitive,exploitive_sample,exact,brown forman,BF.A,Brown Forman Inc,NYSE,,listing
+f24ee8c1b08dc39f,2020-08-14,Brown-Forman Corp.,United States of America,Exploitive,exploitive_sample,exact,brown forman,BF.B,Brown Forman Inc,NYSE,,listing
+f34fde3c3f6e751e,2020-07-30,Moderna,United States of America,Exploitive,exploitive_sample,exact,moderna,MRNA,"Moderna, Inc.",Nasdaq,,listing
+f4860930ec3bbf46,2020-02-15,Interactive Medical Systems,United States of America,Exploitive,exploitive_sample,org,interactive,GITS,"Global Interactive Technologies, Inc.",Nasdaq,,listing
+f4c6e4fbbc7df050,2020-09-14,US Department of Veterans Affairs Financial Services Center,United States of America,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+f643cd14bcfddde5,2020-07-09,Administrative Advantage,United States of America,Exploitive,exploitive_sample,org,advantage,ADV,Advantage Solutions Inc.,Nasdaq,,listing
+f6b927c27816ad13,2020-03-06,BJC HealthCare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+f9afc3cf4bb8c40c,2020-03-02,Microsoft,United States of America,Exploitive,exploitive_sample,exact,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+v4e91b7f2a605d38,2020-04-27,Aeries Student Information Systems,United States of America,Exploitive,exploitive_sample,org,aeries,AERT,"Aeries Technology, Inc.",Nasdaq,,listing
+v4e91b7f2a605d38,2020-04-27,Aeries Student Information Systems,United States of America,Exploitive,exploitive_sample,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing

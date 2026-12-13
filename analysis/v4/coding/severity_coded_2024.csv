@@ -1,0 +1,26 @@
+﻿source_slug,downtime,core_halt,ransomware,entity_level,note
+0125ec0cf911480e,unknown,N,Y,issuer,ransomware disrupted some business applications; no core-operation stop stated
+1acd03b3cc43b17d,unknown,U,Y,issuer,cyberattack disclosed to SEC; Black Basta ransomware claim; no operations info
+1ec82dfa8d6f49f2,unknown,U,N,subsidiary,ALGS NA finals postponed after players hacked mid-match; single EA game title (cf. v3 Apex Legends)
+30c1075d1ebae750,unknown,Y,Y,issuer,operations disrupted across multiple manufacturing facilities; Play ransomware leak
+3ef3fa8bc9da328f,unknown,Y,Y,subsidiary,Optum forced to shut down IT systems and various services; ALPHV ransomware; Change Healthcare is UNH subsidiary
+407vbtd76iuqapmf,unknown,U,N,issuer,cyberattack impacted some of the company's operations; extent unclear
+5a80950fdbdb7136,unknown,U,N,issuer,forced to shut down some of its systems; operations impact not stated
+61c7225a649e1679,unknown,N,N,subsidiary,"Microsoft India X account hijacked for crypto scam; regional social account, not operations (cf. v3 HBO Max)"
+662ef9b5faa142c0,unknown,U,Y,issuer,INC ransomware attack; no operations info
+68fq0lbflpd3xd7i,unknown,U,Y,issuer,"ransomware disrupted its operations, some systems offline; core function not named"
+6966cd5353e6b418,unknown,N,N,subsidiary,ex-employee altered menu system content; not operations; Walt Disney World is a DIS property
+8be33c46a7e35fdd,unknown,N,Y,issuer,"network breached, employee data stolen before attackers blocked; ALPHV ransomware claim"
+8c45974a39dcdf2c,unknown,U,N,subsidiary,DDoS on GTA Online after update; outage extent not stated; Rockstar Games is TTWO label
+90c7341dc609975e,unknown,N,Y,issuer,IT team turned to backup systems; RansomHub extortion claim (3 TB leak threat)
+a3ekep0jpej3ucil,le1d,U,N,issuer,eight hour outage of Azure portal and some M365/Purview services; partial service set
+b1dea3184b2a8dfc,unknown,U,Y,subsidiary,confirms cyberattack this summer; RansomHub ransomware claim; no operations info; Sibanye-Stillwater subsidiary
+ba841c54e6ff54cf,unknown,N,N,issuer,official X accounts hijacked to push wallet drainer; not operations
+c0140040b52767e0,unknown,N,Y,issuer,shut down some IT systems after ransomware; core-operation stop not stated in description
+d0ceea31d8a62d2e,unknown,U,Y,issuer,confirms ransomware after Slug claim; no operations info
+d69245468fac2232,unknown,N,Y,issuer,ransomware caused disruptions and limited access to certain systems; core-operation stop not stated
+df2aced715b9ac9d,unknown,U,N,issuer,"cut off a portion of its business in Canada; partial, extent unclear"
+e1b4cfa27d985630,unknown,U,N,issuer,forced to shut down some of its systems; operations impact not stated
+e480ca428434b678,unknown,N,N,issuer,official Instagram page hijacked to promote memecoin; not operations
+e73bd8976aa08b4f,unknown,Y,Y,issuer,"ransomware, IT systems offline preventing online loan payments (customer service halted)"
+qf8egti63g4ajcwi,unknown,Y,N,issuer,"cyberattack caused massive disruptions to operations, systems offline"

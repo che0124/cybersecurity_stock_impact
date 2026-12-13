@@ -1,0 +1,267 @@
+﻿slug,event_date,organization,country,event_type,frame_group,basis,match_key,symbol,issuer_name,exchange,via,alias_source
+01fab11079e1a06f,2021-08-12,"Twin Falls County, Idaho",United States of America,Mixed,opimpact_all,prefix,idaho copper,COPR,Idaho Copper Corporation,NYSE American,,listing
+01fab11079e1a06f,2021-08-12,"Twin Falls County, Idaho",United States of America,Mixed,opimpact_all,prefix,idaho strategic resources,IDR,"Idaho Strategic Resources, Inc.",NYSE American,,listing
+04603ae47f0acad4,2021-08-01,Liberty Group & ForHousing,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,org,liberty,LBTYA,Liberty Global Ltd.,Nasdaq,,listing
+04603ae47f0acad4,2021-08-01,Liberty Group & ForHousing,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,org,liberty,LBTYB,Liberty Global Ltd.,Nasdaq,,listing
+04603ae47f0acad4,2021-08-01,Liberty Group & ForHousing,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,org,liberty,LBTYK,Liberty Global Ltd.,Nasdaq,,listing
+057614f3c2044c85,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+07c4475c19706f40,2021-02-16,Hyundai Motor America,United States of America,Disruptive,opimpact_all,alias_exact,hyundai motor america,HYMTF,Hyundai Motor Company,Nasdaq,Hyundai Motor America,wikidata
+081ac89f5ebed6f1,2021-04-20,Click Studios,Australia,Disruptive,opimpact_all,org,click,CLIK,Click Holdings Limited,Nasdaq,,listing
+0a57196eec432d1a,2021-02-06,Faxton St. Luke's Healthcare,United States of America,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+0be6edb78c673477,2021-02-15,Omnicom Media Group,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,org,omnicom,OMC,Omnicom Group Inc.,NYSE,,listing
+0fe0427af0a12131,2021-06-03,Fiducia & GAD IT AG,Germany,Disruptive,opimpact_all,desc,financial institutions,FISI,"Financial Institutions, Inc.",Nasdaq,,listing
+12f804876004fb14,2021-08-17,ibex,United States of America,Mixed,opimpact_all,exact,ibex,IBEX,IBEX Limited,Nasdaq,,listing
+1383b1a6fbfd8dbc,2021-02-02,"Guess, Inc.",United States of America,Mixed,opimpact_all,alias_exact,guess,GES,Guess,NYSE,hist ~,wikidata_hist
+160059d14579b6a4,2021-10-24,Tesco,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,alias_exact,tesco,DB,Deutsche Bank,NYSE,Tesco,wikidata
+160059d14579b6a4,2021-10-24,Tesco,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,alias_exact,tesco,TESO,Tesco Corporation,Nasdaq,hist ~,wikidata_hist
+17f9ed69be3d6312,2021-06-12,Radiant Logistics,United States of America,Mixed,opimpact_all,exact,radiant logistics,RLGT,"Radiant Logistics, Inc.",NYSE American,,listing
+180e6a280e8e01ba,2021-10-17,Vantage Healthcare Network,United States of America,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+180e6a280e8e01ba,2021-10-17,Vantage Healthcare Network,United States of America,Mixed,opimpact_all,org,vantage,VNTG,Vantage Corp,NYSE American,,listing
+1c0da608d111ca0c,2021-02-04,Companhia Paranaense de Energia (Copel Utility),Brazil,Mixed,opimpact_all,alias_exact,companhia paranaense energia,ELP,Companhia Paranaense de Energia,NYSE,hist ~,wikidata_hist
+1c0da608d111ca0c,2021-02-04,Companhia Paranaense de Energia (Copel Utility),Brazil,Mixed,opimpact_all,exact,companhia paranaense energia,ELPC,Companhia Paranaense de Energia (COPEL),NYSE,,listing
+1e1cd5e4dc73d503,2021-03-10,Molson Coors,United States of America,Disruptive,opimpact_all,prefix,molson coors beverage,TAP,Molson Coors Beverage Company,NYSE,,listing
+1e1cd5e4dc73d503,2021-03-10,Molson Coors,United States of America,Disruptive,opimpact_all,prefix,molson coors beverage,TAP.A,Molson Coors Beverage Company,NYSE,,listing
+20aafee385b2a42a,2021-08-11,Accenture,United States of America,Mixed,opimpact_all,exact,accenture,ACN,Accenture plc,NYSE,,listing
+224c71cbd6c431fc,2021-04-28,Tribunal de Justice do Estado do Rio Grande do Sul,Brazil,Mixed,opimpact_all,alias_org,rio grande,BRK.A,Berkshire Hathaway,NYSE,Rio Grande,wikidata
+224c71cbd6c431fc,2021-04-28,Tribunal de Justice do Estado do Rio Grande do Sul,Brazil,Mixed,opimpact_all,alias_org,rio grande,BRK.B,Berkshire Hathaway,NYSE,Rio Grande,wikidata
+224c71cbd6c431fc,2021-04-28,Tribunal de Justice do Estado do Rio Grande do Sul,Brazil,Mixed,opimpact_all,org,grande,GRAN,Grande Group Limited,Nasdaq,,listing
+23a3e08912cef5b3,2021-12-02,Nordic Choice Hotels,Norway,Mixed,opimpact_all,org,choice hotels,CHH,"Choice Hotels International, Inc.",NYSE,,listing
+255f15fb51e76a56,2021-03-23,Honeywell,United States of America,Disruptive,opimpact_all,exact,honeywell,HON,Honeywell International Inc.,Nasdaq,,listing
+255f15fb51e76a56,2021-03-23,Honeywell,United States of America,Disruptive,opimpact_all,prefix,honeywell aerospace,HONA,Honeywell Aerospace Inc.,Nasdaq,,listing
+269bedf0da217aa3,2021-04-20,Quanta Computer,Taiwan,Mixed,opimpact_all,org,quanta,PWR,"Quanta Services, Inc.",NYSE,,listing
+2f98d7d8db05efd2,2021-05-18,OSF Healthcare,United States of America,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+314e13b1fc96ffec,2021-06-26,Bank Leumi,Israel,Disruptive,opimpact_all,desc,financial institutions,FISI,"Financial Institutions, Inc.",Nasdaq,,listing
+320606eb14b4d5b6,2021-11-03,Danaos Management Consultant,Greece,Mixed,opimpact_all,org,danaos,DAC,Danaos Corporation,NYSE,,listing
+3405f3aefb6c901e,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+383b9c0fe800d9be,2021-12-02,Lincoln College,United States of America,Disruptive,opimpact_all,org,lincoln,LCLN,"Lincoln International, Inc.",NYSE,,listing
+3d6dcf1e428cc52b,2021-05-22,Pacific Market Research,United States of America,Mixed,opimpact_all,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+40d8bd4603c69c81,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+455e4412a55be778,2021-12-17,Hensoldt,Germany,Mixed,opimpact_all,alias_exact,hensoldt,KKR,Kohlberg Kravis Roberts,NYSE,Hensoldt AG,wikidata
+46ef24795cc7731e,2021-10-29,National Bank of Pakistan,Pakistan,Disruptive,opimpact_all,org,national bank,NBHC,National Bank Holdings Corporation,NYSE,,listing
+4721be2db64757bc,2021-06-24,Sea Mar Community Health Centers,United States of America,Mixed,opimpact_all,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+4c0769fad76543a5,2021-03-23,Sierra Wireless,Canada,Disruptive,opimpact_all,alias_exact,sierra wireless,SWIR,Sierra Wireless,Nasdaq,hist ~,wikidata_hist
+50613d8f20f36317,2021-11-11,Southern Ohio Medical Center,United States of America,Mixed,opimpact_all,org,southern,SO,Southern Company (The),NYSE,,listing
+55c87881c51ed023,2021-05-19,Volunteer Service Abroad (VSA),New Zealand,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+571c5889b06cfe14,2021-04-07,Eduro Healthcare,United States of America,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+5a03a5e0f2db7d88,2021-03-05,Spirit Airlines,United States of America,Mixed,opimpact_all,alias_exact,spirit airlines,SAVE,Spirit Airlines,NYSE,hist 2011-05-26~,wikidata_hist
+5a89cdc2a07ff11d,2021-10-09,Planned Parenthood Los Angeles,United States of America,Mixed,opimpact_all,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+5ad9cbb57019187f,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+6107e2fb83c38adb,2021-03-04,Windward,United States of America,Mixed,opimpact_all,prefix,windward bio,WWB,Windward Bio Group AG,Nasdaq,,listing
+619d6c0cf36c37b4,2021-10-04,National Association of Community Health Centers,United States of America,Mixed,opimpact_all,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+62bf494f1b7cb99e,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+62d4c72a4f9cf522,2021-10-06,Prairie Lakes Healthcare System,United States of America,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+64d675c5f13e74f0,2021-07-29,Miller-Valentine Group,United States of America,Mixed,opimpact_all,org,miller,MLR,"Miller Industries, Inc.",NYSE,,listing
+6546b89c569ac59e,2021-12-01,RR Donnelley,United States of America,Mixed,opimpact_all,alias_exact,rr donnelley,RRD,RR Donnelley,NYSE,hist 2016-08-22~,wikidata_hist
+68faab030804584e,2021-04-16,Matthew Clark Bibendum (MCB),United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,alias_org,matthew clark,STZ,Constellation Brands,NYSE,Matthew Clark,wikidata
+69df2d854e6e55d4,2021-04-03,Federal Group,Australia,Disruptive,opimpact_all,prefix,federal agricultural mortgage,AGM,Federal Agricultural Mortgage Corporation,NYSE,,listing
+69df2d854e6e55d4,2021-04-03,Federal Group,Australia,Disruptive,opimpact_all,prefix,federal agricultural mortgage,AGM.A,Federal Agricultural Mortgage Corporation,NYSE,,listing
+69df2d854e6e55d4,2021-04-03,Federal Group,Australia,Disruptive,opimpact_all,prefix,federal realty investment trust,FRT,Federal Realty Investment Trust,NYSE,,listing
+69df2d854e6e55d4,2021-04-03,Federal Group,Australia,Disruptive,opimpact_all,prefix,federal signal,FSS,Federal Signal Corporation,NYSE,,listing
+760694b78e6d458e,2021-01-12,Ultrapar,Brazil,Disruptive,opimpact_all,prefix,ultrapar participacoes,UGP,Ultrapar Participacoes S.A. (New),NYSE,,listing
+7af3753a68177a1c,2021-01-29,UK Research and Innovation,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+7ed7005d351017c2,2021-01-20,Colliers International Group,Canada,Mixed,opimpact_all,exact,colliers,CIGI,Colliers International Group Inc.,Nasdaq,,listing
+80a6111a0d8f94a1,2021-02-28,CompuCom,United States of America,Disruptive,opimpact_all,alias_exact,compucom,ODP,Office Depot,Nasdaq,CompuCom Systems,wikidata
+80df95583e88092a,2021-01-24,Golden Entertainment,United States of America,Mixed,opimpact_all,alias_exact,golden entertainment,GDEN,Golden Entertainment,Nasdaq,hist 2015-08-04~,wikidata_hist
+810073608041138a,2021-12-10,Shutterfly,United States of America,Mixed,opimpact_all,alias_exact,shutterfly,SFLY,Shutterfly,Nasdaq,hist ~,wikidata_hist
+86cdbe40f332bb08,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+8750e7e5ecca6686,2021-10-09,Ferrara Candy,United States of America,Mixed,opimpact_all,alias_exact,ferrara candy,PG,Procter & Gamble,NYSE,Ferrara Candy Company,wikidata
+8acd0b11050019ce,2021-07-03,Formula 1,United States of America,Disruptive,opimpact_all,org,formula,FORTY,Formula Systems (1985) Ltd.,Nasdaq,,listing
+8af2a974756c1d1a,2021-06-27,Bank Hapoalim,Israel,Disruptive,opimpact_all,desc,financial institutions,FISI,"Financial Institutions, Inc.",Nasdaq,,listing
+8b12d8f17c81fa3d,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+90057cd7e423e602,2021-05-28,"St. Clair County, Illinois",United States of America,Mixed,opimpact_all,prefix,illinois tool works,ITW,Illinois Tool Works Inc.,NYSE,,listing
+9267a24b0bec8945,2021-09-12,TTEC,United States of America,Mixed,opimpact_all,exact,ttec,TTEC,"TTEC Holdings, Inc.",Nasdaq,,listing
+92bc6fda51c94712,2021-01-01,Trinity Health,United States of America,Mixed,opimpact_all,org,trinity,TRN,"Trinity Industries, Inc.",NYSE,,listing
+98f452e404989124,2021-03-23,CNA Financial,United States of America,Disruptive,opimpact_all,alias_exact,cna financial,L,Loews Corporation,NYSE,CNA Financial,wikidata
+98f452e404989124,2021-03-23,CNA Financial,United States of America,Disruptive,opimpact_all,exact,cna financial,CNA,CNA Financial Corporation,NYSE,,listing
+98f452e404989124,2021-03-23,CNA Financial,United States of America,Disruptive,opimpact_all,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+9fa498f2437462bc,2021-08-06,Ermenegildo Zegna Group,Italy,Mixed,opimpact_all,exact,ermenegildo zegna,ZGN,Ermenegildo Zegna N.V.,NYSE,,listing
+a29901c14159fe98,2021-11-14,Supernus Pharmaceuticals,United States of America,Mixed,opimpact_all,org,supernus,SUPN,"Supernus, Inc.",Nasdaq,,listing
+a39e71a3f6a90193,2021-05-14,Ireland's Health Service Executive (HSE),Ireland,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+ab4d67949504e2a9,2021-03-18,Eastern Health,Australia,Disruptive,opimpact_all,org,eastern,ELOG,Eastern International Ltd.,Nasdaq,,listing
+ab4d67949504e2a9,2021-03-18,Eastern Health,Australia,Disruptive,opimpact_all,org,eastern,EML,Eastern Company (The),Nasdaq,,listing
+af20b015e54dfe0a,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+af264f60adc9beb8,2021-10-21,Fastmail,Undetermined,Disruptive,opimpact_all,alias_exact,fastmail,OPRA,Opera,Nasdaq,Fastmail,wikidata
+afb21ff1354cc2a1,2021-01-10,Clearfield County,United States of America,Disruptive,opimpact_all,org,clearfield,CLFD,"Clearfield, Inc.",Nasdaq,,listing
+b3093bf782702b39,2021-01-23,WestRock,United States of America,Disruptive,opimpact_all,alias_exact,westrock,WRK,"WRKCo, Inc.",NYSE,WestRock (Germany),wikidata
+b3093bf782702b39,2021-01-23,WestRock,United States of America,Disruptive,opimpact_all,prefix,westrock coffee,WEST,Westrock Coffee Company,Nasdaq,,listing
+b4d825ea9f7e5230,2021-10-14,Professional Healthcare Management,United States of America,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+b7f20e75ef13c452,2021-05-07,Colonial Pipeline,United States of America,Disruptive,opimpact_all,alias_exact,colonial pipeline,SHEL,Shell,NYSE,Colonial Pipeline,wikidata
+b82a35f5fd366da4,2021-03-07,Snap-on,United States of America,Mixed,opimpact_all,exact,snap on,SNA,Snap-On Incorporated,NYSE,,listing
+bc155e1d549940bf,2021-11-14,Millennium Eye Care,United States of America,Mixed,opimpact_all,org,millennium,MGIH,Millennium Group International Holdings Limited,Nasdaq,,listing
+c513a9387ecb4430,2021-03-01,Civil Service Commission,Philippines,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+cdd3ec35b360cabd,2021-01-08,Preferred Home Care of New York,United States of America,Mixed,opimpact_all,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+ce403791ee96843a,2021-06-25,Bank of Israel,Israel,Disruptive,opimpact_all,desc,financial institutions,FISI,"Financial Institutions, Inc.",Nasdaq,,listing
+d3eb99ca10b4626a,2021-07-20,Northern Rail,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,org,northern,NTIC,Northern Technologies International Corporation,Nasdaq,,listing
+d79c9c4c6dcc78e4,2021-05-22,Eastern Hancock Schools,United States of America,Disruptive,opimpact_all,org,eastern,ELOG,Eastern International Ltd.,Nasdaq,,listing
+d79c9c4c6dcc78e4,2021-05-22,Eastern Hancock Schools,United States of America,Disruptive,opimpact_all,org,eastern,EML,Eastern Company (The),Nasdaq,,listing
+d923f8b96e2aac5a,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+db3f7c28178ecafb,2021-04-14,University of Hertfordshire,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,desc,data storage,DTST,Data Storage Corporation,Nasdaq,,listing
+dd9bddde49c1b123,2021-03-08,Williams Grand Prix Engineering,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,org,williams,WMB,"Williams Companies, Inc. (The)",NYSE,,listing
+e1dc46ff22e7821c,2021-03-02,Union Power Ministry (10 Substations and Transmission Stations),India,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+e2052c74fb074085,2021-07-18,Sound Generations,United States of America,Mixed,opimpact_all,org,sound,SOGP,Sound Group Inc.,Nasdaq,,listing
+f1362eb955320355,2021-06-21,Japan Airport Fueling Service,Japan,Mixed,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+f48c06eb4cd7e136,2021-12-12,Superior Plus,United States of America,Mixed,opimpact_all,desc,natural gas,NGS,"Natural Gas Services Group, Inc.",NYSE,,listing
+f48c06eb4cd7e136,2021-12-12,Superior Plus,United States of America,Mixed,opimpact_all,org,superior,SGC,"Superior Group of Companies, Inc.",Nasdaq,,listing
+f87ee972a404a1af,2021-02-18,Sapphire Community Health,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+f98b8839bdff45ab,2021-10-16,Sinclair Broadcast Group,United States of America,Mixed,opimpact_all,org,sinclair,SBGI,"Sinclair, Inc.",Nasdaq,,listing
+f9fb18ec910e563d,2021-10-01,Medical Healthcare Solutions,United States of America,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+fccafd2353a7416f,2021-08-06,Ermenegildo Zegna Holding,United States of America,Mixed,opimpact_all,exact,ermenegildo zegna,ZGN,Ermenegildo Zegna N.V.,NYSE,,listing
+fd2125aa65fa833e,2021-02-17,Southern Arkansas University,United States of America,Disruptive,opimpact_all,org,southern,SO,Southern Company (The),NYSE,,listing
+03feebba28b75b8c,2021-02-26,T-Mobile,United States of America,Exploitive,exploitive_sample,prefix,t mobile us,TMUS,"T-Mobile US, Inc.",Nasdaq,,listing
+054ca88ddd4e3d67,2021-03-09,Equinox,United States of America,Exploitive,exploitive_sample,prefix,equinox gold common shares,EQX,Equinox Gold Corp. Common Shares,NYSE American,,listing
+0abda05abe276ab8,2021-11-03,Robinhood,United States of America,Exploitive,exploitive_sample,prefix,robinhood markets,HOOD,"Robinhood Markets, Inc.",Nasdaq,,listing
+0abda05abe276ab8,2021-11-03,Robinhood,United States of America,Exploitive,exploitive_sample,prefix,robinhood ventures fund i common,RVI,Robinhood Ventures Fund I Common,NYSE,,listing
+0abda05abe276ab8,2021-11-03,Robinhood,United States of America,Exploitive,exploitive_sample,prefix,robinhood ventures fund ii common,RVII,Robinhood Ventures Fund II Common,NYSE,,listing
+0ce73101903213e7,2021-01-11,Ubiquiti,United States of America,Exploitive,exploitive_sample,exact,ubiquiti,UI,Ubiquiti Inc.,NYSE,,listing
+0e7bd8a3c5727260,2021-02-22,Danaher,United States of America,Exploitive,exploitive_sample,alias_exact,danaher,TROW,T. Rowe Price,Nasdaq,Danaher Corporation,wikidata
+0e7bd8a3c5727260,2021-02-22,Danaher,United States of America,Exploitive,exploitive_sample,exact,danaher,DHR,Danaher Corporation,NYSE,,listing
+0ebab1f540bb3294,2021-02-11,Claro,Brazil,Exploitive,exploitive_sample,alias_exact,claro,AMOV,América Móvil,Nasdaq,Claro,wikidata
+0ebab1f540bb3294,2021-02-11,Claro,Brazil,Exploitive,exploitive_sample,alias_exact,claro,AMX,América Móvil,NYSE,Claro,wikidata
+0f2e7c519ab5c4c2,2021-06-21,Judicial Power of the City of Mendoza,Argentina,Exploitive,exploitive_sample,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+101f02cdc2753ac2,2021-11-13,Frontier Software,Australia,Exploitive,exploitive_sample,org,frontier,ULCC,"Frontier Group Holdings, Inc.",Nasdaq,,listing
+1202bbe458b49c5c,2021-10-16,Signature Healthcare Brockton Hospital,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+15e47b5380b71eb2,2021-06-08,New York City Law Department,United States of America,Exploitive,exploitive_sample,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+1668069d34f32f9e,2021-01-22,Bonobos,United States of America,Exploitive,exploitive_sample,alias_exact,bonobos,WMT,Q483551,Nasdaq,Bonobos,wikidata
+1f16b30e0ce38099,2021-06-29,"City of Grass Valley, California",United States of America,Exploitive,exploitive_sample,prefix,california bancorp,BCAL,California BanCorp,Nasdaq,,listing
+1f16b30e0ce38099,2021-06-29,"City of Grass Valley, California",United States of America,Exploitive,exploitive_sample,prefix,california resources,CRC,California Resources Corporation,NYSE,,listing
+207c8991caf70b42,2021-03-23,University of Miami,United States of America,Exploitive,exploitive_sample,org,miami,MIAX,"Miami International Holdings, Inc.",NYSE,,listing
+22a07709085c1006,2021-02-25,Oxford University,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,oxford,OXM,"Oxford Industries, Inc.",NYSE,,listing
+24ac004abf36f927,2021-01-20,Walmart,United States of America,Exploitive,exploitive_sample,exact,walmart,WMT,Walmart Inc.,Nasdaq,,listing
+2cec7df72c608c5a,2021-09-06,GoDaddy,United States of America,Exploitive,exploitive_sample,exact,godaddy,GDDY,GoDaddy Inc.,NYSE,,listing
+2d8a958f6460bfbe,2021-06-14,Korea Atomic Energy Research Institute,Korea (the Republic of),Exploitive,exploitive_sample,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+2ee536f4b6e3dc5a,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Ukraine,Exploitive,exploitive_sample,prefix,china automotive,CAAS,"China Automotive Systems, Inc.",Nasdaq,,listing
+2ee536f4b6e3dc5a,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Ukraine,Exploitive,exploitive_sample,prefix,china natural resources,CHNR,"China Natural Resources, Inc.",Nasdaq,,listing
+2ee536f4b6e3dc5a,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Ukraine,Exploitive,exploitive_sample,prefix,china pharma,CPHI,"China Pharma Holdings, Inc.",NYSE American,,listing
+2ee536f4b6e3dc5a,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Ukraine,Exploitive,exploitive_sample,prefix,china yuchai,CYD,China Yuchai International Limited,NYSE,,listing
+2ee536f4b6e3dc5a,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Ukraine,Exploitive,exploitive_sample,prefix,indonesia energy,INDO,Indonesia Energy Corporation Limited,NYSE American,,listing
+2ee536f4b6e3dc5a,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Ukraine,Exploitive,exploitive_sample,prefix,china sxt pharmaceuticals,SXTC,"China SXT Pharmaceuticals, Inc.",Nasdaq,,listing
+32d249dba78308dc,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",India,Exploitive,exploitive_sample,prefix,china automotive,CAAS,"China Automotive Systems, Inc.",Nasdaq,,listing
+32d249dba78308dc,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",India,Exploitive,exploitive_sample,prefix,china natural resources,CHNR,"China Natural Resources, Inc.",Nasdaq,,listing
+32d249dba78308dc,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",India,Exploitive,exploitive_sample,prefix,china pharma,CPHI,"China Pharma Holdings, Inc.",NYSE American,,listing
+32d249dba78308dc,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",India,Exploitive,exploitive_sample,prefix,china yuchai,CYD,China Yuchai International Limited,NYSE,,listing
+32d249dba78308dc,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",India,Exploitive,exploitive_sample,prefix,indonesia energy,INDO,Indonesia Energy Corporation Limited,NYSE American,,listing
+32d249dba78308dc,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",India,Exploitive,exploitive_sample,prefix,china sxt pharmaceuticals,SXTC,"China SXT Pharmaceuticals, Inc.",Nasdaq,,listing
+334e7d7a4541d17f,2021-01-19,Diamond Foods,United States of America,Exploitive,exploitive_sample,alias_exact,diamond foods,DMND,Diamond Foods,Nasdaq,hist ~2016-01-01,wikidata_hist
+380163e7c78b1572,2021-04-09,DigitalOcean,United States of America,Exploitive,exploitive_sample,exact,digitalocean,DOCN,"DigitalOcean Holdings, Inc.",NYSE,,listing
+39b0fc7af31c5aa0,2021-12-27,Crawford County Assessor's Office,United States of America,Exploitive,exploitive_sample,org,crawford,CRD.A,Crawford & Company,NYSE,,listing
+39b0fc7af31c5aa0,2021-12-27,Crawford County Assessor's Office,United States of America,Exploitive,exploitive_sample,org,crawford,CRD.B,Crawford & Company,NYSE,,listing
+3d66f0d2432892c6,2021-12-17,Gateway Diagnostics Imaging,United States of America,Exploitive,exploitive_sample,org,diagnostics,CODX,"Co-Diagnostics, Inc.",Nasdaq,,listing
+3ee9069a0d4fe641,2021-07-15,Eastern Los Angeles Regional Center,United States of America,Exploitive,exploitive_sample,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+3ee9069a0d4fe641,2021-07-15,Eastern Los Angeles Regional Center,United States of America,Exploitive,exploitive_sample,org,eastern,ELOG,Eastern International Ltd.,Nasdaq,,listing
+3ee9069a0d4fe641,2021-07-15,Eastern Los Angeles Regional Center,United States of America,Exploitive,exploitive_sample,org,eastern,EML,Eastern Company (The),Nasdaq,,listing
+40bb72b509604a41,2021-01-28,Frontier Communications,United States of America,Exploitive,exploitive_sample,alias_exact,frontier communications,FYBR,Frontier Communications,Nasdaq,hist ~,wikidata_hist
+40bb72b509604a41,2021-01-28,Frontier Communications,United States of America,Exploitive,exploitive_sample,org,frontier,ULCC,"Frontier Group Holdings, Inc.",Nasdaq,,listing
+41eccfe457139d1b,2021-01-28,Vodafone Egypt,Egypt,Exploitive,exploitive_sample,org,vodafone,VOD,Vodafone Group Plc,Nasdaq,,listing
+4229ef06a067e877,2021-04-14,Celsius Network,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,celsius,CELH,"Celsius Holdings, Inc.",Nasdaq,,listing
+426e3002b6dc8a65,2021-03-10,Urban Research,Japan,Exploitive,exploitive_sample,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+433d9e735a519b86,2021-03-12,Overseas Service Corporation,United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+4373ab5ed2c5e791,2021-08-14,T-Mobile,United States of America,Exploitive,exploitive_sample,prefix,t mobile us,TMUS,"T-Mobile US, Inc.",Nasdaq,,listing
+4908bf135a89c6b1,2021-02-18,"50,000 records of French healthcare professionals",France,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+495b8a1dcb37907d,2021-12-02,Badger,Undetermined,Exploitive,exploitive_sample,prefix,badger meter,BMI,"Badger Meter, Inc.",NYSE,,listing
+49b7943b46c9bdb8,2021-12-15,Acorda Therapeutics,United States of America,Exploitive,exploitive_sample,alias_exact,acorda therapeutics,ACOR,Acorda Therapeutics,Nasdaq,hist ~,wikidata_hist
+4a8456524c2acaab,2021-02-13,Alpha Finance Lab,Undetermined,Exploitive,exploitive_sample,org,alpha,ATGL,Alpha Technology Group Limited,Nasdaq,,listing
+4b28c57fba16515e,2021-01-01,News Corp,United States of America,Exploitive,exploitive_sample,exact,news,NWS,News Corporation,Nasdaq,,listing
+4b28c57fba16515e,2021-01-01,News Corp,United States of America,Exploitive,exploitive_sample,exact,news,NWSA,News Corporation,Nasdaq,,listing
+4b651c3e76043deb,2021-03-22,People's Community Health Clinic,United States of America,Exploitive,exploitive_sample,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+4dc5ac4b583149e3,2021-06-10,Electronic Arts,United States of America,Exploitive,exploitive_sample,alias_exact,electronic arts,EA,Electronic Arts,Nasdaq,Electronic Arts K.K.,wikidata
+4ffea2c54c29043c,2021-06-04,Ukranian Secret Service,Ukraine,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+50f3a7b6cf19edb2,2021-12-21,Bako Diagnostics,United States of America,Exploitive,exploitive_sample,org,diagnostics,CODX,"Co-Diagnostics, Inc.",Nasdaq,,listing
+54b0f49145e28c98,2021-01-21,Waste Management Resources,United States of America,Exploitive,exploitive_sample,org,waste management,WM,"Waste Management, Inc.",NYSE,,listing
+54c79d1266d888b7,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Thailand,Exploitive,exploitive_sample,prefix,china automotive,CAAS,"China Automotive Systems, Inc.",Nasdaq,,listing
+54c79d1266d888b7,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Thailand,Exploitive,exploitive_sample,prefix,china natural resources,CHNR,"China Natural Resources, Inc.",Nasdaq,,listing
+54c79d1266d888b7,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Thailand,Exploitive,exploitive_sample,prefix,china pharma,CPHI,"China Pharma Holdings, Inc.",NYSE American,,listing
+54c79d1266d888b7,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Thailand,Exploitive,exploitive_sample,prefix,china yuchai,CYD,China Yuchai International Limited,NYSE,,listing
+54c79d1266d888b7,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Thailand,Exploitive,exploitive_sample,prefix,indonesia energy,INDO,Indonesia Energy Corporation Limited,NYSE American,,listing
+54c79d1266d888b7,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Thailand,Exploitive,exploitive_sample,prefix,china sxt pharmaceuticals,SXTC,"China SXT Pharmaceuticals, Inc.",Nasdaq,,listing
+54de2332fd23e5b6,2021-07-15,Eastern Los Angeles Regional Center,United States of America,Exploitive,exploitive_sample,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+54de2332fd23e5b6,2021-07-15,Eastern Los Angeles Regional Center,United States of America,Exploitive,exploitive_sample,org,eastern,ELOG,Eastern International Ltd.,Nasdaq,,listing
+54de2332fd23e5b6,2021-07-15,Eastern Los Angeles Regional Center,United States of America,Exploitive,exploitive_sample,org,eastern,EML,Eastern Company (The),Nasdaq,,listing
+556241519e6fd996,2021-01-01,"Undisclosed Southeast Asian government, law enforcement, healthcare and religious organizations",Undetermined,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+5767eaec166ef97e,2021-04-07,Douglas Elliman,United States of America,Exploitive,exploitive_sample,exact,douglas elliman,DOUG,Douglas Elliman Inc.,NYSE,,listing
+5a322af4f57766af,2021-01-23,Kroger,United States of America,Exploitive,exploitive_sample,exact,kroger,KR,Kroger Company (The),NYSE,,listing
+5a727e404bd89b2f,2021-01-28,National Information Technology Center,Jordan,Exploitive,exploitive_sample,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing
+6189ae5f35a2c77a,2021-11-26,"Creative Services, Inc.",United States of America,Exploitive,exploitive_sample,alias_exact,creative,GD,General Dynamics,NYSE,Creative Technology,wikidata
+6189ae5f35a2c77a,2021-11-26,"Creative Services, Inc.",United States of America,Exploitive,exploitive_sample,exact,creative,CGTL,Creative Global Technology Holdings Limited,Nasdaq,,listing
+6189ae5f35a2c77a,2021-11-26,"Creative Services, Inc.",United States of America,Exploitive,exploitive_sample,prefix,creative medical,CELZ,"Creative Medical Technology Holdings, Inc.",Nasdaq,,listing
+6189ae5f35a2c77a,2021-11-26,"Creative Services, Inc.",United States of America,Exploitive,exploitive_sample,prefix,creative media,CMCT,Creative Media,Nasdaq,,listing
+6189ae5f35a2c77a,2021-11-26,"Creative Services, Inc.",United States of America,Exploitive,exploitive_sample,prefix,creative realities,CREX,"Creative Realities, Inc.",Nasdaq,,listing
+6775eed6c5cd4b82,2021-03-23,University of Miami,United States of America,Exploitive,exploitive_sample,org,miami,MIAX,"Miami International Holdings, Inc.",NYSE,,listing
+682d6c3b139fc2b6,2021-04-30,Speciality Surgery Center of Central New York,United States of America,Exploitive,exploitive_sample,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+6fe78737cc67a9c2,2021-02-05,Charles J. Hilton & Associates (CJH),United States of America,Exploitive,exploitive_sample,org,hilton,HLT,Hilton Worldwide Holdings Inc.,Nasdaq,,listing
+7168c0f1bd4e97c0,2021-03-09,Regeneron Pharmaceuticals,United States of America,Exploitive,exploitive_sample,exact,regeneron pharmaceuticals,REGN,"Regeneron Pharmaceuticals, Inc.",Nasdaq,,listing
+7acc90299cd30f1d,2021-06-11,Mcdonald's,United States of America,Exploitive,exploitive_sample,exact,mcdonalds,MCD,McDonald's Corporation,NYSE,,listing
+7c637a5e46c4c10d,2021-02-14,France Service,France,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+7fb7d38f1eced4b4,2021-12-16,United States Commission on International Religious Freedom,United States of America,Exploitive,exploitive_sample,org,freedom,FRHC,Freedom Holding Corp.,Nasdaq,,listing
+7fda0c6b91bae560,2021-04-15,First Horizon Corporation,United States of America,Exploitive,exploitive_sample,desc,bank first,BFC,Bank First Corporation,Nasdaq,,listing
+7fda0c6b91bae560,2021-04-15,First Horizon Corporation,United States of America,Exploitive,exploitive_sample,exact,first horizon,FHN,First Horizon Corporation,NYSE,,listing
+7fda0c6b91bae560,2021-04-15,First Horizon Corporation,United States of America,Exploitive,exploitive_sample,org,first,FUNC,First,Nasdaq,,listing
+824724e1c6d20fe8,2021-04-20,One Community Health,United States of America,Exploitive,exploitive_sample,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+8598b20a87c54220,2021-03-05,Southern Illinois University School of Medicine,United States of America,Exploitive,exploitive_sample,org,southern,SO,Southern Company (The),NYSE,,listing
+8ef5c2320951d9c7,2021-12-31,New Zealand's e Parliamentary Counsel Office and Parliamentary Service,New Zealand,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+8f03103a47bf9b83,2021-06-24,Southern Orthapedic Associates,United States of America,Exploitive,exploitive_sample,org,southern,SO,Southern Company (The),NYSE,,listing
+9026fcbc901afc41,2021-03-23,Shell Oil Company,Netherlands,Exploitive,exploitive_sample,org,shell,SHEL,Shell PLC,NYSE,,listing
+928c86c56898be5f,2021-09-11,New York Psychotherapy and Counseling Center,United States of America,Exploitive,exploitive_sample,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+98b87d5c4ea3c718,2021-05-17,TPG Telecom,Australia,Exploitive,exploitive_sample,alias_exact,tpg telecom,VOD,Vodafone,Nasdaq,TPG Telecom,wikidata
+998c56c604b34e14,2021-10-21,Los Angeles County Department of Mental Health,United States of America,Exploitive,exploitive_sample,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+a08b3f236c51fd26,2021-11-24,Cooper University Health Care,United States of America,Exploitive,exploitive_sample,org,cooper,COO,"The Cooper Companies, Inc.",Nasdaq,,listing
+a2f9c16d80187105,2021-05-31,New York Pizza,Netherlands,Exploitive,exploitive_sample,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+a6bb73d2841f8a01,2021-03-11,Health Net LLC,United States of America,Exploitive,exploitive_sample,alias_exact,health net,CNC,Centene Corporation,NYSE,Health Net,wikidata
+a6bb73d2841f8a01,2021-03-11,Health Net LLC,United States of America,Exploitive,exploitive_sample,alias_exact,health net,HNT,Health Net,NYSE,hist ~2016-01-01,wikidata_hist
+a76caf6e588913f7,2021-04-30,HBP Financial Services Group,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+a93df07b621ce458,2021-07-07,Lakeshore Bone & Joint Institute,United States of America,Exploitive,exploitive_sample,org,joint,JYNT,The Joint Corp.,Nasdaq,,listing
+aba6b8bb938bf09c,2021-01-23,SonicWall,United States of America,Exploitive,exploitive_sample,alias_exact,sonicwall,DELL,Q30873,NYSE,SonicWall,wikidata
+aca57ddc8003bbb0,2021-02-15,Netherlands Organization for Scientific Research (NWO),Netherlands,Exploitive,exploitive_sample,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+acdc383c7b73aa3c,2021-02-25,Dun & Bradstreet Malaysia,Malaysia,Exploitive,exploitive_sample,alias_org,dun bradstreet,DNB,Dun & Bradstreet,NYSE,hist ~,wikidata_hist
+ad47d0ce955dbded,2021-08-16,JDC Healthcare Management,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+aed2617d6028601c,2021-05-22,Research Foundation for the State University of New York,United States of America,Exploitive,exploitive_sample,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+aed2617d6028601c,2021-05-22,Research Foundation for the State University of New York,United States of America,Exploitive,exploitive_sample,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+af56c4ee82011c15,2021-01-25,Dutch Municipal Health Service,Netherlands,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+b3184fdac1b6e536,2021-02-06,Airtel,India,Exploitive,exploitive_sample,alias_exact,airtel,VOD,Vodafone,Nasdaq,Airtel,wikidata
+b5cfb40c097e83fb,2021-03-19,Carnival Corporation,United States of America,Exploitive,exploitive_sample,alias_exact,carnival,CCL,,,Carnival Corporation,main_review
+b6e95f2df75d24b2,2021-03-16,Destination Maternity,United States of America,Exploitive,exploitive_sample,alias_exact,destination maternity,DEST,Destination Maternity Corporation,Nasdaq,Destination Maternity,wikidata
+bf067c2eef0ccb4e,2021-06-16,Electromed,United States of America,Exploitive,exploitive_sample,exact,electromed,ELMD,"Electromed, Inc.",NYSE American,,listing
+bfbce51eda6b6786,2021-05-20,Domain Group,Australia,Exploitive,exploitive_sample,alias_exact,domain,CSGP,CoStar Group,Nasdaq,Domain Group,wikidata
+c814a5aa56035120,2021-11-05,Costco Wholesale Corporation,United States of America,Exploitive,exploitive_sample,exact,costco wholesale,COST,Costco Wholesale Corporation,Nasdaq,,listing
+ca59a9a2df14a1f6,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Taiwan,Exploitive,exploitive_sample,prefix,china automotive,CAAS,"China Automotive Systems, Inc.",Nasdaq,,listing
+ca59a9a2df14a1f6,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Taiwan,Exploitive,exploitive_sample,prefix,china natural resources,CHNR,"China Natural Resources, Inc.",Nasdaq,,listing
+ca59a9a2df14a1f6,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Taiwan,Exploitive,exploitive_sample,prefix,china pharma,CPHI,"China Pharma Holdings, Inc.",NYSE American,,listing
+ca59a9a2df14a1f6,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Taiwan,Exploitive,exploitive_sample,prefix,china yuchai,CYD,China Yuchai International Limited,NYSE,,listing
+ca59a9a2df14a1f6,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Taiwan,Exploitive,exploitive_sample,prefix,indonesia energy,INDO,Indonesia Energy Corporation Limited,NYSE American,,listing
+ca59a9a2df14a1f6,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Taiwan,Exploitive,exploitive_sample,prefix,china sxt pharmaceuticals,SXTC,"China SXT Pharmaceuticals, Inc.",Nasdaq,,listing
+cc398c4f71550fd1,2021-02-26,Le Service Postal,France,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+cc631fcb3de95103,2021-01-28,Oklahoma Office of Management & Enterprise Service,United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+cd131f5030c96f27,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Pakistan,Exploitive,exploitive_sample,prefix,china automotive,CAAS,"China Automotive Systems, Inc.",Nasdaq,,listing
+cd131f5030c96f27,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Pakistan,Exploitive,exploitive_sample,prefix,china natural resources,CHNR,"China Natural Resources, Inc.",Nasdaq,,listing
+cd131f5030c96f27,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Pakistan,Exploitive,exploitive_sample,prefix,china pharma,CPHI,"China Pharma Holdings, Inc.",NYSE American,,listing
+cd131f5030c96f27,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Pakistan,Exploitive,exploitive_sample,prefix,china yuchai,CYD,China Yuchai International Limited,NYSE,,listing
+cd131f5030c96f27,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Pakistan,Exploitive,exploitive_sample,prefix,indonesia energy,INDO,Indonesia Energy Corporation Limited,NYSE American,,listing
+cd131f5030c96f27,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Pakistan,Exploitive,exploitive_sample,prefix,china sxt pharmaceuticals,SXTC,"China SXT Pharmaceuticals, Inc.",Nasdaq,,listing
+d2e569be3f69ddc7,2021-11-21,Punjab National Bank,India,Exploitive,exploitive_sample,org,national bank,NBHC,National Bank Holdings Corporation,NYSE,,listing
+d5ab3df826a5afc2,2021-06-10,Mint Mobile,United States of America,Exploitive,exploitive_sample,alias_exact,mint mobile,TMUS,T-Mobile US,Nasdaq,Mint Mobile,wikidata
+d5e2188d001fa187,2021-12-08,Northern Rockies Orthopaedics,United States of America,Exploitive,exploitive_sample,org,northern,NTIC,Northern Technologies International Corporation,Nasdaq,,listing
+d89049ebae77677c,2021-02-20,Coleman Group of Companies,Canada,Exploitive,exploitive_sample,alias_exact,coleman,NWL,Newell Brands,NYSE,Coleman Company,wikidata
+da3e764f94747599,2021-11-20,Philadelphia FIGHT Community Health Centers,United States of America,Exploitive,exploitive_sample,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+dc0cff943a0299db,2021-01-12,Mimecast,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,alias_exact,mimecast,MIME,Mimecast,Nasdaq,hist ~,wikidata_hist
+dc388a10c89d3aaf,2021-01-21,Geico,United States of America,Exploitive,exploitive_sample,alias_exact,geico,BRK.A,Berkshire Hathaway,NYSE,GEICO,wikidata
+dc388a10c89d3aaf,2021-01-21,Geico,United States of America,Exploitive,exploitive_sample,alias_exact,geico,BRK.B,Berkshire Hathaway,NYSE,GEICO,wikidata
+dfe6be0c5a9d41f7,2021-12-16,Priority Health,United States of America,Exploitive,exploitive_sample,org,priority,PRTH,"Priority Technology Holdings, Inc.",Nasdaq,,listing
+e1d3511ec4cac643,2021-03-11,Trillium Community Health Plan,United States of America,Exploitive,exploitive_sample,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+e259a5038aecee2b,2021-06-12,Intuit TurboTax,United States of America,Exploitive,exploitive_sample,org,intuit,INTU,Intuit Inc.,Nasdaq,,listing
+e63c988b0fbf8688,2021-05-17,Maximus,United States of America,Exploitive,exploitive_sample,exact,maximus,MMS,"Maximus, Inc.",NYSE,,listing
+e9aa73a6867c4fef,2021-02-16,Pfizer,United States of America,Exploitive,exploitive_sample,exact,pfizer,PFE,"Pfizer, Inc.",NYSE,,listing
+ee337fd62121ed8c,2021-02-26,Summit Behavioral Healthcare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+ef2100fb41e9e457,2021-03-09,Tesla,United States of America,Exploitive,exploitive_sample,exact,tesla,TSLA,"Tesla, Inc.",Nasdaq,,listing
+f2bbcfe2f64c0eb8,2021-05-24,DNA Diagnostics Center,United States of America,Exploitive,exploitive_sample,org,diagnostics,CODX,"Co-Diagnostics, Inc.",Nasdaq,,listing
+f50380720661e753,2021-10-09,Hewlett Packard Enterprise,United States of America,Exploitive,exploitive_sample,alias_org,hewlett packard,HPQ,Hewlett-Packard,NYSE,Hewlett Packard (France),wikidata
+f50380720661e753,2021-10-09,Hewlett Packard Enterprise,United States of America,Exploitive,exploitive_sample,alias_org,hewlett packard,HWP,Hewlett-Packard,NYSE,hist 1961-01-01~2002-01-01,wikidata_hist
+f50380720661e753,2021-10-09,Hewlett Packard Enterprise,United States of America,Exploitive,exploitive_sample,exact,hewlett packard enterprise,HPE,Hewlett Packard Enterprise Company,NYSE,,listing
+f75cd6fd0050ac51,2021-02-11,Vivo,Brazil,Exploitive,exploitive_sample,alias_exact,vivo,VIV,Telefônica Brasil,NYSE,Vivo,wikidata
+f96f6d6a45dd7c3c,2021-02-24,Covenant HealthCare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+fa48ffb4ba314928,2021-01-05,Mexico-based American Express credit cardholders,Mexico,Exploitive,exploitive_sample,org,american express,AXP,American Express Company,NYSE,,listing
+fd88757d6d3384bd,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Malaysia,Exploitive,exploitive_sample,prefix,china automotive,CAAS,"China Automotive Systems, Inc.",Nasdaq,,listing
+fd88757d6d3384bd,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Malaysia,Exploitive,exploitive_sample,prefix,china natural resources,CHNR,"China Natural Resources, Inc.",Nasdaq,,listing
+fd88757d6d3384bd,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Malaysia,Exploitive,exploitive_sample,prefix,china pharma,CPHI,"China Pharma Holdings, Inc.",NYSE American,,listing
+fd88757d6d3384bd,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Malaysia,Exploitive,exploitive_sample,prefix,china yuchai,CYD,China Yuchai International Limited,NYSE,,listing
+fd88757d6d3384bd,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Malaysia,Exploitive,exploitive_sample,prefix,indonesia energy,INDO,Indonesia Energy Corporation Limited,NYSE American,,listing
+fd88757d6d3384bd,2021-02-01,"High-profile victims in the defense, aviation, insurance, and urban development industries in Taiwan, China, Thailand, Malaysia, Indonesia, Pakistan, and Ukraine.ÃƒÆ’Ã‚Æ’'ÃƒÆ’Ã‚â€šÃƒâ€šÃ‚",Malaysia,Exploitive,exploitive_sample,prefix,china sxt pharmaceuticals,SXTC,"China SXT Pharmaceuticals, Inc.",Nasdaq,,listing
+ffde6442b17fa784,2021-02-24,iRise Florida Spine and Joint Institute,United States of America,Exploitive,exploitive_sample,org,joint,JYNT,The Joint Corp.,Nasdaq,,listing

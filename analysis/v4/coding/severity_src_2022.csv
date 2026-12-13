@@ -1,0 +1,35 @@
+﻿source_slug,core_halt_src,downtime_src,src_url,src_note
+03fe076ef70686f2,U,unknown,https://t.me/noname05716/1169,hacktivist DDoS claim only; no company statement on impact
+238545c29b25da17,U,unknown,https://twitter.com/Cyberknow20/status/1535376953510834176,hacktivist DDoS claim only; no company statement on impact
+277912eef48667fc,N,unknown,https://therecord.media/disneyland-investigating-compromised-facebook-and-instagram-accounts/,social media accounts hijacked; park operations unaffected
+3633e8887ae68588,U,unknown,https://www.bleepingcomputer.com/news/security/amd-investigates-claims-of-network-hack-and-theft-of-450gb-data/,AMD aware of claim and investigating; operations not stated
+382e2c3005de8a7e,U,unknown,https://www.hackread.com/killnet-hackers-hit-lockheed-martin-employee-data/,hacktivist DDoS claim only; no company statement on impact
+40df0a4496e30ec1,U,unknown,https://www.bleepingcomputer.com/news/security/coca-cola-investigates-hackers-claims-of-breach-and-data-theft/,Coca-Cola investigating claim; operations not stated
+42125f015bd81d8a,U,unknown,https://www.sec.gov/Archives/edgar/data/926326/000092632622000014/omcl-20220331.htm,10-Q: ransomware impacts certain products and services and internal systems; extent unclear
+506f1c36363d0e22,N,unknown,https://cybernews.com/news/five-cyberattacks-one-day-us-data-risk/; https://ransomwareattacks.halcyon.ai/attacks/ragnarlocker-attacks-puma-biotechnology---decided-to-allow-leaks,data breach notice; data only
+5bc0b41c6e104aa8,U,unknown,https://t.me/killnet_reservs/2179,hacktivist DDoS claim only; no company statement on impact
+654945e0dd26f0f7,Y,gt7d,https://www.bleepingcomputer.com/news/security/expeditors-shuts-down-global-operations-after-likely-ransomware-attack/,shut down global operating systems; operations still limited more than a week later
+6bae8871a3d4350b,Y,gt7d,https://www.wired.com/story/viasat-internet-hack-ukraine-russia/,"KA-SAT consumer broadband interrupted, modems disabled; restoration took weeks"
+6c2f7ce10aaad971,Y,unknown,https://www.cnbc.com/2022/12/15/fubotv-hit-with-cyber-attack-during-world-cup-semifinal-match.html,streaming and account access down during World Cup semifinal; restored about a day later
+6e55f2b5d7d219ed,U,unknown,https://www.jdsupra.com/legalnews/gee-group-inc-reports-data-breach-1668545/,data breach notice after encryption; operations not stated
+7d87775d56177c20,U,unknown,https://therecord.media/cyber-incident-at-boeing-subsidiary-causes-flight-planning-disruptions/,Jeppesen: some flight-planning products and NOTAM data disrupted; partial
+89f3fe1f19c03d01,N,unknown,https://www.bleepingcomputer.com/news/security/globant-confirms-hack-after-lapsus-leaks-70gb-of-stolen-data/,Globant: limited section of code repository accessed; no operations impact
+96235c09b6e7d736,U,unknown,https://www.databreaches.net/double-trouble-for-jakks-pacific-double-locked-by-two-ransomware-groups/,ransomware locked servers; operations impact not reported
+9c6dfd2d07073832,N,unknown,https://www.securityweek.com/defense-giant-elbit-confirms-data-breach-after-ransomware-gang-claims-hack,data breach confirmation; data only
+a9406efec70a883e,N,unknown,https://www.bleepingcomputer.com/news/security/comcast-xfinity-accounts-hacked-in-widespread-2fa-bypass-attacks/,customer account takeovers; service operations unaffected
+b27fccc8e979db2b,Y,gt7d,https://news.agcocorp.com/2022-05-16-AGCO-Provides-Update-on-Recovery-from-Ransomware-Cyber-Attack,production sites affected from 05-05; majority resumed by 05-16 update
+b2a776a506d1eb9c,U,unknown,https://stniiomyjliimcgkvdszvgen3eaaoz55hreqqx6o77yvmpwt7gklffqd.onion/?id=PRGX%20Global%20Inc.,leak-site samples only; no statement
+b3736d24801d8eca,N,unknown,https://t.me/ucheniye_ddos/130,DDoS claim on support webpage only
+b5302436f806a3d7,U,unknown,https://www.sec.gov/Archives/edgar/data/1359841/000119312522163002/d366152d8k.htm,8-K: business continuity plans activated; impact undetermined
+be5d5551300b862b,Y,2to7d,https://news.brp.com/news-releases/news-release-details/brp-resumes-operations-after-cyberattack,operations suspended 08-08; manufacturing sites ramping up 08-15
+c6cc63ae80875639,U,unknown,http://hl66646wtlp2naoqnhattngigjp5palgqmbwixepcjyq5i534acgqyad.onion/index.php?page=1,leak-site claim only
+cb4b54f9be66d206,U,unknown,https://t.me/killnet_reservs/3029,hacktivist DDoS claim only; no company statement on impact
+d011cbd237f31f50,N,unknown,https://investor.tenethealth.com/press-releases/press-release-details/2022/Tenet-Reports-Cybersecurity-Incident/default.aspx,hospitals remained operational and continued patient care with backup processes; critical applications largely restored
+d3b26135ce9b1207,N,unknown,https://www.businesswire.com/news/home/20220105005143/en,impact expected to be limited; outlook unchanged; business continuity protocols activated
+d598cd7a4c117543,U,unknown,https://business.ticketmaster.com/press-release/taylor-swift-the-eras-tour-onsale-explained/,"presale overwhelmed by bots, public on-sale for one tour canceled; overall ticketing not stated halted"
+db2b502218948d17,N,unknown,https://www.sec.gov/Archives/edgar/data/76334/000007633422000009/ph-20220314.htm,8-K: no significant financial or operational impact
+df3cb17736425c0f,N,unknown,https://www.securityweek.com/lighting-giant-acuity-brands-discloses-two-data-breaches/,past data breaches disclosed; data only
+f2e15a04f4ee620f,Y,2to7d,https://www.vodafone.pt/en/press-releases/2022/2/cyberattack-on-vodafone-portugal.html,"4G/5G, fixed voice, TV, SMS down from 02-07 night; 4G partly restored by 02-09"
+f2f20aad0562bbbc,N,unknown,https://t.me/killnet_reservs/578,DDoS claim on website only
+f8194492eabdbe04,N,unknown,https://securityaffairs.co/wordpress/135116/hacking/eni-suffered-cyberattack.html,Eni: limited consequences given quick detection
+f848d8d82bfe34fb,N,unknown,https://www.bleepingcomputer.com/news/security/new-york-post-hacked-with-offensive-headlines-targeting-politicians/,website/Twitter defaced by insider; publishing continued

@@ -1,0 +1,233 @@
+﻿slug,event_date,organization,country,event_type,frame_group,basis,match_key,symbol,issuer_name,exchange,via,alias_source
+0125ec0cf911480e,2024-05-01,Brandywine Realty Trust,United States of America,Mixed,opimpact_all,exact,brandywine realty trust,BDN,Brandywine Realty Trust,NYSE,,listing
+0658f00e8e8d987d,2024-06-04,Northern Minerals,Australia,Mixed,opimpact_all,org,minerals,MTX,Minerals Technologies Inc.,NYSE,,listing
+0658f00e8e8d987d,2024-06-04,Northern Minerals,Australia,Mixed,opimpact_all,org,northern,NTIC,Northern Technologies International Corporation,Nasdaq,,listing
+09f332369c24c2c8,2024-09-23,MoneyGram,United States of America,Mixed,opimpact_all,alias_exact,moneygram,MGI,MoneyGram,Nasdaq,hist 2004-07-01~,wikidata_hist
+0f451e70670c5ccb,2024-06-05,Santa Barbara Systems,Spain,Disruptive,opimpact_all,desc,general dynamics,GD,General Dynamics Corporation,NYSE,,listing
+0f47428c71df7037,2024-08-16,North Miami City Hall,United States of America,Disruptive,opimpact_all,org,miami,MIAX,"Miami International Holdings, Inc.",NYSE,,listing
+13dd1cb69f1649db,2024-10-28,San Joaquin County Superior Court,United States of America,Disruptive,opimpact_all,org,superior,SGC,"Superior Group of Companies, Inc.",Nasdaq,,listing
+154b6b5e091fdbef,2024-03-31,"New York City Automated Personnel System, Employee Self Service (known as NYCAPS/ESS)",United States of America,Mixed,opimpact_all,alias_org,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+154b6b5e091fdbef,2024-03-31,"New York City Automated Personnel System, Employee Self Service (known as NYCAPS/ESS)",United States of America,Mixed,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+17ac9f3fdaf74a25,2024-02-18,Several popular Ukrainian media outlets including Ukrainska Pravda and Liga.net,Ukraine,Disruptive,opimpact_all,org,popular,BPOP,"Popular, Inc.",Nasdaq,,listing
+195090b61e73f9ec,2024-01-31,Crescent Community Health Center,United States of America,Disruptive,opimpact_all,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+1abcaf292b8990d8,2024-01-31,Chris Larsen (Ripple's co-founder and executive),United States of America,Disruptive,opimpact_all,org,founder,FGL,Founder Group Limited,Nasdaq,,listing
+1acd03b3cc43b17d,2024-01-31,Willis Lease Finance Corporation,United States of America,Mixed,opimpact_all,exact,willis lease finance,WLFC,Willis Lease Finance Corporation,Nasdaq,,listing
+1ec82dfa8d6f49f2,2024-03-17,Apex Legends Global Series,United States of America,Disruptive,opimpact_all,alias_org,apex legends,EA,Electronic Arts Inc.,,Apex Legends,main_review
+1f93ccaec1321ffd,2024-10-07,"Websites of the Senate of the Federal Parliament of Belgium, and the local authority in the southern Belgian region of Wallonia",Belgium,Disruptive,opimpact_all,org,southern,SO,Southern Company (The),NYSE,,listing
+1fb4da242c478b89,2024-09-26,"19 stations, including London Cannon Street, London Bridge, Charing Cross, Clapham Junction, Euston, KingÃ¢â‚¬â„¢s Cross, Liverpool Street, Paddington, Victoria, Waterloo, Reading, Guildford, Manchester Piccadilly, Liverpool Lime Street, Birmingham New Street, Leeds, Bristol Temple Meads, Edinburgh Waverley, Glasgow Central",United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,exact,reading,RDI,Reading International Inc,Nasdaq,,listing
+1fb4da242c478b89,2024-09-26,"19 stations, including London Cannon Street, London Bridge, Charing Cross, Clapham Junction, Euston, KingÃ¢â‚¬â„¢s Cross, Liverpool Street, Paddington, Victoria, Waterloo, Reading, Guildford, Manchester Piccadilly, Liverpool Lime Street, Birmingham New Street, Leeds, Bristol Temple Meads, Edinburgh Waverley, Glasgow Central",United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,exact,reading,RDIB,Reading International Inc,Nasdaq,,listing
+1fb4da242c478b89,2024-09-26,"19 stations, including London Cannon Street, London Bridge, Charing Cross, Clapham Junction, Euston, KingÃ¢â‚¬â„¢s Cross, Liverpool Street, Paddington, Victoria, Waterloo, Reading, Guildford, Manchester Piccadilly, Liverpool Lime Street, Birmingham New Street, Leeds, Bristol Temple Meads, Edinburgh Waverley, Glasgow Central",United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,org,manchester,MANU,Manchester,NYSE,,listing
+2289d2bbbaf01073,2024-02-19,University of Manchester,United Kingdom of Great Britain and Northern Ireland,Disruptive,opimpact_all,org,manchester,MANU,Manchester,NYSE,,listing
+30c1075d1ebae750,2024-08-20,Microchip Technology Incorporated,United States of America,Mixed,opimpact_all,exact,microchip,MCHP,Microchip Technology Incorporated,Nasdaq,,listing
+3ef3fa8bc9da328f,2024-02-21,Optum/Change Healthcare,United States of America,Disruptive,opimpact_all,alias_exact,optum,UNH,UnitedHealth Group,NYSE,Optum,wikidata
+3ef3fa8bc9da328f,2024-02-21,Optum/Change Healthcare,United States of America,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+3f9b205a41ff6f1d,2024-02-08,Hyundai Motor Europe,Germany,Mixed,opimpact_all,alias_org,hyundai motor,HYMTF,Hyundai Motor Company,Nasdaq,hist ~,wikidata_hist
+407vbtd76iuqapmf,2024-07-15,Cadre Holdings,United States of America,Mixed,opimpact_all,exact,cadre,CDRE,"Cadre Holdings, Inc.",NYSE,,listing
+41df097b65ed88c6,2024-06-26,Palomar Health Medical Group,United States of America,Mixed,opimpact_all,org,palomar,PLMR,"Palomar Holdings, Inc.",Nasdaq,,listing
+45c64d7f5dbf66cb,2024-02-11,Hipocrate Information System (HIS),Romania,Disruptive,opimpact_all,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing
+45eaaba7ca2ea694,2024-07-01,Florida Community Health Centers,United States of America,Disruptive,opimpact_all,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+4e3f87090e546c01,2024-03-01,Muscatine Power and Water,United States of America,Disruptive,opimpact_all,org,power,PSIX,"Power Solutions International, Inc.",Nasdaq,,listing
+50b9a79bef3bc6b0,2024-04-12,BaÃ„Å¸cÃ„Â±lar Training and Research Hospital,Turkey,Disruptive,opimpact_all,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+5a80950fdbdb7136,2024-08-21,Halliburton,United States of America,Mixed,opimpact_all,exact,halliburton,HAL,Halliburton Company,NYSE,,listing
+61c7225a649e1679,2024-06-03,Official Microsoft India account on X (formerly Twitter),Undetermined,Disruptive,opimpact_all,org,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+662ef9b5faa142c0,2024-07-15,Repligen Corporation,United States of America,Disruptive,opimpact_all,exact,repligen,RGEN,Repligen Corporation,Nasdaq,,listing
+68fq0lbflpd3xd7i,2024-11-21,Artivion,United States of America,Mixed,opimpact_all,exact,artivion,AORT,"Artivion, Inc.",NYSE,,listing
+6966cd5353e6b418,2024-10-31,Walt Disney World,United States of America,Disruptive,opimpact_all,org,walt disney,DIS,Walt Disney Company (The),NYSE,,listing
+79a484dfb3e41478,2024-01-09,X account for the U.S. Securities and Exchange Commission (SEC),United States of America,Disruptive,opimpact_all,alias_org,securities exchange,NDAQ,"Nasdaq, Inc.",Nasdaq,"International Securities Exchange,  Llc",wikidata
+89e7cc0b666aff40,2024-01-18,Service Employees International Union (SEIU) Local 1000,United States of America,Mixed,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+8be33c46a7e35fdd,2024-02-04,Prudential Financial,United States of America,Mixed,opimpact_all,exact,prudential financial,PRU,"Prudential Financial, Inc.",NYSE,,listing
+8be33c46a7e35fdd,2024-02-04,Prudential Financial,United States of America,Mixed,opimpact_all,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+8c45974a39dcdf2c,2024-09-21,Rockstar Games,United States of America,Disruptive,opimpact_all,alias_exact,rockstar games,TTWO,"Take-Two Interactive Software, Inc.",,Rockstar Games,main_review
+8d383ba4fe59e8cc,2024-03-30,Nottingham Rehab Supplies Healthcare,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+90c7341dc609975e,2024-10-18,Grupo Aeroportuario del Centro Norte,Mexico,Mixed,opimpact_all,exact,grupo aeroportuario del centro norte,OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V.,Nasdaq,,listing
+936bd7e6264ea033,2024-06-03,Nidec Corporation,Japan,Mixed,opimpact_all,alias_exact,nidec,NJ,Nidec,NYSE,Nidec (France),wikidata
+96c324dd52f5647e,2024-11-01,Housing Authority of the City of Los Angeles,United States of America,Mixed,opimpact_all,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+9755fa097c461b65,2024-04-15,"Coffee County, GA",United States of America,Disruptive,opimpact_all,org,coffee,JVA,"Coffee Holding Co., Inc.",Nasdaq,,listing
+992b93f0577a4902,2024-01-08,State Tax Service,Ukraine,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+9b4a3f0d1e8c27a5,2024-01-22,Southern Water,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,org,southern,SO,Southern Company (The),NYSE,,listing
+a05b194a6a6d9701,2024-09-26,14 water facilities in southern Lebanon and Beirut,Lebanon,Disruptive,opimpact_all,org,southern,SO,Southern Company (The),NYSE,,listing
+a07aac80a904114a,2024-06-19,Crown Equipment,United States of America,Disruptive,opimpact_all,org,crown,CCK,"Crown Holdings, Inc.",NYSE,,listing
+a3ekep0jpej3ucil,2024-07-30,Microsoft,United States of America,Disruptive,opimpact_all,exact,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+a81573a2ad4d7527,2024-05-01,Atlas,United States of America,Mixed,opimpact_all,prefix,atlas energy,AESI,Atlas Energy Solutions Inc.,NYSE,,listing
+a81573a2ad4d7527,2024-05-01,Atlas,United States of America,Mixed,opimpact_all,prefix,atlas critical minerals,ATCX,Atlas Critical Minerals Corporation,Nasdaq,,listing
+a81573a2ad4d7527,2024-05-01,Atlas,United States of America,Mixed,opimpact_all,prefix,atlas lithium,ATLX,Atlas Lithium Corporation,Nasdaq,,listing
+a81573a2ad4d7527,2024-05-01,Atlas,United States of America,Mixed,opimpact_all,prefix,atlas trinity tech,ATTT,Atlas Trinity Tech Limited,Nasdaq,,listing
+a95c584bd45b0f92,2024-06-10,United Seating and Mobility d/b/a Numotion,United States of America,Disruptive,opimpact_all,org,mobility,MBGL,Mobility Global Inc.,NYSE,,listing
+aa41dc305bbe4be4,2024-01-11,Water for People,United States of America,Mixed,opimpact_all,org,people,PPLI,People Incorporated,Nasdaq,,listing
+b1dea3184b2a8dfc,2024-11-06,Stillwater Mining Company,United States of America,Mixed,opimpact_all,alias_exact,stillwater mining,SWC,Stillwater Mining Company,NYSE,hist ~,wikidata_hist
+b3l7q2w8e1r5t9y4,2024-11-25,Pinnacle Holdings,United States of America,Mixed,opimpact_all,prefix,pinnacle food,PFAI,Pinnacle Food Group Limited,Nasdaq,,listing
+b3l7q2w8e1r5t9y4,2024-11-25,Pinnacle Holdings,United States of America,Mixed,opimpact_all,prefix,pinnacle acquisition,PNAQ,Pinnacle Acquisition Corporation,NYSE,,listing
+b3l7q2w8e1r5t9y4,2024-11-25,Pinnacle Holdings,United States of America,Mixed,opimpact_all,prefix,pinnacle financial partners,PNFP,"Pinnacle Financial Partners, Inc.",NYSE,,listing
+b3l7q2w8e1r5t9y4,2024-11-25,Pinnacle Holdings,United States of America,Mixed,opimpact_all,prefix,pinnacle west capital,PNW,Pinnacle West Capital Corporation,NYSE,,listing
+ba841c54e6ff54cf,2024-01-08,Official X Account of Netgear,United States of America,Disruptive,opimpact_all,org,netgear,NTGR,"NETGEAR, Inc.",Nasdaq,,listing
+be0d798afdeb7c2a,2024-01-12,Alpha Supported Living Services,United States of America,Disruptive,opimpact_all,org,alpha,ATGL,Alpha Technology Group Limited,Nasdaq,,listing
+c0140040b52767e0,2024-07-15,Bassett Furniture Industries,United States of America,Disruptive,opimpact_all,exact,bassett furniture,BSET,"Bassett Furniture Industries, Incorporated",Nasdaq,,listing
+c036f7e8955be3e5,2024-11-08,Guardian Healthcare,United States of America,Mixed,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+c15373d608369865,2024-01-19,First Financial Security,United States of America,Disruptive,opimpact_all,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+c15373d608369865,2024-01-19,First Financial Security,United States of America,Disruptive,opimpact_all,org,first,FUNC,First,Nasdaq,,listing
+c15373d608369865,2024-01-19,First Financial Security,United States of America,Disruptive,opimpact_all,org,first financial,THFF,First Financial Corporation,Nasdaq,,listing
+c28cab66f38ceb96,2024-02-14,Trans-Northern Pipelines (TNPI),Canada,Mixed,opimpact_all,org,northern,NTIC,Northern Technologies International Corporation,Nasdaq,,listing
+c787d7cacd4184e8,2024-04-12,The Heritage Foundation,United States of America,Mixed,opimpact_all,org,heritage,HGBL,Heritage Global Inc.,Nasdaq,,listing
+d0ceea31d8a62d2e,2024-01-23,AerCap,United States of America,Disruptive,opimpact_all,alias_exact,aercap,AB,AllianceBernstein,NYSE,AerCap,wikidata
+d0ceea31d8a62d2e,2024-01-23,AerCap,United States of America,Disruptive,opimpact_all,exact,aercap,AER,AerCap Holdings N.V.,NYSE,,listing
+d0e45cfec5a99017,2024-02-12,VARTA AG,Germany,Disruptive,opimpact_all,alias_exact,varta,ENR,"Energizer Holdings, Inc.",NYSE,VARTA AG,wikidata
+d69245468fac2232,2024-10-29,Newpark Resources,United States of America,Mixed,opimpact_all,alias_exact,newpark resources,NR,Newpark Resources,NYSE,hist 1998-06-29~,wikidata_hist
+df2aced715b9ac9d,2024-03-19,Radiant Logistics,Canada,Disruptive,opimpact_all,exact,radiant logistics,RLGT,"Radiant Logistics, Inc.",NYSE American,,listing
+e1b4cfa27d985630,2024-10-03,American Water,United States of America,Disruptive,opimpact_all,prefix,american water works,AWK,"American Water Works Company, Inc.",NYSE,,listing
+e480ca428434b678,2024-08-21,McDonaldÃ¢â‚¬â„¢s Instagram page,United States of America,Disruptive,opimpact_all,org,mcdonalds,MCD,McDonald's Corporation,NYSE,,listing
+e73bd8976aa08b4f,2024-01-06,loanDepot,United States of America,Disruptive,opimpact_all,exact,loandepot,LDI,"loanDepot, Inc.",NYSE,,listing
+e869c5a4c52d8982,2024-01-23,Southern Water,United Kingdom of Great Britain and Northern Ireland,Mixed,opimpact_all,org,southern,SO,Southern Company (The),NYSE,,listing
+e898e5fb007d6356,2024-01-08,Main Directorate of the State Tax Service,Ukraine,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+e8acede005fd1d6a,2024-06-25,South AfricaÃ¢â‚¬â„¢s National Health Laboratory Service,South Africa,Disruptive,opimpact_all,org,service,SCI,Service Corporation International,NYSE,,listing
+e8e188af9fd7da97,2024-03-22,Panera Bread,United States of America,Disruptive,opimpact_all,alias_exact,panera bread,PNRA,Panera Bread,Nasdaq,hist ~,wikidata_hist
+ecm4owtdhk85954f,2024-07-23,Beeline,Russian Federation,Disruptive,opimpact_all,exact,beeline,BLNE,"Beeline Holdings, Inc.",Nasdaq,,listing
+ee1756140e604d56,2024-02-27,U.S. healthcare organizations,United States of America,Disruptive,opimpact_all,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+f1r2a3u4n5h6o7f8,2024-12-27,Fraunhofer Institute for Industrial Engineering IAO,Germany,Disruptive,opimpact_all,org,industrial,GIC,Global Industrial Company,NYSE,,listing
+f2930fcb9abfc806,2024-04-29,Equinox,United States of America,Mixed,opimpact_all,prefix,equinox gold common shares,EQX,Equinox Gold Corp. Common Shares,NYSE American,,listing
+fbe016a5bf0f5057,2024-02-29,U.S. Cybersecurity and Infrastructure Security Agency (CISA),United States of America,Mixed,opimpact_all,alias_exact,cisa,ALLE,Allegion,NYSE,CISA,wikidata
+hn33ssoef9yf98h9,2024-08-12,X,United States of America,Disruptive,opimpact_all,alias_exact,x,SPCX,SpaceX,Nasdaq,X Corp.,wikidata
+k4hkrz7zuurklnr0,2024-08-01,Iran's Ministry of Information and Communications Technology,Iran (Islamic Republic of),Mixed,opimpact_all,org,information,III,"Information Services Group, Inc.",Nasdaq,,listing
+lsjsdtjlmxzd9elj,2024-07-19,Superior Court of Los Angeles County (LASC),United States of America,Disruptive,opimpact_all,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+lsjsdtjlmxzd9elj,2024-07-19,Superior Court of Los Angeles County (LASC),United States of America,Disruptive,opimpact_all,org,superior,SGC,"Superior Group of Companies, Inc.",Nasdaq,,listing
+ptlpbizkcwfaw9jd,2024-07-01,Undisclosed financial institution,United Arab Emirates,Disruptive,opimpact_all,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+qf8egti63g4ajcwi,2024-11-17,International Game Technology,United States of America,Disruptive,opimpact_all,alias_exact,game,IGT,International Game Technology,NYSE,International Game Technology,wikidata
+xsh1gl5k38tblheq,2024-12-26,X account of Animoca Brands co-founder Yat Siu,Undetermined,Disruptive,opimpact_all,org,founder,FGL,Founder Group Limited,Nasdaq,,listing
+04afae2bdfd7a4d1,2024-05-14,Banco Santander,Spain,Exploitive,exploitive_sample,alias_exact,banco santander,BSBR,Banco Santander (Brasil),NYSE,hist ~,wikidata_hist
+04afae2bdfd7a4d1,2024-05-14,Banco Santander,Spain,Exploitive,exploitive_sample,alias_exact,banco santander,SAN,Santander Group,NYSE,Banco Santander,wikidata
+04afae2bdfd7a4d1,2024-05-14,Banco Santander,Spain,Exploitive,exploitive_sample,exact,banco santander,BSAC,Banco Santander,NYSE,,listing
+0806646c7555f260,2024-06-05,Disney,United States of America,Exploitive,exploitive_sample,alias_exact,disney,DIS,The Walt Disney Company,NYSE,Disney Worldwide Services,wikidata
+093eaec1227f6b0e,2024-03-14,On Q Financial,United States of America,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+0fa9c7d5e3b12684,2024-12-26,Trusteed Plans Service Corporation,United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+1188ca53b8a1267d,2024-04-06,Home Depot,United States of America,Exploitive,exploitive_sample,exact,home depot,HD,"Home Depot, Inc. (The)",NYSE,,listing
+147b2f102d8fe897,2024-10-14,Cisco,United States of America,Exploitive,exploitive_sample,exact,cisco,CSCO,"Cisco Systems, Inc.",Nasdaq,,listing
+15bbef62a6393e0a,2024-07-12,Rite Aid,United States of America,Exploitive,exploitive_sample,alias_exact,rite aid,RAD,Rite Aid,NYSE,hist 1990-01-02~,wikidata_hist
+163f1c85ccef35d8,2024-01-11,Undisclosed U.S: Cloud Service Provider,United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+17y51ecglmtahjjw,2024-11-28,Cabot Financial,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+17y51ecglmtahjjw,2024-11-28,Cabot Financial,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,cabot,CBT,Cabot Corporation,NYSE,,listing
+184cf8855fd3f417,2024-04-24,Dropbox,United States of America,Exploitive,exploitive_sample,exact,dropbox,DBX,"Dropbox, Inc.",Nasdaq,,listing
+196e683bec2977e2,2024-10-18,Social,Cayman Islands,Exploitive,exploitive_sample,prefix,social commerce partners,SCPQ,Social Commerce Partners Corporation,Nasdaq,,listing
+1c6f6dd132f66333,2024-03-20,Shimon Peres Negev Nuclear Research Center,Israel,Exploitive,exploitive_sample,org,research,RSSS,"Research Solutions, Inc",Nasdaq,,listing
+1db6a84201c062fd,2024-10-21,Hot Topic,United States of America,Exploitive,exploitive_sample,alias_exact,hot topic,HOTT,Hot Topic,Nasdaq,hist ~,wikidata_hist
+1e6b8c3b2f7b5b2b,2024-11-18,Southern Graphics,United States of America,Exploitive,exploitive_sample,org,southern,SO,Southern Company (The),NYSE,,listing
+21c5ecca72f6e9ce,2024-02-29,Seneca,Undetermined,Exploitive,exploitive_sample,prefix,seneca foods,SENEA,Seneca Foods Corp.,Nasdaq,,listing
+21c5ecca72f6e9ce,2024-02-29,Seneca,Undetermined,Exploitive,exploitive_sample,prefix,seneca foods,SENEB,Seneca Foods Corp.,Nasdaq,,listing
+21e0333d2ff07459,2024-03-08,Roku,United States of America,Exploitive,exploitive_sample,alias_exact,roku,ROKU,"Roku, Inc.",Nasdaq,hist 2017-01-01~2026-11-01,wikidata_hist
+2320824fa89dce9a,2024-05-20,Ticketmaster,United States of America,Exploitive,exploitive_sample,alias_exact,ticketmaster,ACE,Ticketmaster,NYSE,hist ~,wikidata_hist
+2320824fa89dce9a,2024-05-20,Ticketmaster,United States of America,Exploitive,exploitive_sample,alias_exact,ticketmaster,LYV,Live Nation Entertainment,NYSE,Ticketmaster,wikidata
+25da7bd31e0641a4,2024-07-11,The Heritage Foundation,United States of America,Exploitive,exploitive_sample,org,heritage,HGBL,Heritage Global Inc.,Nasdaq,,listing
+28f9025d8df226bb,2024-10-28,H&R Block Canada,Canada,Exploitive,exploitive_sample,org,h r block,HRB,"H&R Block, Inc.",NYSE,,listing
+28f9025d8df226bb,2024-10-28,H&R Block Canada,Canada,Exploitive,exploitive_sample,org,block,XYZ,"Block, Inc.",NYSE,,listing
+3283cd75d8162010,2024-11-16,Systematic Financial Management,United States of America,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+33da685218cee2e5,2024-02-14,Financial Business and Consumer Solutions (FBCS),United States of America,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+37950aa501e189fd,2024-02-29,Chunghwa Telecom,Taiwan,Exploitive,exploitive_sample,exact,chunghwa telecom,CHT,"Chunghwa Telecom Co., Ltd.",NYSE,,listing
+39d775dcb8cdc237,2024-10-11,America First Policy Institute,United States of America,Exploitive,exploitive_sample,org,first,FUNC,First,Nasdaq,,listing
+3c9bcb89d1d476dd,2024-03-04,Two South Korean microchip equipment companies,Korea (the Republic of),Exploitive,exploitive_sample,org,microchip,MCHP,Microchip Technology Incorporated,Nasdaq,,listing
+3e746434f5e6214b,2024-07-13,Disney,United States of America,Exploitive,exploitive_sample,alias_exact,disney,DIS,The Walt Disney Company,NYSE,Disney Worldwide Services,wikidata
+3gxxzcvmojjqb4si,2024-11-29,Krispy Kreme,United States of America,Exploitive,exploitive_sample,alias_exact,krispy kreme,KKD,Krispy Kreme,NYSE,hist 2000-04-01~http://www,wikidata_hist
+3gxxzcvmojjqb4si,2024-11-29,Krispy Kreme,United States of America,Exploitive,exploitive_sample,alias_exact,krispy kreme,MGM,MGM Resorts International,NYSE,Krispy Kreme,wikidata
+3gxxzcvmojjqb4si,2024-11-29,Krispy Kreme,United States of America,Exploitive,exploitive_sample,exact,krispy kreme,DNUT,"Krispy Kreme, Inc.",Nasdaq,,listing
+4168b39110699d79,2024-01-04,Kemper Sports Management,United States of America,Exploitive,exploitive_sample,org,kemper,KMPR,Kemper Corporation,NYSE,,listing
+4738cee723855647,2024-01-15,Government Employees Insurance Company (GEICO),United States of America,Exploitive,exploitive_sample,alias_exact,geico,BRK.A,Berkshire Hathaway,NYSE,GEICO,wikidata
+4738cee723855647,2024-01-15,Government Employees Insurance Company (GEICO),United States of America,Exploitive,exploitive_sample,alias_exact,geico,BRK.B,Berkshire Hathaway,NYSE,GEICO,wikidata
+51695a4ed36ea245,2024-11-04,Nokia,Finland,Exploitive,exploitive_sample,alias_exact,nokia,NOK,Nokia,NYSE,Nokia (Germany),wikidata
+55503797d82c20de,2024-07-09,General Motors,United States of America,Exploitive,exploitive_sample,exact,general motors,GM,General Motors Company,Nasdaq,,listing
+56ea2343d6a77e41,2024-08-03,Avis,United States of America,Exploitive,exploitive_sample,alias_exact,avis,CAR,Avis Budget Group,Nasdaq,AVIS,wikidata
+5bd6fce5fe2c17b1,2024-01-22,Unknown Healthcare organization in Thailand,Thailand,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+5d1720e4d7b70c5f,2024-06-20,Undisclosed third-party of Accenture,United States of America,Exploitive,exploitive_sample,org,accenture,ACN,Accenture plc,NYSE,,listing
+68684864ba493a74,2024-05-13,First Nations Health Authority,Canada,Exploitive,exploitive_sample,org,first,FUNC,First,Nasdaq,,listing
+68c60373f0a28841,2024-05-07,DocGo,United States of America,Exploitive,exploitive_sample,exact,docgo,DCGO,DocGo Inc.,Nasdaq,,listing
+6a51c730e8eed98a,2024-09-25,Dell,United States of America,Exploitive,exploitive_sample,exact,dell,DELL,Dell Technologies Inc.,NYSE,,listing
+6c6d2ed2092b1f6f,2024-06-22,Catholic Charities of Southern Nevada,United States of America,Exploitive,exploitive_sample,org,southern,SO,Southern Company (The),NYSE,,listing
+6eba1710413dcfa0,2024-07-02,HealthEquity,United States of America,Exploitive,exploitive_sample,exact,healthequity,HQY,"HealthEquity, Inc.",Nasdaq,,listing
+6efe3b137e22bc7b,2024-07-03,Twilio Authy,United States of America,Exploitive,exploitive_sample,org,twilio,TWLO,Twilio Inc.,NYSE,,listing
+70103a1c0cbc82a0,2024-09-16,Experience Engine,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,org,engine,GLE,Global Engine Group Holding Limited,Nasdaq,,listing
+72e9d1d6c301cc1d,2024-10-23,Unnamed Service Provider in France,France,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+74ab0e2986e5a54b,2024-03-01,Dell,United States of America,Exploitive,exploitive_sample,exact,dell,DELL,Dell Technologies Inc.,NYSE,,listing
+753de1a505e29633,2024-09-04,Cisco,United States of America,Exploitive,exploitive_sample,exact,cisco,CSCO,"Cisco Systems, Inc.",Nasdaq,,listing
+7626453265e45464,2024-03-09,Acuity,United States of America,Exploitive,exploitive_sample,exact,acuity,AYI,Acuity Inc.,NYSE,,listing
+7de11e76ba464c3c,2024-09-19,Dell,United States of America,Exploitive,exploitive_sample,exact,dell,DELL,Dell Technologies Inc.,NYSE,,listing
+7w3ojb8wfpzna2a4,2024-05-12,ConnectOnCall (a subsidiary of Phreesia),United States of America,Exploitive,exploitive_sample,exact,phreesia,PHR,"Phreesia, Inc.",NYSE,,listing
+803fbde95f403cc4,2024-06-14,Globe Life,United States of America,Exploitive,exploitive_sample,desc,american financial,AFG,"American Financial Group, Inc.",NYSE,,listing
+803fbde95f403cc4,2024-06-14,Globe Life,United States of America,Exploitive,exploitive_sample,exact,globe life,GL,Globe Life Inc.,NYSE,,listing
+81b3dc40cd38f44f,2024-10-03,Universal Music Group,United States of America,Exploitive,exploitive_sample,org,universal,UVV,Universal Corporation,NYSE,,listing
+83940c1f0b118f5a,2024-07-10,Undisclosed third-party contractor of Nokia and Microsoft,Undetermined,Exploitive,exploitive_sample,org,microsoft,MSFT,Microsoft Corporation,Nasdaq,,listing
+899151263e1a0d6e,2024-03-15,Roku,United States of America,Exploitive,exploitive_sample,alias_exact,roku,ROKU,"Roku, Inc.",Nasdaq,hist 2017-01-01~2026-11-01,wikidata_hist
+89af70980a86b1d6,2024-06-19,Apple,United States of America,Exploitive,exploitive_sample,exact,apple,AAPL,Apple Inc.,Nasdaq,,listing
+89af70980a86b1d6,2024-06-19,Apple,United States of America,Exploitive,exploitive_sample,prefix,apple hospitality reit common shares,APLE,"Apple Hospitality REIT, Inc. Common Shares",NYSE,,listing
+8ad62aff29887e75,2024-03-06,Paysign,United States of America,Exploitive,exploitive_sample,exact,paysign,PAYS,"Paysign, Inc.",Nasdaq,,listing
+8cb7b61b03b7d9c3,2024-03-01,Tyler Technologies,United States of America,Exploitive,exploitive_sample,exact,tyler,TYL,"Tyler Technologies, Inc.",NYSE,,listing
+8efb27da6ea915af,2024-01-19,Columbus Regional Healthcare System,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+8f2a1d3c5b7604e9,2024-02-01,Financial Business And Consumer Solutions,United States of America,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+9358770f98e8d908,2024-01-23,Hewlett Packard Enterprise (HPE),United States of America,Exploitive,exploitive_sample,alias_org,hewlett packard,HPQ,Hewlett-Packard,NYSE,Hewlett Packard (France),wikidata
+9358770f98e8d908,2024-01-23,Hewlett Packard Enterprise (HPE),United States of America,Exploitive,exploitive_sample,alias_org,hewlett packard,HWP,Hewlett-Packard,NYSE,hist 1961-01-01~2002-01-01,wikidata_hist
+9358770f98e8d908,2024-01-23,Hewlett Packard Enterprise (HPE),United States of America,Exploitive,exploitive_sample,exact,hewlett packard enterprise,HPE,Hewlett Packard Enterprise Company,NYSE,,listing
+94l9royo2yvx3psr,2024-10-10,General Dynamics,United States of America,Exploitive,exploitive_sample,alias_exact,general dynamics,MGF,MFS Investment Management,NYSE,General Dynamics,wikidata
+94l9royo2yvx3psr,2024-10-10,General Dynamics,United States of America,Exploitive,exploitive_sample,exact,general dynamics,GD,General Dynamics Corporation,NYSE,,listing
+9821b2e18ae77e7c,2024-05-15,Delta Airlines (via third-party vendor),United States of America,Exploitive,exploitive_sample,alias_exact,via third party vendor,MNSB,"MainStreet Bancshares, Inc.",,MainStreet Bank (via third-party vendor),main_review
+98865db3babb89a1,2024-06-24,Neiman Marcus,United States of America,Exploitive,exploitive_sample,org,marcus,MCS,Marcus Corporation (The),NYSE,,listing
+a1b2c3d4e5f6g7h8,2024-11-15,"Town of Webster, New York",United States of America,Exploitive,exploitive_sample,alias_exact,new york,NWY,New York & Company,NYSE,hist 2004-10-07~,wikidata_hist
+a1b2c3d4e5f6g7h8,2024-11-15,"Town of Webster, New York",United States of America,Exploitive,exploitive_sample,prefix,new york times,NYT,New York Times Company (The),NYSE,,listing
+a25885358be85f55,2024-02-01,Hewlett Packard Enterprise,United States of America,Exploitive,exploitive_sample,alias_org,hewlett packard,HPQ,Hewlett-Packard,NYSE,Hewlett Packard (France),wikidata
+a25885358be85f55,2024-02-01,Hewlett Packard Enterprise,United States of America,Exploitive,exploitive_sample,alias_org,hewlett packard,HWP,Hewlett-Packard,NYSE,hist 1961-01-01~2002-01-01,wikidata_hist
+a25885358be85f55,2024-02-01,Hewlett Packard Enterprise,United States of America,Exploitive,exploitive_sample,exact,hewlett packard enterprise,HPE,Hewlett Packard Enterprise Company,NYSE,,listing
+a7f3b7c2d5e4186f,2024-10-01,Heartland Community Health Center,United States of America,Exploitive,exploitive_sample,org,community health,CYH,"Community Health Systems, Inc.",NYSE,,listing
+af6a9b02bf1d8c74,2024-02-03,Cooper Aerobics,United States of America,Exploitive,exploitive_sample,org,cooper,COO,"The Cooper Companies, Inc.",Nasdaq,,listing
+b0ce296463b0d503,2024-03-04,American Express merchant processor,United States of America,Exploitive,exploitive_sample,org,american express,AXP,American Express Company,NYSE,,listing
+b1aebcd10626063c,2024-02-24,Los Angeles Airport,United States of America,Exploitive,exploitive_sample,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+b69420d3bae99a45,2024-03-16,AT&T,United States of America,Exploitive,exploitive_sample,exact,at t,T,AT&T Inc.,NYSE,,listing
+bad05ac7f852dafa,2024-06-04,Victorian Freight Specialists,Australia,Exploitive,exploitive_sample,org,freight,FRGT,"Freight Technologies, Inc.",Nasdaq,,listing
+bb5c1eb26f219b08,2024-02-22,U-Haul,United States of America,Exploitive,exploitive_sample,exact,u haul,UHAL,U-Haul Holding Company,NYSE,,listing
+bb5c1eb26f219b08,2024-02-22,U-Haul,United States of America,Exploitive,exploitive_sample,exact,u haul,UHAL.B,U-Haul Holding Company,NYSE,,listing
+bedcfd2c03056d9d,2024-10-16,Johnson & Johnson,United States of America,Exploitive,exploitive_sample,exact,johnson johnson,JNJ,Johnson & Johnson,NYSE,,listing
+c09f478e2c30207a,2024-02-19,Los Angeles County Department of Health Services,United States of America,Exploitive,exploitive_sample,alias_org,los angeles,VIRT,Virtu Financial,Nasdaq,Los Angeles,wikidata
+c2a14fd4ef53e8d7,2024-01-22,Bangkok Industrial Gas Company Limited,Thailand,Exploitive,exploitive_sample,org,industrial,GIC,Global Industrial Company,NYSE,,listing
+c30d251cb636927a,2024-08-21,DICK'S Sporting Goods,United States of America,Exploitive,exploitive_sample,exact,dicks sporting goods,DKS,Dick's Sporting Goods Inc,NYSE,,listing
+c5a9d99aee21fce5,2024-05-29,Presbyterian Healthcare Services,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+c7r3o9w5n1m2t4g6,2024-12-20,Crown Mortgage Company,United States of America,Exploitive,exploitive_sample,org,crown,CCK,"Crown Holdings, Inc.",NYSE,,listing
+c91e2a7f4b6d3e8a,2024-12-01,Coinbase users,Undetermined,Exploitive,exploitive_sample,org,coinbase,COIN,"Coinbase Global, Inc.",Nasdaq,,listing
+cdb106675d828da3,2024-05-15,Amazon,United States of America,Exploitive,exploitive_sample,alias_exact,amazon,AMZN,Amazon,Nasdaq,Amazon Technologies,wikidata
+cf372899de8e4813,2024-10-25,The Superior Court of California for the County of San Joaquin,United States of America,Exploitive,exploitive_sample,org,superior,SGC,"Superior Group of Companies, Inc.",Nasdaq,,listing
+d1b3a9471f0c4e5b,2024-05-14,The Cooper Health System,United States of America,Exploitive,exploitive_sample,org,cooper,COO,"The Cooper Companies, Inc.",Nasdaq,,listing
+d68c42508302df68,2024-07-12,AT&T,United States of America,Exploitive,exploitive_sample,exact,at t,T,AT&T Inc.,NYSE,,listing
+dac6694be961934b,2024-06-10,QuoteWizard,United States of America,Exploitive,exploitive_sample,desc,data storage,DTST,Data Storage Corporation,Nasdaq,,listing
+dbn1f2a3b4c5d6e7,2024-01-10,Trinity Petroleum Management,United States of America,Exploitive,exploitive_sample,org,trinity,TRN,"Trinity Industries, Inc.",NYSE,,listing
+e1cnnpd3epn5lfrs,2024-06-03,Gemini,United States of America,Exploitive,exploitive_sample,prefix,gemini space station,GEMI,"Gemini Space Station, Inc.",Nasdaq,,listing
+e5d4b9a1f8c7d6e3,2024-12-12,"Kelly & Associates Insurance Group, Inc.",United States of America,Exploitive,exploitive_sample,org,kelly,KELYA,"Kelly Services, Inc.",Nasdaq,,listing
+e5d4b9a1f8c7d6e3,2024-12-12,"Kelly & Associates Insurance Group, Inc.",United States of America,Exploitive,exploitive_sample,org,kelly,KELYB,"Kelly Services, Inc.",Nasdaq,,listing
+ea2be95a4465a2ff,2024-09-30,Rackspace,United States of America,Exploitive,exploitive_sample,exact,rackspace,RXT,"Rackspace Technology, Inc.",Nasdaq,,listing
+f3b7h9c7a5e40268,2024-09-29,Dove Healthcare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+f56c2a3ee5f40e97,2024-06-05,Advance Auto Parts,United States of America,Exploitive,exploitive_sample,exact,advance auto parts,AAP,Advance Auto Parts Inc.,NYSE,,listing
+f6a9b2d3e8h1k4m7,2024-12-07,WK Kellogg Company,United States of America,Exploitive,exploitive_sample,alias_exact,wk kellogg,KLG,WK Kellogg Co,NYSE,hist 2023-10-02~2025-09-26,wikidata_hist
+fa52686a9e765d85,2024-10-09,Sonoma County Superior Court,United States of America,Exploitive,exploitive_sample,org,superior,SGC,"Superior Group of Companies, Inc.",Nasdaq,,listing
+fbf89606dc49fdb5,2024-03-07,Gryphon Healthcare,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+ff7aac44b128b05e,2024-02-04,State Street,United States of America,Exploitive,exploitive_sample,exact,state street,STT,State Street Corporation,NYSE,,listing
+h2c8h6s4t9x1m3v5,2024-12-04,Hamilton County Healthcare System,United States of America,Exploitive,exploitive_sample,org,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+h4k3f9g0j2l1m8n5,2024-12-01,Check Point Software Technologies,Israel,Exploitive,exploitive_sample,exact,check point software,CHKP,Check Point Software Technologies Ltd.,Nasdaq,,listing
+hj6ybqe5niign7ol,2024-07-31,ADT,United States of America,Exploitive,exploitive_sample,exact,adt,ADT,ADT Inc.,NYSE,,listing
+j22a1lsjkfe9ldc2,2024-08-01,Sable International,United Kingdom of Great Britain and Northern Ireland,Exploitive,exploitive_sample,prefix,sable offshore,SOC,Sable Offshore Corp.,NYSE,,listing
+j4m8v2c9p1x7r5k3,2024-12-24,iHeartMedia,United States of America,Exploitive,exploitive_sample,exact,iheartmedia,IHRT,"iHeartMedia, Inc.",Nasdaq,,listing
+m3e8a5s9i4l7b1k2,2024-03-18,Medical Express Ambulance Service,United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+n9t5a1r8m2b4x3v6,2024-07-15,The Alcohol & Drug Testing Service (TADTS),United States of America,Exploitive,exploitive_sample,org,service,SCI,Service Corporation International,NYSE,,listing
+pre94nxdm2kewqoz,2024-12-04,Express Services,United States of America,Exploitive,exploitive_sample,alias_exact,express,AXP,American Express,NYSE,Express (Shanghai),wikidata
+pre94nxdm2kewqoz,2024-12-04,Express Services,United States of America,Exploitive,exploitive_sample,alias_exact,express,EXPR,Express,NYSE,hist ~,wikidata_hist
+q1m7x4v9c2t8r5k0,2024-09-15,Broadcom Inc,United States of America,Exploitive,exploitive_sample,exact,broadcom,AVGO,Broadcom Inc.,Nasdaq,,listing
+q3v7c1m9x5t2r8k4,2024-12-01,At least one undisclosed government or financial organization,Undetermined,Exploitive,exploitive_sample,org,financial,BVFL,"BV Financial, Inc.",Nasdaq,,listing
+s3n1r4c5t6z7n8i9,2024-03-11,"Senior Citizens, Inc.",United States of America,Exploitive,exploitive_sample,org,citizens,CIA,"Citizens, Inc.",NYSE,,listing
+t9h4m2k8v5q1r7sd,2024-10-07,Healthcare Services Group Inc. (HSGI),United States of America,Exploitive,exploitive_sample,exact,healthcare,HCSG,"Healthcare Services Group, Inc.",Nasdaq,,listing
+t9h4m2k8v5q1r7sd,2024-10-07,Healthcare Services Group Inc. (HSGI),United States of America,Exploitive,exploitive_sample,prefix,healthcare realty trust,HR,Healthcare Realty Trust Incorporated,NYSE,,listing
+tx1y4e73dp9v248j,2024-03-01,Life360,United States of America,Exploitive,exploitive_sample,exact,life360,LIF,"Life360, Inc.",Nasdaq,,listing
+uyq4ac78ji44aa6k,2024-11-17,Ford Motor Company,United States of America,Exploitive,exploitive_sample,exact,ford motor,F,Ford Motor Company,NYSE,,listing
+v3t7rzfxd7h2cokx,2024-08-07,Nexera,Undetermined,Exploitive,exploitive_sample,exact,nexera,NEXR,Nexera Technologies Ltd,Nasdaq,,listing
+v5f2z8q1m3c7n9k0,2024-02-01,Telecommunications organizations in Southeast Asia,Undetermined,Exploitive,exploitive_sample,desc,palo alto networks,PANW,"Palo Alto Networks, Inc.",Nasdaq,,listing
+v9r3c2m1t8p7a6n5,2024-06-23,Bitcoin Depot,United States of America,Exploitive,exploitive_sample,alias_exact,bitcoin depot,BTM,Bitcoin Depot Inc.,,Bitcoin Depot,main_review
+w4y6g21drxuq37q4,2024-12-31,Fondo Genesis (MetLife),Ecuador,Exploitive,exploitive_sample,exact,metlife,MET,"MetLife, Inc.",NYSE,,listing
+w4y6g21drxuq37q4,2024-12-31,Fondo Genesis (MetLife),Ecuador,Exploitive,exploitive_sample,exact,metlife,MET$E,"MetLife, Inc.",NYSE,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central bancompany,CBC,"Central Bancompany, Inc.",Nasdaq,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central eastern europe fund,CEE,"The Central and Eastern Europe Fund, Inc. (The)",NYSE,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central garden pet,CENT,Central Garden & Pet Company,Nasdaq,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central garden pet,CENTA,Central Garden & Pet Company,Nasdaq,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central puerto,CEPU,Central Puerto S.A.,NYSE,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central securities,CET,Central Securities Corporation,NYSE American,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central plains bancshares,CPBI,"Central Plains Bancshares, Inc.",Nasdaq,,listing
+w5litt72aj0uum0j,2024-11-20,Central Group,Thailand,Exploitive,exploitive_sample,prefix,central pacific financial new,CPF,Central Pacific Financial Corp New,NYSE,,listing
+w8s8pn69qqpzmwqm,2024-11-13,LKQ Corporation,Canada,Exploitive,exploitive_sample,exact,lkq,LKQ,LKQ Corporation,Nasdaq,,listing

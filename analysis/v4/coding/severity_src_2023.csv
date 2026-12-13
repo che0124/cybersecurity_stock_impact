@@ -1,0 +1,66 @@
+﻿source_slug,core_halt_src,downtime_src,src_url,src_note
+008029ce7244ad4b,N,unknown,https://community.extremenetworks.com/t5/general-announcements/general-announcement-regarding-moveit-security-breach/ba-p/96050,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+049345fe966a9653,U,unknown,https://databreaches.net/if-at-first-you-dont-succeed-screw-it-up-again/,BlackCat claim only; no company statement on operations
+13ff1fc22c92e78b,U,unknown,https://cybernews.com/news/tyson-foods-cyberattack-claims/,Snatch listing; no company statement on operations
+16cb8105ce19294b,N,unknown,https://www.jdsupra.com/legalnews/data-breach-at-tri-counties-bank-7263725/,data breach notice after malware; data only
+175ad6b74477e179,Y,unknown,https://www.sec.gov/Archives/edgar/data/1206264/000120626423000158/tpx-20230723.htm,8-K: shutting down some IT systems temporarily interrupted the Company's operations; resumed by 07-31 filing
+1cc28ddf5e4c9190,Y,unknown,https://www.thelocal.com/20230323/cyberattack-disrupts-spanish-medicine-distribution,"website, billing and ordering shut down; deliveries to pharmacies delayed or prevented"
+2ab63cbd7e95ce85,Y,le1d,https://www.pcgamer.com/diablo-4-and-other-battlenet-games-are-back-online-after-brutal-weekend-ddos-attack,Battle.net DDoS made Diablo IV and other games unplayable for hours; attack ended same day
+2f6eacbc75e36a65,Y,gt7d,https://www.bleepingcomputer.com/news/security/mgm-resorts-shuts-down-it-systems-after-cyberattack/,"website, reservations, slot machines, ATMs down; systems restored about 09-20"
+2fb965525de99e29,N,unknown,https://cyberscoop.com/siegedsec-hack-transition-bans-satellite-systems/,"SiegedSec claim; Xona CTO: only monitoring services affected, ITC Global portal accounts deleted"
+3011ac074d180fa9,U,unknown,https://abc10.com/article/news/local/california/try-counties-bank-networks-down/103-db91f9ad-1c6a-47b7-b2c9-aa145b108e1e,bank networks down; which customer services halted not stated
+3258641c64c02739,N,unknown,https://www.corebridgefinancial.com/vendor-incident,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+33afc655a78c2d61,N,unknown,https://techcrunch.com/2023/06/15/moveit-clop-mass-hacks-banks-universities/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+367d13afbcc36baf,N,unknown,https://www.vice.com/en/article/qjvd9q/ransomware-group-claims-hack-of-amazons-ring,"Ring denied ransomware event, pointed to third-party vendor; no service impact"
+3a9bd997dfac9718,U,unknown,https://databreaches.net/2023/01/21/blackcat-adds-nextgen-to-its-leak-site-but-where-did-it-go,responding to cyberattack; operations impact not stated
+3af30175e5397677,U,unknown,https://www.sec.gov/Archives/edgar/data/106040/000119312523088802/d453102d8k.htm,8-K: disruption to parts of business operations; My Cloud consumer service down; core sales not stated
+3d0ca4383a0e7413,U,unknown,https://cybernews.com/news/spotify-is-down/,outage reports with DDoS claim; scope and duration not confirmed
+3d922f167e60b031,N,unknown,https://thecyberexpress.com/anonymous-sudan-claims-wells-fargo-data-breach/,website DDoS claim only
+3dd7baac520224c2,N,unknown,https://cyberscoop.com/siegedsec-hack-transition-bans-satellite-systems/,"SiegedSec claim; Xona CTO: only monitoring services affected, ITC Global portal accounts deleted"
+3f949166af9eb90c,N,unknown,https://www.techtarget.com/cybersecurity/news/366552134/Caesars-Entertainment-breached-in-social-engineering-attack,"8-K: data theft, ransom paid; customer-facing operations not significantly disrupted"
+518421949102cddc,U,unknown,https://techcrunch.com/2023/09/06/ransomware-gang-claims-credit-for-sabre-data-breach/,investigating leak-site claim; operations not stated
+5352fc84632d7ab9,N,unknown,https://www.reuters.com/technology/indias-infosys-says-us-unit-hit-by-cyber-security-event-2023-11-03/,exchange filing: non-availability of certain applications and systems at IMS (partial)
+572460d9dad68e0b,U,unknown,https://www.bleepingcomputer.com/news/microsoft/outlookcom-hit-by-outages-as-hacktivists-claim-ddos-attacks/,repeated Outlook.com outages; Microsoft later confirmed temporary impact on some services
+583aacfa27e38b74,N,unknown,https://www.reuters.com/business/aerospace-defense/boeing-assessing-lockbit-hacking-gang-threat-sensitive-data-leak-2023-10-27/,Boeing: incident affects elements of parts and distribution business; flight safety unaffected
+5f6c1df4651a46d8,N,unknown,https://www.theregister.com/2023/10/06/cdw_lockbit_negotiations/,CDW: isolated to a few servers supporting Sirius Federal
+6241960a22e2a3d0,Y,2to7d,https://www.bleepingcomputer.com/news/security/ukraines-largest-mobile-carrier-kyivstar-down-following-cyberattack/,mobile and internet service down for 25M subscribers; restoration within days
+6bee311ad5dde262,Y,2to7d,https://www.sec.gov/Archives/edgar/data/0000933136/000093313623000103/nsm-20231102.htm,"8-K/A (11-09): systems inaccessible Nov 1-4, customers unable to make payments"
+73732dd839ed2d8d,N,unknown,https://www.jdsupra.com/legalnews/bristol-myers-squibb-informs-employees-7692011/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+74f627d4fffb6555,N,unknown,https://www.reuters.com/technology/siemens-energy-no-critical-data-was-compromised-after-moveit-data-breach-2023-06-27/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+76e77b34f1d72958,N,unknown,https://www.bleepingcomputer.com/news/security/multinational-tech-firm-abb-hit-by-black-basta-ransomware-attack/,"ABB 05-12: vast majority of systems and factories up and running, serving customers"
+77cf2115a9139d4c,N,unknown,https://www.databreachtoday.com/count-organizations-affected-by-moveit-attacks-passes-515-a-22665,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+78471e416dfb54e3,N,unknown,https://cybernews.com/news/procter-gamble-goanywhere-bug-breach-clop/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+7870d2cb665daa1b,N,unknown,https://www.databreaches.net/coca-cola-femsa-victim-of-ransomware-attack-and-data-leak/,data leak claim; data only
+7ba643182bebf41e,N,unknown,https://www.jpost.com/breaking-news/article-736351,website DDoS only
+83278e66a914762d,N,unknown,https://www.sec.gov/Archives/edgar/data/1808834/000119312523239623/d494408d8k.htm,8-K: no major operational impact to any of Progressive Leasing's services
+85e2605428e8c4f7,N,unknown,https://techcrunch.com/2023/06/15/moveit-clop-mass-hacks-banks-universities/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+9c4da77aa07191cd,U,unknown,https://www.sec.gov/Archives/edgar/data/18926/,ransomware degraded services for some enterprise customers; extent unclear
+9e78197211c8e363,Y,unknown,https://www.sec.gov/Archives/edgar/data/1331875/000133187523000064/fnf-20231119.htm,"8-K: incident disrupted title insurance, escrow, title and mortgage transaction services"
+aaece684c87e89d1,U,unknown,https://databreaches.net/2023/02/12/b-files-leaked,Daixin leak; operations not stated
+ab4c95c441148540,U,unknown,https://www.bleepingcomputer.com/news/security/scansource-says-ransomware-attack-behind-multi-day-outages/,"press release: some systems, operations and portals impacted; possible delays in NA/Brazil"
+ac54d2aed30c0924,N,unknown,https://www.bleepingcomputer.com/news/technology/cloudflare-website-downed-by-ddos-attack-claimed-by-anonymous-sudan/,Cloudflare website downed by DDoS; customer services not affected
+add43e888d746788,Y,gt7d,https://www.sec.gov/Archives/edgar/data/1000228/000119312523261152/d559192d8k.htm,"8-K: systems taken offline, distribution operations disrupted; still restoring at 10-24 update"
+af9776b9980fa616,N,unknown,https://cyberscoop.com/siegedsec-hack-transition-bans-satellite-systems/,"SiegedSec claim; Xona CTO: only monitoring services affected, ITC Global portal accounts deleted"
+b342457c15efcfb1,Y,unknown,https://cybernews.com/news/uks-newsquest-media-group-disrupted-by-cyberattack/,"journalists unable to file stories, website outages at local outlets"
+b500bd7d5ce4619d,U,unknown,https://securityaffairs.com/154319/data-breach/toyota-financial-services-medusa-ransomware.html,took certain systems offline; operations impact not stated
+ba0b0d21cb7af994,N,unknown,https://techcrunch.com/2023/06/16/us-confirms-federal-agencies-hit-by-moveit-breach-as-hackers-list-more-victims/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+ba0b7920c49ea65b,N,unknown,https://www.securityweek.com/siemens-energy-schneider-electric-targeted-by-ransomware-group-in-moveit-attack/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+bb31c204b71ab730,N,unknown,https://knowledge.informatica.com/s/article/Informatica-statement-on-Progress-Software-s-MOVEit-Vulnerability-CVE-2023-34362-the-MOVEit-Vulnerability,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+bb3ca7e355a74e24,N,unknown,https://therecord.media/kraft-heinz-reviewing-claims-of-cyberattack-operating-normally,"Kraft Heinz: systems operating normally, no evidence of attack"
+be16ca2ba08eb39f,N,unknown,https://cyberscoop.com/siegedsec-hack-transition-bans-satellite-systems/,"SiegedSec claim; Xona CTO: only monitoring services affected, ITC Global portal accounts deleted"
+be394866a9788ad3,Y,2to7d,https://www.drbicuspid.com/dental-practice/legal-issues/article/15658977/same-cybergang-strikes-schein-again-affecting-some-ecommerce-sites,"e-commerce platform unavailable 11-22, US site restored 11-27 (six days); orders by alternate means"
+c1a2de509931f34d,N,unknown,https://www.medtechdive.com/news/livanova-warns-it-systems-disrupted-cybersecurity-incident/700657/,8-K: disrupted isolated portions of IT systems
+c27cabdbad9f5fba,U,unknown,https://cybernews.com/news/deutsche-bank-data-offered-up-on-dark-web/,dark-web offer of allegedly stolen files; no statement
+cd81fbdac0dae724,U,unknown,https://www.jdsupra.com/legalnews/gates-corporation-experiences-5820888/,data breach notice after ransomware; operations not stated
+d6ce96cd34bc20e7,N,unknown,https://cyber.vumetric.com/security-news/2023/02/10/a10-networks-confirms-data-breach-after-play-ransomware-attack,"8-K: access for a few hours, no impact on products or operations"
+dd900d1da92c435b,N,unknown,https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/evotec-se-provides-update-on-cyber-attack-748267,"04-10 update: business continuity upheld at all sites; systems disconnected, possible delays (Q2 losses outside window)"
+e02ef9a26b95bda4,N,unknown,https://cybernews.com/news/telos-confirms-data-breach-moveit/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+e04c49f6e25028a2,N,unknown,https://www.jdsupra.com/legalnews/bright-horizons-notifies-current-and-7006622/,employee files stolen; data only
+e1f882689130dbc9,N,unknown,https://www.pcgamer.com/roblox-data-leak-sees-4000-developer-profiles-including-identifying-information-made-public/,attendee data leaked; data only
+e25ee55efe289956,N,unknown,https://www.kitco.com/news/off-the-wire/2023-03-23/personal-data-rio-tintos-aussie-staff-may-have-been-hacked-memo,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+e964da358e2e5662,U,unknown,https://www.sec.gov/Archives/edgar/data/833444/000083344423000036/jci-20230927.htm,8-K: disruptions to parts of business operations; workarounds to continue serving customers
+eaeb0ed9634e79d7,N,unknown,https://www.securityweek.com/siemens-energy-schneider-electric-targeted-by-ransomware-group-in-moveit-attack/,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+fa2996123e223706,Y,2to7d,https://www.sec.gov/Archives/edgar/data/920371/000092037123000173/ssd-20231019.htm,8-K 10-19: wide scale disruption of business operations for approximately three days
+fa79c150aac3cf77,N,unknown,https://www.securityweek.com/xerox-confirms-data-breach-at-us-subsidiary-following-ransomware-attack/,"XBS: incident detected and contained, limited personal data"
+fb60041911741a09,N,unknown,https://www.honeywell.com/us/en/news/press-releases/2023/06/progressmoveitstatement,MOVEit/GoAnywhere file-transfer data theft; no operations affected
+fec287faae657259,Y,le1d,https://www.yum.com/wps/portal/yumbrands/Yumbrands/news/company-stories/Yum+Brands+January+18+2023+Statement,about 300 UK restaurants closed for one day

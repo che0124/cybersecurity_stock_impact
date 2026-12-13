@@ -1,0 +1,55 @@
+﻿source_slug,core_halt_src,downtime_src,src_url,src_note
+038af1ca0470f7d4,U,unknown,https://www.bleepingcomputer.com/news/security/intels-habana-labs-hacked-by-pay2key-ransomware-data-stolen/,leak-site or actor claim only; no company statement on operations
+09298b001dda197a,U,unknown,https://www.bleepingcomputer.com/news/security/steelcase-furniture-giant-hit-by-ryuk-ransomware-attack/,systems shut down after Ryuk; production impact not verified
+0e1ce57217b63cf5,N,unknown,https://www.bleepingcomputer.com/news/security/uhs-hospitals-hit-by-reported-country-wide-ryuk-ransomware-attack/,IT network offline across facilities; patient care continued with backup and offline processes
+17143b7e0528ff1f,N,unknown,https://www.zdnet.com/article/ryuk-ransomware-hits-fortune-500-company-emcor/,some IT systems taken down; partial IT
+1a1c575555ca32cd,N,unknown,https://www.zdnet.com/article/twitter-accounts-of-elon-musk-bill-gates-and-others-hijacked-to-promote-crypto-scam/,account takeover via internal tools; verified accounts briefly restricted; platform ran
+1b8525e2db3d5c41,U,unknown,https://www.bleepingcomputer.com/news/security/business-giant-xerox-allegedly-suffers-maze-ransomware-attack/,leak-site or actor claim only; no company statement on operations
+205b5fe917449443,U,unknown,https://www.zdnet.com/article/ddos-extortionists-target-nzx-moneygram-braintree-and-other-financial-services/,DDoS extortion report; company impact not stated
+24dcbe3a946e04ec,U,unknown,https://www.bleepingcomputer.com/news/security/home-appliance-giant-whirlpool-hit-in-nefilim-ransomware-attack/,leak-site or actor claim only; no company statement on operations
+25768ea964b708dd,U,unknown,"https://www.calcalistech.com/ctech/articles/0,7340,L-3833070,00.html",Calcalist: ransom paid; company neither confirmed nor denied
+263646b3a5b7735e,N,unknown,https://www.databreachtoday.com/bec-scam-costs-trading-firm-virtu-financial-69-million-a-14804,BEC fraud loss; operations unaffected
+2813534ddfcf85ac,U,unknown,https://www.infosecurity-magazine.com/news/americold-operations-downed-by/,attack confirmed or reported; extent of operations impact not stated or not verified
+33d158f683731cb5,N,unknown,https://threatpost.com/spotify-wrapped-2020-rollout-pop-star-hacks/161811/,artist profile pages defaced; service ran
+4055a5f050d4e7c0,U,unknown,https://www.bleepingcomputer.com/news/security/business-services-giant-conduent-hit-by-maze-ransomware/,Maze claim; Conduent: interruption to some systems; extent unclear
+40801a01c7feefa7,U,unknown,https://www.databreaches.net/arthur-j-gallagher-targeted-in-ransomware-attack/,8-K: systems taken offline as precaution; business impact not stated
+45421bad3fc610df,U,unknown,https://www.databreaches.net/leading-u-s-laser-developer-ipg-photonics-hit-with-ransomware/,attack confirmed or reported; extent of operations impact not stated or not verified
+4858180fd9096e21,U,unknown,https://www.bleepingcomputer.com/news/security/seachange-video-platform-allegedly-hit-by-sodinokibi-ransomware/,leak-site or actor claim only; no company statement on operations
+4c06a188015d3751,N,unknown,https://www.databreaches.net/amphastar-pharmaceuticals-discovers-that-threat-actors-had-exfiltrated-employee-data-in-may-ransomware-attack/,data exfiltration notice; data only
+5fb7628d5686da27,U,unknown,https://www.bleepingcomputer.com/news/security/canon-hit-by-maze-ransomware-attack-10tb-data-allegedly-stolen/,Maze claim; internal memo confirms; cloud and email outages; extent unclear
+61bb100cfa3059a5,N,unknown,https://www.darkreading.com/attacks-breaches/huge-ddos-attack-launched-against-cloudflare-in-late-june/d/d-id/1338323,Cloudflare blog: attack mitigated automatically
+637732ede666486d,N,unknown,https://www.bleepingcomputer.com/news/security/maze-ransomware-fails-to-encrypt-pitney-bowes-steals-files/,attack detected before encryption; some files stolen
+64306c33e5670568,U,unknown,https://www.sec.gov/ix?doc=/Archives/edgar/data/891014/000089101420000047/form8k_102620.htm,8-K: ransomware disclosed; extent of operations impact not verified
+6604610efb22d04c,U,unknown,https://www.zdnet.com/article/company-that-runs-us-illegal-immigration-detention-centers-discloses-ransomware-attack/,ransomware disclosed in filing; operations not stated
+660595497f9e2763,N,unknown,https://krebsonsecurity.com/2020/03/phish-of-godaddy-employee-jeopardized-escrow-com-among-others/,customer domain records hijacked; registrar operations continued
+6f4510b8d1162922,U,unknown,https://medium.com/@beenuarora/marriott-international-hotel-chain-hit-by-cyber-attack-908a4ae83c60,leak-site or actor claim only; no company statement on operations
+6f929c37777c4eef,U,unknown,https://www.bleepingcomputer.com/news/security/citrix-confirms-ongoing-ddos-attack-impacting-netscaler-adcs/,DDoS amplification degrading some customers' ADC; partial
+73b9b88d42a20752,N,unknown,https://securityboulevard.com/2020/11/the-multi-million-pound-manchester-united-hack/,"club statement: critical systems secure, matchday continued"
+7e4f3a662f85bde1,U,unknown,https://securityaffairs.co/wordpress/98614/cyber-crime/nrc-health-ransomware.html,attack confirmed or reported; extent of operations impact not stated or not verified
+836979c797110170,U,unknown,https://krebsonsecurity.com/2020/05/ransomware-hit-atm-giant-diebold-nixdorf/,Krebs: corporate network hit; some customer services disrupted; partial
+83d27cfc91488459,U,unknown,https://www.thescottishsun.co.uk/news/5385146/newspaper-independence-china-cyber-attack/,DDoS on newspaper; scope not stated
+852e90111f49b295,U,unknown,https://www.bleepingcomputer.com/news/security/orange-confirms-ransomware-attack-exposing-business-customers-data/,Orange confirms attack on business services unit; customer data exposed; operations not stated
+89243f6e385cbeb8,U,unknown,https://www.hackread.com/ea-sports-down-gaming-giant-hit-by-ddos-attacks/,DDoS causing game lag; extent unclear
+8d551993c484abae,U,unknown,https://www.hackread.com/blizzard-ddos-attack-ea-sports-lagging-issue/,DDoS causing game server issues; extent unclear
+8d61cb7cd910e836,U,unknown,https://www.bleepingcomputer.com/news/security/leading-toy-maker-mattel-hit-by-ransomware/,10-Q: some business functions temporarily impacted; partial
+8ed55ffa09379235,U,unknown,https://www.bleepingcomputer.com/news/security/it-services-giant-cognizant-suffers-maze-ransomware-cyber-attack/,Cognizant: service disruption for some clients; partial
+928149e3a8248ae8,U,unknown,https://www.databreaches.net/oil-and-gas-hackers-chase-bigger-pandemic-paydays/,leak-site or actor claim only; no company statement on operations
+96b6d5c32d066d7f,U,unknown,https://www.zdnet.com/article/ddos-extortionists-target-nzx-moneygram-braintree-and-other-financial-services/,DDoS extortion report; company impact not stated
+9e18cebb857315b2,N,unknown,https://www.bleepingcomputer.com/news/security/chipmaker-maxlinear-reports-data-breach-after-maze-ransomware-attack/,breach notice: some systems encrypted; partial IT
+9f5d0730f219b650,U,unknown,https://www.zdnet.com/article/ransomware-gang-demands-7-5-million-from-argentinian-isp/,internal network infected; customer service impact not verified
+a50e9b4eb4f128ae,N,unknown,https://www.bleepingcomputer.com/news/security/equinix-data-center-giant-hit-by-netwalker-ransomware-45m-ransom/,Equinix: data centers and service offerings remain fully operational
+a6c7496f8aee3904,U,unknown,https://krebsonsecurity.com/2020/08/medical-debt-collection-firm-r1-rcm-hit-in-ransomware-attack/,attack confirmed or reported; extent of operations impact not stated or not verified
+a8574193c3fedfe6,U,unknown,https://www.bleepingcomputer.com/news/security/healthcare-giant-magellan-health-hit-by-ransomware-attack/,notification letters on data theft; operations not stated
+a8fc02f9e0ab9a92,U,unknown,https://www.bleepingcomputer.com/news/security/worlds-largest-cruise-line-operator-carnival-hit-by-ransomware/,8-K: portion of one brand's IT systems encrypted; operations not stated
+a98b7e5f4cf15676,U,unknown,https://www.databreaches.net/aida-cruise-ships-under-cyber-attack/,IT on ships and shore affected; some cruises cancelled; partial
+b3a37e4128b17b43,N,unknown,https://www.databreaches.net/government-software-provider-tyler-technologies-appears-to-have-been-hit-by-ransomexx-ransomware-report/,Tyler: internal network and phones affected; client-hosted systems not affected
+b7961fd01b5d77ef,N,unknown,https://www.theregister.com/2020/07/17/blackbaud_paid_ransomware/,Blackbaud: encryption prevented; copy of data removed; data only
+b94ce6d71e5292d7,U,unknown,https://www.bleepingcomputer.com/news/security/trucking-giant-forward-air-hit-by-new-hades-ransomware-gang/,"systems taken offline, shipment delays reported; extent unclear"
+ba07a216101766dd,Y,unknown,https://www.bleepingcomputer.com/news/security/honda-investigates-possible-ransomware-attack-networks-impacted/,customer and financial services disrupted; production halted at several plants
+bccdc624c47d0cea,U,unknown,https://www.databreaches.net/another-covid-19-research-firm-targeted-by-ransomware-attack/,attack confirmed or reported; extent of operations impact not stated or not verified
+c92e360da2d0f360,Y,2to7d,https://www.bleepingcomputer.com/news/security/garmin-outage-caused-by-confirmed-wastedlocker-ransomware-attack/,"Connect, flyGarmin, call centers and production down from 07-23; restoration began 07-27"
+d191dc508cd5c23c,U,unknown,https://www.bleepingcomputer.com/news/security/cisco-engineer-resigns-then-nukes-16k-webex-accounts-456-vms/,DOJ: former engineer deleted Webex Teams VMs in 2018; outage for 16k accounts
+d396cba7077c3491,U,unknown,https://www.zdnet.com/article/hackers-leak-data-from-embraer-worlds-third-largest-airplane-maker/,"Embraer: some systems isolated, operating in contingency mode; partial"
+dc5dc6b60ba20c52,U,unknown,https://techcrunch.com/2020/03/26/chubb-insurance-breach-ransomware/,Chubb investigating Maze claim; operations not stated
+e0633e08ce66a68d,U,unknown,https://www.bleepingcomputer.com/news/security/darkside-ransomware-hits-north-american-real-estate-developer/,leak-site or actor claim only; no company statement on operations
+f36d552be7cc4964,U,unknown,https://www.databreaches.net/voxx-international-notifies-employees-and-dependents-enrolled-in-their-health-plan-of-ransomware-attack/,health plan notice of ransomware; operations not stated
