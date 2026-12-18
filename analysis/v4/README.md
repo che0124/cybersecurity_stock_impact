@@ -1,5 +1,7 @@
 # analysis/v4：延伸研究期間（2021-04-16～2024）
 
+目前的[合併主報告](../../output/report.md)沿用原始 RQ1 與三類 RQ2。在專案根目錄執行 `python analyze.py` 可透過 [pooled_rq.py](pooled_rq.py) 重建。以下保留當時 v4 的獨立研究設計與資料建置紀錄。文中「新期間」指延伸抽樣來源，實際事件日可能跨年。
+
 延伸 main 與 [`../v3`](../v3/README.md)：加入 2021-04-16～2024 年的新事件，作為 v3 探索結果的獨立檢驗。檢驗的問題是：營運影響事件，以及發行人本身核心停擺的事件，CAR 是否比 Exploitive 更負？
 
 - 報告：[`report_v4.md`](report_v4.md)；數字來源：[`output/summary_v4.md`](output/summary_v4.md)

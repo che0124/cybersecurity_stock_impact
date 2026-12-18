@@ -28,7 +28,7 @@ PY="C:/Users/alanchang/AppData/Local/Python/pythoncore-3.14-64/python.exe"
 
 | 檔案 | 說明 | SHA-256 |
 |---|---|---|
-| `data/events.csv`（main） | 192 筆事件 | `da1ce0b1e97c802d1d8aabee047933e3c708b438ea6a6d524ed5faa54a50d2e3` |
+| `data/raw/events.csv`（main） | 192 筆事件 | `da1ce0b1e97c802d1d8aabee047933e3c708b438ea6a6d524ed5faa54a50d2e3` |
 | `data/prices.csv`（main） | 行情 | `9f5a300d03fa8967c3cae45033092efd9583e1532104710de56f3c93a8bad41e` |
 | `inputs/audited_events.csv` | 前一輪查核包原件：`operations_first`、查核日期。來源見 [`inputs/SOURCE.md`](inputs/SOURCE.md) | `439354b4047ae578c85a9e8aaef17a5d8172f93e2882d5c91dff8d8c60c4f38b` |
 | `coding/severity_coded.csv` | 嚴重度編碼，已凍結，程式會檢查雜湊 | `2e8fd1468f0f39269dbdf7173ac13a37c6db150cd292aa7405c9fb2ebfe0e997` |

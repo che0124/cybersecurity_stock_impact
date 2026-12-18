@@ -77,7 +77,7 @@ def main():
     L = ["# v4 摘要（由 make_summary_v4.py 產生，請勿手動編輯）", "",
          f"- 方法：{s['inputs']['method']}",
          f"- 輸入：merged_v4.csv `{s['inputs']['merged_sha256']}`；prices_v4.csv `{s['inputs']['prices_v4_sha256']}`；"
-         f"main data/events.csv `{s['inputs']['main_events_sha256']}`", ""]
+         f"main data/raw/events.csv `{s['inputs']['main_events_sha256']}`", ""]
     L += flow()
     sm = s["sample"]
     L += ["## 可估計樣本", "", "| 樣本 | n | Exploitive | Disruptive | Mixed |", "|---|---|---|---|---|"]

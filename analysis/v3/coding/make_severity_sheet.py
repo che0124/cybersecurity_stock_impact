@@ -17,7 +17,7 @@ FORBIDDEN = ("car", "return", "price", "close", "abnormal")
 
 
 def main():
-    events = [r for r in analyze.read_csv(analyze.DATA / "events.csv")
+    events = [r for r in analyze.read_csv(analyze.DATA / "raw/events.csv")
               if r["analysis_status"] in analyze.CAR_SAMPLE_ESTIMATION_MINIMUMS
               and r["event_type"] in {"Disruptive", "Mixed"}]
     umd = {}

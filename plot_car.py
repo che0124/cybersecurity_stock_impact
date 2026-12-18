@@ -22,7 +22,7 @@ NEGATIVE = "#a84939"
 POSITIVE = "#257284"
 MEAN = "#b06e18"
 GROUP_COLORS = ("#377d8c", "#8566a2", "#ad593d")
-OUTPUT = ROOT / "output"
+OUTPUT = ROOT / "output/charts"
 
 
 def values(events):
@@ -82,7 +82,7 @@ def plot_histogram(events):
         ax.set_ylabel("事件筆數")
         ax.axvline(np.mean(car), color=MEAN, linestyle="--", linewidth=1.8, zorder=4)
         ax.axvline(np.median(car), color=INK, linestyle=":", linewidth=2, zorder=4)
-    axes[0].text(0.035, 0.88, f"最低值 {extreme['symbol']}  {extreme[CAR]:.2f}%",
+    axes[0].text(0.65, 0.88, f"最低值 {extreme['symbol']}  {extreme[CAR]:.2f}%",
                  color=NEGATIVE, transform=axes[0].transAxes, fontsize=10)
     fig.legend(handles=[
         Line2D([], [], color=MEAN, linestyle="--", label=f"全樣本平均 {np.mean(car):.2f}%"),
@@ -151,20 +151,21 @@ def plot_timeline(events):
                    color=MUTED, s=25, label="其他或未分類", zorder=3)
     lowest = sorted(events, key=lambda row: row[CAR])[:3]
     for idx, row in enumerate(lowest):
-        offset, alignment = (8, "bottom") if idx == 0 else (-10, "top")
+        offset, alignment = (-10, "top") if idx != 2 else (8, "bottom")
         ax.annotate(f"{row['symbol']}  {row[CAR]:.2f}%", (date.fromisoformat(row["t0"]), row[CAR]),
-                    xytext=(-6, offset), textcoords="offset points", ha="right", va=alignment,
+                    xytext=(6 if idx == 2 else -6, offset), textcoords="offset points",
+                    ha="left" if idx == 2 else "right", va=alignment,
                     color=MUTED, fontsize=9)
     car_axis(ax, 10, vertical=True)
     ax.set_xlabel("事件交易日")
-    ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 4, 7, 10)))
+    ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 7)))
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y-%m"))
-    ax.margins(x=0.04, y=0.1)
+    ax.margins(x=0.04, y=0.19)
     fig.legend(loc="lower center", ncols=4, bbox_to_anchor=(0.5, 0.027), frameon=False)
     save(fig, "car-timeline.png")
 
 
-def main():
+def main(events=None):
     font_names = {font.name for font in font_manager.fontManager.ttflist}
     for family in ("Microsoft JhengHei", "Noto Sans CJK TC", "PingFang TC"):
         if family in font_names:
@@ -173,8 +174,9 @@ def main():
     else:
         raise SystemExit("Install a Traditional Chinese font such as Noto Sans CJK TC to render the charts.")
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK})
-    events, _, _, _ = load_analyzed_events()
-    OUTPUT.mkdir(exist_ok=True)
+    if events is None:
+        events, _, _, _ = load_analyzed_events()
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     plot_histogram(events)
 
     event_groups = [
@@ -189,10 +191,12 @@ def main():
         ("找到指定 8-K", [row for row in events if row["confound_status"] == "recorded_8k"], NEGATIVE),
     ]
     if all(rows for _, rows, _ in filing_groups):
-        plot_groups(events, filing_groups, "car-by-8k.png", "依同期 SEC 申報查核結果比較 CAR",
+        checked = [row for _, rows, _ in filing_groups for row in rows]
+        plot_groups(checked, filing_groups, "car-by-8k.png", "依同期 SEC 申報查核結果比較 CAR",
                     "限完成查核的事件｜在三日事件窗內尋找含指定項目的 8-K 或 8-K/A", left=0.21)
     plot_timeline(events)
 
 
 if __name__ == "__main__":
+    OUTPUT = ROOT / "output/original"
     main()

@@ -128,7 +128,7 @@ def main():
     from collections import Counter
 
     CACHE.mkdir(parents=True, exist_ok=True)
-    path = DATA / "events.csv"
+    path = DATA / "raw/events.csv"
     events = read_csv(path)
     days = sorted(row["date"] for row in read_csv(DATA / "prices.csv") if row["symbol"] == "SPY")
     agent = os.environ.get("SEC_USER_AGENT", "Academic Cyber Event Study")

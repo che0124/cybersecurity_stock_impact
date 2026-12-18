@@ -360,7 +360,7 @@ def run(output=OUTPUT):
     rq2a, rq2b = contrast(rows, is_op, is_exp, dummy="opimpact"), contrast(rows, is_y, is_n, dummy="Y")
     adj = holm([rq2a["welch_p_two_sided"], rq2b["welch_p_two_sided"]])
     summary = {
-        "inputs": {"head_events_sha256": hashlib.sha256((analyze.DATA / "events.csv").read_bytes()).hexdigest(),
+        "inputs": {"head_events_sha256": hashlib.sha256((analyze.DATA / "raw/events.csv").read_bytes()).hexdigest(),
                    "prices_sha256": hashlib.sha256((analyze.DATA / "prices.csv").read_bytes()).hexdigest(),
                    "audit_sha256": AUDIT_SHA, "severity_sha256": SEVERITY_SHA,
                    "method": "main analyze.load_analyzed_events(): SPY market model, CAR[-1,+1] pp"},

@@ -14,8 +14,9 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
-PREVIOUS_EXPORT = ROOT / "cyber_events_2026-11-13.csv"
-ORIGINAL_EXPORT = ROOT / "cyber_events_2026-12-02.csv"
+PREVIOUS_EXPORT = DATA / "raw/cyber_events_2026-11-13.csv"
+ORIGINAL_EXPORT = DATA / "raw/cyber_events_2026-12-02.csv"
+REPORT_TEMPLATE = ROOT / "docs/templates/report_template.md"
 REFERENCE_EVENT_TYPE = "Exploitive"
 MODELED_EVENT_TYPES = (REFERENCE_EVENT_TYPE, "Disruptive", "Mixed")
 INCLUDED_CAR_SAMPLE = "included_car_sample"
@@ -392,7 +393,7 @@ def append_exploration(report, events, checked):
 
 def load_analyzed_events():
     originals = study_original_records()
-    records = read_csv(DATA / "events.csv")
+    records = read_csv(DATA / "raw/events.csv")
     record_ids = {row["source_slug"] for row in records}
     if len(record_ids) != len(records):
         raise ValueError("The event file contains duplicate slugs")
@@ -604,12 +605,12 @@ def render_report(events, originals, review, day_index):
         lowest_mean = type_estimates[lowest_type][0]
         discussion_types = f"樣本中 {lowest_type} 組的平均 CAR 最低，為 {lowest_mean:.2f} 個百分點。{type_summary}"
     summary = f"{conclusion_average}{type_summary}公開時點、同期消息與估計精確度都會影響結果的解讀。"
-    return Template((ROOT / "report_template.md").read_text(encoding="utf-8")).substitute(
+    return Template(REPORT_TEMPLATE.read_text(encoding="utf-8")).substitute(
         event_count=len(events),
         symbol_count=len({row["symbol"] for row in events}),
         abstract_results=abstract_results + type_summary,
-        previous_source_file=PREVIOUS_EXPORT.name,
-        source_file=ORIGINAL_EXPORT.name,
+        previous_source_file=PREVIOUS_EXPORT.relative_to(ROOT).as_posix(),
+        source_file=ORIGINAL_EXPORT.relative_to(ROOT).as_posix(),
         original_count=f"{len(originals):,}",
         reported_dates=f"{min(reported_dates)} 至 {max(reported_dates)}" if reported_dates else "無可用日期",
         sample_flow="\n".join(flow),
@@ -631,11 +632,12 @@ def main(export_event_results=False):
     report = render_report(events, originals, review, day_index)
     output = ROOT / "output"
     output.mkdir(exist_ok=True)
-    (output / "report.md").write_text(report, encoding="utf-8")
+    (output / "original").mkdir(exist_ok=True)
+    (output / "original/report.md").write_text(report.replace("](../", "](../../"), encoding="utf-8")
     if export_event_results:
         fields = ("source_slug", "symbol", "t0", "original_reported_date",
                   "estimation_n", "car_m1_p1_pp", "car_next_session_pp")
-        with (output / "event_results.csv").open("w", encoding="utf-8-sig", newline="") as handle:
+        with (output / "original/event_results.csv").open("w", encoding="utf-8-sig", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore")
             writer.writeheader()
             writer.writerows(events)
@@ -645,4 +647,10 @@ def main(export_event_results=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--event-results", action="store_true", help="Also export event-level CAR for auditing.")
-    main(export_event_results=parser.parse_args().event_results)
+    parser.add_argument("--original", action="store_true", help="Rebuild only the original 192-event report")
+    args = parser.parse_args()
+    if args.original:
+        main(export_event_results=args.event_results)
+    else:
+        from analysis.v4 import pooled_rq
+        pooled_rq.main()

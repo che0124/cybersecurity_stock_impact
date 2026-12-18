@@ -63,7 +63,7 @@ def filings_check(cik, t0, days, cache):
 
 
 def main_rows():
-    events = {r["source_slug"]: r for r in read(ROOT / "data" / "events.csv")}
+    events = {r["source_slug"]: r for r in read(ROOT / "data/raw/events.csv")}
     v3 = read(ROOT / "analysis" / "v3" / "output" / "events_v3.csv")
     sev = {r["source_slug"]: r for r in read(ROOT / "analysis" / "v3" / "coding" / "severity_coded.csv")}
     ctl = {r["source_slug"]: r for r in read(V4 / "controls" / "controls_main_v4.csv")}

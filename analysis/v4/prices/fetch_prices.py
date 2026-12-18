@@ -123,7 +123,7 @@ def validate(fetched):
     """用我們抓的行情重算 main 數筆事件的 CAR，與用 main data/prices.csv 算的比較。"""
     main_prices = {(r["symbol"], r["date"]): float(r["adjusted_close"]) for r in read_csv(DATA / "prices.csv")}
     main_days = sorted(d for s, d in main_prices if s == "SPY")
-    events = [r for r in read_csv(DATA / "events.csv")
+    events = [r for r in read_csv(DATA / "raw/events.csv")
               if r["analysis_status"] == INCLUDED_CAR_SAMPLE and r["symbol"] not in NON_YAHOO_IN_MAIN
               # main 價格自 2023-07-10 起、本抓法至 2025 年底：只取兩邊估計窗都完整的事件
               and VALIDATE_T0[0] <= r["t0"] <= VALIDATE_T0[1]]

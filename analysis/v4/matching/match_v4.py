@@ -220,7 +220,7 @@ def frame(new, year):
 
 def recall_on_main(new, matcher):
     """main 已納入的事件中，比對器是否產生與 main 相同代號的候選（不用 main 的別名，避免循環）。"""
-    events = [e for e in csv.DictReader((ROOT / "data" / "events.csv").open(encoding="utf-8-sig"))
+    events = [e for e in csv.DictReader((ROOT / "data/raw/events.csv").open(encoding="utf-8-sig"))
               if e["analysis_status"].startswith("included")]
     current = {e["symbol"] for lst in matcher.issuers.values() for e in lst}
     res, misses = Counter(), []

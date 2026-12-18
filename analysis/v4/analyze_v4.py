@@ -297,7 +297,7 @@ def run(main_only=False):
     summary = {
         "inputs": {"merged_sha256": MERGED_SHA,
                    "prices_v4_sha256": hashlib.sha256((V4 / "prices" / "prices_v4.csv").read_bytes()).hexdigest(),
-                   "main_events_sha256": hashlib.sha256((ROOT / "data" / "events.csv").read_bytes()).hexdigest(),
+                   "main_events_sha256": hashlib.sha256((ROOT / "data/raw/events.csv").read_bytes()).hexdigest(),
                    "method": "analyze.market_car: SPY market model, est. window −250…−31, CAR[−1,+1] pp; new period ≥120 pairs"},
         "main_validation": checks,
         "sample": {

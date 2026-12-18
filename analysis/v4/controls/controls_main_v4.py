@@ -2,7 +2,7 @@
 
     python analysis/v4/controls/controls_main_v4.py → controls/controls_main_v4.csv
 
-data/events.csv 只讀不改。finance_basis 有人工註記的列保留 main 的股數與權益，只做分割還原。
+data/raw/events.csv 只讀不改。finance_basis 有人工註記的列保留 main 的股數與權益，只做分割還原。
 不計算任何報酬。
 """
 import csv
@@ -27,7 +27,7 @@ def main():
     days = sorted(r["date"] for r in csv.DictReader((ROOT / "data" / "prices.csv").open(encoding="utf-8-sig"))
                   if r["symbol"] == "SPY")
     out = []
-    for e in csv.DictReader((ROOT / "data" / "events.csv").open(encoding="utf-8-sig")):
+    for e in csv.DictReader((ROOT / "data/raw/events.csv").open(encoding="utf-8-sig")):
         st, ad = e["finance_status"], e["announcement_date"]
         assert days[0] < ad <= days[-1], (e["symbol"], ad)
         previous = days[bisect_left(days, ad) - 1]

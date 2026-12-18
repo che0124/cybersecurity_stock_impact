@@ -29,7 +29,7 @@ def update_event_types(path, fieldnames, events):
 
 
 def main():
-    path = DATA / "events.csv"
+    path = DATA / "raw/events.csv"
     with path.open(encoding="utf-8-sig", newline="") as handle:
         fieldnames = [field.strip() for field in next(csv.reader(handle, strict=True), [])]
     if "source_slug" not in fieldnames:
