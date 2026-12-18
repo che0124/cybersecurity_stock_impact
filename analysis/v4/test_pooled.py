@@ -33,8 +33,17 @@ class PooledTests(unittest.TestCase):
             path = f"charts/car-{chart}.png"
             self.assertIn(f"]({path})", report)
             self.assertTrue((root / path).is_file())
+        body, appendix = report.split("## 附錄")
         for field, n in [("in_rq1", 457), ("in_rq2_ols", 405)]:
             y = [float(r["car_pp"]) for r in rows if r[field] == "1"]
             self.assertEqual(len(y), n)
             self.assertIn(f"|{n}|{np.mean(y):.3f}|", report)
-            self.assertIn(f"|{stats.ttest_1samp(y, 0).pvalue:.5g}|", report)
+            p = stats.ttest_1samp(y, 0).pvalue
+            self.assertLess(p, 0.001)
+            line, = [line for line in body.splitlines() if f"|{n}|{np.mean(y):.3f}|" in line]
+            self.assertTrue(line.endswith("|< 0.001|< 0.001|"))
+            self.assertIn(f"|{p:.8g}|", appendix)
+        a, b = [[float(r["car_pp"]) for r in rows if r["car_pp"] and r["period"] == source]
+                for source in ("main", "new")]
+        self.assertIn(f"Cohen’s d = {np.mean(a+b)/np.std(a+b, ddof=1):.3f}", body)
+        self.assertIn(f"Welch 雙尾 p = {stats.ttest_ind(b, a, equal_var=False).pvalue:.4f}", body)

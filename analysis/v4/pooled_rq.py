@@ -60,6 +60,56 @@ def standardize(events, target):
                for kind, n in counts.items())
 
 
+def display_p(p, *, inline=False):
+    if p < 0.001:
+        return "< 0.001"
+    return ("= " if inline else "") + f"{p:.4f}"
+
+
+def rq1_checks(events, original, extended, index, appendix):
+    lines = ["", "#### 樣本來源、效果量與事件窗群聚", "",
+             "|來源|標準差|一般標準誤|Cohen’s d|一般 t 值|重疊窗群數|群聚雙尾 p|",
+             "|---|---:|---:|---:|---:|---:|---:|"]
+    samples = []
+    for label, rows in [("原始來源", original), ("延伸來源", extended), ("合併", events)]:
+        y = np.array([r["car_pp"] for r in rows])
+        samples.append(y)
+        sd = y.std(ddof=1)
+        groups, p = analyze.overlap_mean_p(rows, index)
+        lines.append(f"|{label}|{sd:.3f}|{stats.sem(y):.3f}|{y.mean()/sd:.3f}|"
+                     f"{y.mean()/stats.sem(y):.3f}|{groups}|{display_p(p)}|")
+        appendix.append(f"|{label}（重疊窗群聚）|—|{p:.8g}|")
+
+    a, b, pooled = samples
+    diff = stats.ttest_ind(b, a, equal_var=False)
+    lo, hi = diff.confidence_interval()
+    ordered = np.sort(pooled)
+    nonzero = pooled[pooled != 0]
+    sign_p = stats.binomtest(int(sum(nonzero < 0)), len(nonzero)).pvalue
+    appendix.extend([f"|延伸減原始（Welch）|—|{diff.pvalue:.8g}|",
+                     f"|負值比例（符號檢定）|—|{sign_p:.8g}|"])
+    sizes = Counter(v4.v3.cluster_ids(events, index))
+    largest = max(sizes.values())
+    lines.extend(["",
+        "延伸樣本事件較多，CAR 的標準差也較低，因此平均值的標準誤較小。"
+        "兩組各自相對零的 p 值無法回答兩組平均值是否不同。"
+        f"直接比較「延伸減原始」得到 {b.mean()-a.mean():.3f} 個百分點"
+        f"（95% CI {lo:.3f} 至 {hi:.3f}，Welch 雙尾 p = {diff.pvalue:.4f}）。"
+        "目前證據不足以判定兩組平均反應有差異，區間仍容許兩個方向的差距。", "",
+        "依事件窗重疊分群後，原始樣本的雙尾檢定未達 5% 顯著水準，延伸與合併樣本仍達顯著。"
+        f"若進一步把同一發行人的事件連鎖合併，{len(sizes)} 群中最大一群涵蓋 {largest} 筆"
+        f"（{largest/len(events):.1%}）。群組規模過度集中，故不採用此分群的 p 值作為穩健性證據。", "",
+        "#### 極端值與報酬方向", "",
+        f"將 CAR 排序後，兩端各移除 5 筆或 10 筆，平均值分別為 {ordered[5:-5].mean():.3f}% "
+        f"與 {ordered[10:-10].mean():.3f}%。兩端各做 1% 縮尾處理（Winsorization）後，"
+        f"平均值為 {stats.mstats.winsorize(ordered, limits=0.01).mean():.3f}%。"
+        "這些描述性結果顯示，整體負向平均值對少數極端報酬不敏感。", "",
+        f"在 {len(nonzero)} 筆非零 CAR 中，負值占 {np.mean(nonzero < 0):.2%}。"
+        f"以正負機率各半為虛無假設，雙尾符號檢定 p {display_p(sign_p, inline=True)}。"
+        "此檢定只考慮方向，無法估計跌幅。"])
+    return lines
+
+
 def main():
     rows = v4.load_merged()
     assert len(rows) == len({r["source_slug"] for r in rows})
@@ -79,13 +129,18 @@ def main():
     lines = ["### 5.1 RQ1　平均 CAR 是否低於零？", "",
              "|樣本|事件數|平均 CAR|95% CI|左尾 p|雙尾 p|", "|---|---:|---:|---|---:|---:|"]
 
+    appendix = ["## 附錄　檢定 p 值明細", "",
+                "下表保留較多有效位數以供核對。除另有標示外，均為各樣本平均 CAR 相對零的單樣本 t 檢定，未做多重校正。", "",
+                "|樣本或檢定|左尾 p|雙尾 p|", "|---|---:|---:|"]
+
     def summarize(label, sample):
         y = np.array([r["car_pp"] for r in sample])
         mean, p, left = analyze.mean_test(y)
         test = stats.ttest_1samp(y, 0)
         np.testing.assert_allclose(p, test.pvalue)
         lo, hi = test.confidence_interval()
-        lines.append(f"|{label}|{len(y)}|{mean:.3f}|{lo:.3f} 至 {hi:.3f}|{left:.5g}|{p:.5g}|")
+        lines.append(f"|{label}|{len(y)}|{mean:.3f}|{lo:.3f} 至 {hi:.3f}|{display_p(left)}|{display_p(p)}|")
+        appendix.append(f"|{label}|{left:.8g}|{p:.8g}|")
 
     summarize("合併主分析", events)
     summarize("原始來源", original_rows)
@@ -104,11 +159,9 @@ def main():
     days = sorted({r["date"] for path in (v4.ROOT / "data/prices.csv", v4.V4 / "prices/prices_v4.csv")
                    for r in v4.v3.read(path) if r["symbol"] == "SPY"})
     index = {d: i for i, d in enumerate(days)}
-    groups, p = analyze.overlap_mean_p(events, index)
-    clustered = v4.v3.mean_summary(events, index)
+    lines.extend(rq1_checks(events, original_rows, extended, index, appendix))
     std = standardize(events, original_rows)
-    lines.extend(["", f"合併樣本依重疊事件窗分為 {groups} 群，群聚標準誤下雙尾 p = {p:.5g}。",
-                  "", f"若再把同一發行人的事件併入同群，共 {clustered['cluster_count']} 群，雙尾 p = {clustered['cluster_p_two_sided']:.5g}。",
+    lines.extend(["", "#### 樣本類型占比",
                   "", f"將合併後各類平均 CAR 按原始樣本的類型比例加權，得到 {std:.3f}%。"
                   "這項描述性比較只改變類型占比，無法還原母體抽樣機率。",
                   "", "### 5.2 RQ2　三類事件的 CAR 相差多少？", "",
@@ -167,10 +220,10 @@ def main():
                   "|模型|事件數|F|p|", "|---|---:|---:|---:|", *joint])
     export_rows(rows)
     report = "\n".join(lines) + "\n"
-    publish(rows, events, complete, report)
+    publish(rows, events, complete, report, "\n".join(appendix))
 
 
-def publish(rows, events, complete, results):
+def publish(rows, events, complete, results, appendix):
     import plot_car
     template = analyze.REPORT_TEMPLATE.read_text(encoding="utf-8")
     intro = template[template.index("## 1."):template.index("## 3.")]
@@ -178,8 +231,9 @@ def publish(rows, events, complete, results):
     refs = template[template.index("## 參考文獻"):]
     checked = sum(bool(r["confound_status"]) for r in events)
     car = plot_car.values(events)
-    ci = stats.ttest_1samp(car, 0).confidence_interval()
-    mixed = plot_car.values([r for r in events if r["event_type"] == "Mixed"])
+    test = stats.ttest_1samp(car, 0)
+    ci = test.confidence_interval()
+    sd = car.std(ddof=1)
     counts = []
     for period, label in [("main", "[原始樣本](../data/raw/events.csv)"),
                           ("new", "[延伸樣本](../analysis/v4/merged_v4.csv)"), (None, "合計")]:
@@ -190,7 +244,9 @@ def publish(rows, events, complete, results):
 
 ## 摘要
 
-原始與延伸樣本合計 **{len(events)} 筆事件、{len(set(r['symbol'] for r in events))} 個美股代號**。資安事件公開前後三個交易日的平均累積異常報酬（CAR）為 **{car.mean():.3f}%**，95% 信賴區間為 {ci.low:.3f}% 至 {ci.high:.3f}%。Mixed 的平均 CAR 最低（{mixed.mean():.3f}%），相對零的未校正雙尾 p = {stats.ttest_1samp(mixed, 0).pvalue:.4f}。控制事件前的對數市值與股價淨值比（P/B）後，三類事件的兩兩差異均未達顯著。
+原始與延伸樣本合計 **{len(events)} 筆事件、{len(set(r['symbol'] for r in events))} 個美股代號**。資安事件公開前後三個交易日的平均累積異常報酬（CAR）為 **{car.mean():.3f}%**（SD = {sd:.3f}%，95% CI {ci.low:.3f}% 至 {ci.high:.3f}%）。單樣本 t 檢定顯示平均 CAR 顯著低於零，t({len(car)-1}) = {test.statistic:.3f}，雙尾 p {display_p(test.pvalue, inline=True)}，Cohen’s d = {car.mean()/sd:.3f}。相對於事件間的報酬波動，標準化效果偏小。依重疊事件窗調整標準誤後，合併樣本的平均 CAR 仍顯著為負。
+
+原始與延伸樣本的平均 CAR 差異未達顯著。控制事件前的對數市值與股價淨值比（P/B）後，三類事件的兩兩差異也均未達顯著。
 
 {intro}## 3. 資料來源、樣本與變項
 
@@ -205,6 +261,10 @@ def publish(rows, events, complete, results):
 兩批均採事件前的對數市值與 P/B 修訂值，包含股數分割調整及可查證的財務補值。原始來源可進入迴歸的事件由 163 筆增為 174 筆。合併後仍有 52 筆缺少至少一項，僅在財務迴歸及其同樣本比較時排除。各筆納入狀態可查[事件分析表](../data/events.csv)。
 
 {methods}### 4.3 合併後的補充檢查
+
+單樣本 Cohen’s d 為平均 CAR 除以樣本標準差，衡量平均報酬偏離零的幅度。一般單樣本檢定的 t 值等於 d 乘以樣本數的平方根。正文將低於 0.001 的 p 值簡記為 p < 0.001，附錄列出較高精度的數值。
+
+RQ1 的主要檢定為合併樣本平均 CAR 相對零的檢定。來源間 Welch 檢定、極端值處理與符號檢定均為事後補充分析，未做多重校正。這些分析使用同一批資料，不能視為獨立驗證。一般 t 檢定、Welch 檢定與符號檢定均假設事件獨立。重疊事件窗群聚允許群內相關，但仍假設不同群之間獨立。
 
 主分析保留三種類型，所有事件等權。另以實際事件年固定效果控制共同年度變動，並單獨檢查排除已知財報重疊的結果。財報重疊指三日內出現含 Item 2.02 的 8-K 或 8-K/A。此檢查保留無相同項目可查的外國發行人，另列的指定 8-K 分組則限完成查核者。這些均為補充分析。
 
@@ -227,6 +287,10 @@ def publish(rows, events, complete, results):
 
 ## 6. 討論與限制
 
+**經濟意義。** 平均 CAR 約為 −0.8%，相當於三日累積報酬較市場模型預期低約 0.8 個百分點。以事件前市值 100 億美元的公司為例，按樣本平均 CAR 粗估，對應約 {round(abs(car.mean())*10000, -2):,.0f} 萬美元的市值差額。這只是量級示例，無法據此推算個別公司的實際損失或資安事件的因果效果。
+
+**推論限制。** 同一發行人可能在不同日期重複出現，重疊事件窗分群未涵蓋所有跨期相關性。原始樣本的顯著性對分群方式較敏感。兩批資料的抽樣方式與年份分布不同，來源差異也無法單獨識別時間趨勢。
+
 **Mixed 的顯著性取決於檢定問題。** 三組各自與零比較時，Exploitive 與 Mixed 在 5% 水準顯著為負。這些 p 值未做多重校正，若將三次檢定一起做 Holm 校正，Mixed 的 p 約為 0.0955。直接比較 Mixed 與 Exploitive 時，平均差為 −0.215 個百分點，95% 信賴區間跨越零。迴歸中同一差值為 +0.122 個百分點，其中也包含改用完整樣本的影響。
 
 **樣本組成與同期消息。** 延伸來源的 Mixed 占 75/265，原始來源為 13/192。合併分析對每筆事件給予相同權重，平均值受樣本組成影響。按原始類型占比重算後，平均 CAR 仍為負。排除已知財報重疊後，整體負向反應仍顯著。同期其他消息與公開時點的不確定性限制因果解讀。RQ2 採事件獨立近似，同一發行人重複出現可能使標準誤偏小。
@@ -235,10 +299,16 @@ def publish(rows, events, complete, results):
 
 合併樣本支持 H1。即使對重疊事件窗採群聚標準誤，平均 CAR 仍顯著為負。RQ2 的全樣本比較與完整資料迴歸均未發現顯著組間差異。加入年份固定效果或排除已知財報重疊後，聯合檢定結論相同。信賴區間仍容許具有經濟意義的差距。
 
-{refs}"""
+{refs.rstrip()}
+
+{appendix}
+"""
     plot_car.main(events)
     (v4.ROOT / "output/report.md").write_text(body, encoding="utf-8")
-    print(results)
+    try:
+        print(results)
+    except UnicodeEncodeError:
+        print("Report written to output/report.md (UTF-8)")
 
 
 if __name__ == "__main__":
